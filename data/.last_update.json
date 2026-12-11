@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "sources": {
     "lmarena": {
       "ok": true,
@@ -15,8 +15,8 @@
     },
     "official": {
       "ok": true,
-      "count": 31,
-      "date": "2026年12月10日",
+      "count": 28,
+      "date": "2026年12月11日",
       "reports": [
         {
           "source": "deepseek",
@@ -32,9 +32,9 @@
         },
         {
           "source": "kimi",
-          "ok": true,
-          "count": 3,
-          "error": null
+          "ok": false,
+          "count": 0,
+          "error": "Command '['/usr/bin/google-chrome', '--headless=new', '--disable-gpu', '--no-sandbox', '--proxy-server=direct://', '--proxy-bypass-list=*', '--user-data-dir=/tmp/maasrank-chrome-u4ynvevw', '--virtual-time-budget=15000', '--dump-dom', 'https://platform.kimi.com/docs/pricing/chat']' timed out after 90 seconds"
         },
         {
           "source": "anthropic",
