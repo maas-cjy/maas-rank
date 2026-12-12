@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "sources": {
     "lmarena": {
       "ok": true,
@@ -15,8 +15,8 @@
     },
     "official": {
       "ok": true,
-      "count": 28,
-      "date": "2026年12月11日",
+      "count": 27,
+      "date": "2026年12月12日",
       "reports": [
         {
           "source": "deepseek",
@@ -34,7 +34,7 @@
           "source": "kimi",
           "ok": false,
           "count": 0,
-          "error": "Command '['/usr/bin/google-chrome', '--headless=new', '--disable-gpu', '--no-sandbox', '--proxy-server=direct://', '--proxy-bypass-list=*', '--user-data-dir=/tmp/maasrank-chrome-u4ynvevw', '--virtual-time-budget=15000', '--dump-dom', 'https://platform.kimi.com/docs/pricing/chat']' timed out after 90 seconds"
+          "error": "Command '['/usr/bin/google-chrome', '--headless=new', '--disable-gpu', '--no-sandbox', '--proxy-server=direct://', '--proxy-bypass-list=*', '--user-data-dir=/tmp/maasrank-chrome-3qi8w49q', '--virtual-time-budget=15000', '--dump-dom', 'https://platform.kimi.com/docs/pricing/chat']' timed out after 90 seconds"
         },
         {
           "source": "anthropic",
@@ -50,9 +50,9 @@
         },
         {
           "source": "minimax",
-          "ok": true,
-          "count": 1,
-          "error": null
+          "ok": false,
+          "count": 0,
+          "error": "MiniMax 定价页未解析出文本模型价格行（页面结构可能已改版）"
         }
       ]
     }
@@ -63,8 +63,6 @@
     "deepseek-v4-pro.priceIn 3.0→9.0",
     "deepseek-v4-pro.priceOut 6.0→27.0",
     "minimax-m3.priceIn 6.3→2.1",
-    "minimax-m3.priceOut 25.2→8.4",
-    "minimax-m3.priceIn 2.1→6.3",
-    "minimax-m3.priceOut 8.4→25.2"
+    "minimax-m3.priceOut 25.2→8.4"
   ]
 }
