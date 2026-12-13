@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "models": [
     {
       "id": "gemini 4 carbon",
@@ -1303,8 +1303,8 @@
       "elo": 1426,
       "superclue": 41.17,
       "bench": 39.71,
-      "priceIn": 6.3,
-      "priceOut": 25.2,
+      "priceIn": 2.1,
+      "priceOut": 8.4,
       "priceCurrency": "CNY",
       "priceSource": "官网",
       "priceCacheHit": 1.26
