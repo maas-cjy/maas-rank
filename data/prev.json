@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "models": [
     {
       "id": "gpt-6.3-astra",
       "name": "GPT 6.3 Astra",
-      "elo": 1546,
+      "elo": 1545,
       "superclue": null,
       "bench": null,
       "priceIn": null,
@@ -16,7 +16,7 @@
     {
       "id": "gemini 4 carbon",
       "name": "Gemini 4 carbon",
-      "elo": 1538,
+      "elo": 1537,
       "superclue": null,
       "bench": null,
       "priceIn": null,
@@ -40,7 +40,7 @@
     {
       "id": "gemini-4-neon",
       "name": "Gemini 4 Neon",
-      "elo": 1521,
+      "elo": 1524,
       "superclue": null,
       "bench": null,
       "priceIn": null,
@@ -64,7 +64,7 @@
     {
       "id": "claude-fable-5.1",
       "name": "Claude Fable 5.1",
-      "elo": 1510,
+      "elo": 1511,
       "superclue": null,
       "bench": null,
       "priceIn": null,
@@ -76,7 +76,7 @@
     {
       "id": "gemini-4-hydrogen",
       "name": "Gemini 4 Hydrogen",
-      "elo": 1507,
+      "elo": 1506,
       "superclue": null,
       "bench": null,
       "priceIn": null,
@@ -113,6 +113,18 @@
       "id": "claude-opus-4-6",
       "name": "Claude Opus 4.6",
       "elo": 1504,
+      "superclue": null,
+      "bench": null,
+      "priceIn": null,
+      "priceOut": null,
+      "priceCurrency": null,
+      "priceSource": null,
+      "priceCacheHit": null
+    },
+    {
+      "id": "gemini-helium",
+      "name": "Gemini Helium",
+      "elo": 1503,
       "superclue": null,
       "bench": null,
       "priceIn": null,
@@ -352,7 +364,7 @@
     {
       "id": "glm-5.3",
       "name": "GLM 5.3",
-      "elo": 1475,
+      "elo": 1476,
       "superclue": 50.66,
       "bench": 51.62,
       "priceIn": 8.0,
@@ -410,9 +422,21 @@
       "priceCacheHit": null
     },
     {
+      "id": "claude-sonnet-5.5",
+      "name": "Claude Sonnet 5.5",
+      "elo": 1470,
+      "superclue": null,
+      "bench": null,
+      "priceIn": 2.0,
+      "priceOut": 10.0,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
+      "priceCacheHit": null
+    },
+    {
       "id": "glm-5.3-flash",
       "name": "GLM 5.3 Flash",
-      "elo": 1470,
+      "elo": 1469,
       "superclue": 47.18,
       "bench": 47.02,
       "priceIn": 0.8,
@@ -432,18 +456,6 @@
       "priceCurrency": "CNY",
       "priceSource": "官网",
       "priceCacheHit": 2.0
-    },
-    {
-      "id": "claude-sonnet-5.5",
-      "name": "Claude Sonnet 5.5",
-      "elo": 1469,
-      "superclue": null,
-      "bench": null,
-      "priceIn": 2.0,
-      "priceOut": 10.0,
-      "priceCurrency": "USD",
-      "priceSource": "官网",
-      "priceCacheHit": null
     },
     {
       "id": "gpt-5.4",
@@ -484,7 +496,7 @@
     {
       "id": "muse-ember",
       "name": "Muse Ember",
-      "elo": 1466,
+      "elo": 1465,
       "superclue": null,
       "bench": null,
       "priceIn": null,
@@ -568,7 +580,7 @@
     {
       "id": "kimi k3.1 pro",
       "name": "Kimi k3.1 pro",
-      "elo": 1460,
+      "elo": 1461,
       "superclue": 61.46,
       "bench": 64.14,
       "priceIn": 13.0,
@@ -616,7 +628,7 @@
     {
       "id": "gpt-5.6-sol",
       "name": "GPT 5.6 Sol",
-      "elo": 1458,
+      "elo": 1457,
       "superclue": null,
       "bench": null,
       "priceIn": null,
@@ -664,19 +676,7 @@
     {
       "id": "grok-4.20",
       "name": "Grok 4.20",
-      "elo": 1451,
-      "superclue": null,
-      "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
-    },
-    {
-      "id": "grok-4.20-multi-agent",
-      "name": "Grok 4.20 Multi Agent",
-      "elo": 1451,
+      "elo": 1452,
       "superclue": null,
       "bench": null,
       "priceIn": null,
@@ -688,6 +688,18 @@
     {
       "id": "grok 4.20 beta",
       "name": "Grok 4.20 beta",
+      "elo": 1452,
+      "superclue": null,
+      "bench": null,
+      "priceIn": null,
+      "priceOut": null,
+      "priceCurrency": null,
+      "priceSource": null,
+      "priceCacheHit": null
+    },
+    {
+      "id": "grok-4.20-multi-agent",
+      "name": "Grok 4.20 Multi Agent",
       "elo": 1451,
       "superclue": null,
       "bench": null,
@@ -806,11 +818,11 @@
       "priceCacheHit": null
     },
     {
-      "id": "gpt-6.1-sol",
-      "name": "GPT 6.1 Sol",
-      "elo": 1446,
-      "superclue": 71.76,
-      "bench": 73.25,
+      "id": "qwen3.6",
+      "name": "Qwen3.6",
+      "elo": 1447,
+      "superclue": null,
+      "bench": null,
       "priceIn": null,
       "priceOut": null,
       "priceCurrency": null,
@@ -818,11 +830,11 @@
       "priceCacheHit": null
     },
     {
-      "id": "qwen3.6",
-      "name": "Qwen3.6",
+      "id": "gpt-6.1-sol",
+      "name": "GPT 6.1 Sol",
       "elo": 1446,
-      "superclue": null,
-      "bench": null,
+      "superclue": 71.76,
+      "bench": 73.25,
       "priceIn": null,
       "priceOut": null,
       "priceCurrency": null,
@@ -976,7 +988,7 @@
     {
       "id": "ernie-5.0",
       "name": "ERNIE 5.0",
-      "elo": 1442,
+      "elo": 1443,
       "superclue": null,
       "bench": null,
       "priceIn": null,
@@ -1288,7 +1300,7 @@
     {
       "id": "chatgpt-4o",
       "name": "ChatGPT 4o",
-      "elo": 1428,
+      "elo": 1429,
       "superclue": null,
       "bench": null,
       "priceIn": null,
@@ -1300,7 +1312,7 @@
     {
       "id": "chatgpt-4o latest",
       "name": "ChatGPT 4o latest",
-      "elo": 1428,
+      "elo": 1429,
       "superclue": null,
       "bench": null,
       "priceIn": null,
@@ -1312,7 +1324,7 @@
     {
       "id": "gpt-4o",
       "name": "GPT 4o",
-      "elo": 1428,
+      "elo": 1429,
       "superclue": null,
       "bench": null,
       "priceIn": null,
@@ -1324,7 +1336,7 @@
     {
       "id": "gpt-4",
       "name": "GPT 4",
-      "elo": 1428,
+      "elo": 1429,
       "superclue": null,
       "bench": null,
       "priceIn": null,
@@ -1432,7 +1444,7 @@
     {
       "id": "gpt-6.1-terra",
       "name": "GPT 6.1 Terra",
-      "elo": 1424,
+      "elo": 1425,
       "superclue": null,
       "bench": null,
       "priceIn": null,
@@ -1444,7 +1456,7 @@
     {
       "id": "mistral medium",
       "name": "Mistral medium",
-      "elo": 1424,
+      "elo": 1425,
       "superclue": null,
       "bench": null,
       "priceIn": null,
@@ -1504,7 +1516,7 @@
     {
       "id": "kimi-k2.5-instant",
       "name": "Kimi K2.5 Instant",
-      "elo": 1421,
+      "elo": 1420,
       "superclue": null,
       "bench": null,
       "priceIn": null,
@@ -1706,18 +1718,6 @@
       "priceCacheHit": null
     },
     {
-      "id": "mistral-large-4",
-      "name": "Mistral Large 4",
-      "elo": 1416,
-      "superclue": null,
-      "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
-    },
-    {
       "id": "grok-4-fast-chat",
       "name": "Grok 4 Fast Chat",
       "elo": 1415,
@@ -1730,9 +1730,9 @@
       "priceCacheHit": null
     },
     {
-      "id": "gpt-6.2-sol",
-      "name": "GPT 6.2 Sol",
-      "elo": 1415,
+      "id": "mistral-large-4",
+      "name": "Mistral Large 4",
+      "elo": 1414,
       "superclue": null,
       "bench": null,
       "priceIn": null,
@@ -1781,6 +1781,18 @@
       "id": "inkling-small",
       "name": "Inkling Small",
       "elo": 1414,
+      "superclue": null,
+      "bench": null,
+      "priceIn": null,
+      "priceOut": null,
+      "priceCurrency": null,
+      "priceSource": null,
+      "priceCacheHit": null
+    },
+    {
+      "id": "gpt-6.2-sol",
+      "name": "GPT 6.2 Sol",
+      "elo": 1413,
       "superclue": null,
       "bench": null,
       "priceIn": null,
@@ -1934,6 +1946,18 @@
       "priceCacheHit": null
     },
     {
+      "id": "gpt-5",
+      "name": "GPT 5",
+      "elo": 1407,
+      "superclue": null,
+      "bench": null,
+      "priceIn": null,
+      "priceOut": null,
+      "priceCurrency": null,
+      "priceSource": null,
+      "priceCacheHit": null
+    },
+    {
       "id": "gpt-6.2-astra",
       "name": "GPT 6.2 Astra",
       "elo": 1406,
@@ -1948,18 +1972,6 @@
     {
       "id": "hunyuan-vision-1.5",
       "name": "混元 Vision 1.5",
-      "elo": 1406,
-      "superclue": null,
-      "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
-    },
-    {
-      "id": "gpt-5",
-      "name": "GPT 5",
       "elo": 1406,
       "superclue": null,
       "bench": null,
@@ -2054,6 +2066,18 @@
       "priceCacheHit": null
     },
     {
+      "id": "gpt-6-sol",
+      "name": "GPT 6 Sol",
+      "elo": 1400,
+      "superclue": null,
+      "bench": null,
+      "priceIn": null,
+      "priceOut": null,
+      "priceCurrency": null,
+      "priceSource": null,
+      "priceCacheHit": null
+    },
+    {
       "id": "grok-4.7",
       "name": "Grok 4.7",
       "elo": 1399,
@@ -2078,21 +2102,9 @@
       "priceCacheHit": null
     },
     {
-      "id": "gpt-6-sol",
-      "name": "GPT 6 Sol",
-      "elo": 1399,
-      "superclue": null,
-      "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
-    },
-    {
       "id": "qwen3.5-flash",
       "name": "Qwen3.5 Flash",
-      "elo": 1398,
+      "elo": 1397,
       "superclue": null,
       "bench": null,
       "priceIn": 1.2,
@@ -2164,7 +2176,7 @@
     {
       "id": "qwen3-235b-a22b-no",
       "name": "Qwen3 235b A22b No",
-      "elo": 1394,
+      "elo": 1393,
       "superclue": null,
       "bench": null,
       "priceIn": null,
@@ -2200,7 +2212,7 @@
     {
       "id": "muse-glimmer",
       "name": "Muse Glimmer",
-      "elo": 1390,
+      "elo": 1389,
       "superclue": null,
       "bench": null,
       "priceIn": null,
@@ -2476,7 +2488,7 @@
     {
       "id": "gpt-oss-120b",
       "name": "GPT Oss 120b",
-      "elo": 1365,
+      "elo": 1366,
       "superclue": null,
       "bench": null,
       "priceIn": null,
@@ -2572,7 +2584,7 @@
     {
       "id": "qwen3-coder-480b-a35b-instruct",
       "name": "Qwen3 Coder 480b A35b Instruct",
-      "elo": 1357,
+      "elo": 1356,
       "superclue": null,
       "bench": null,
       "priceIn": null,
@@ -2596,7 +2608,7 @@
     {
       "id": "mercury-2",
       "name": "Mercury 2",
-      "elo": 1354,
+      "elo": 1355,
       "superclue": null,
       "bench": null,
       "priceIn": null,
@@ -2608,7 +2620,7 @@
     {
       "id": "mercury",
       "name": "Mercury",
-      "elo": 1354,
+      "elo": 1355,
       "superclue": null,
       "bench": null,
       "priceIn": null,
@@ -2728,7 +2740,7 @@
     {
       "id": "inkling-2-mini",
       "name": "Inkling 2 Mini",
-      "elo": 1344,
+      "elo": 1347,
       "superclue": null,
       "bench": null,
       "priceIn": null,
@@ -2858,8 +2870,8 @@
       "priceCacheHit": null
     },
     {
-      "id": "mistral-small",
-      "name": "Mistral Small",
+      "id": "llama 3.3 nemotron super 49b v1.5",
+      "name": "Llama 3.3 nemotron super 49b v1.5",
       "elo": 1339,
       "superclue": null,
       "bench": null,
@@ -2870,9 +2882,9 @@
       "priceCacheHit": null
     },
     {
-      "id": "llama 3.3 nemotron super 49b v1.5",
-      "name": "Llama 3.3 nemotron super 49b v1.5",
-      "elo": 1339,
+      "id": "mistral-small",
+      "name": "Mistral Small",
+      "elo": 1338,
       "superclue": null,
       "bench": null,
       "priceIn": null,
@@ -2968,7 +2980,7 @@
     {
       "id": "glm-4.5v",
       "name": "GLM 4.5v",
-      "elo": 1332,
+      "elo": 1333,
       "superclue": null,
       "bench": null,
       "priceIn": null,
@@ -3376,7 +3388,7 @@
     {
       "id": "gpt-oss-20b",
       "name": "GPT Oss 20b",
-      "elo": 1288,
+      "elo": 1287,
       "superclue": null,
       "bench": null,
       "priceIn": null,
@@ -3688,7 +3700,7 @@
     {
       "id": "gpt-4 turbo preview",
       "name": "GPT 4 turbo preview",
-      "elo": 1264,
+      "elo": 1263,
       "superclue": null,
       "bench": null,
       "priceIn": null,
@@ -4180,7 +4192,7 @@
     {
       "id": "amazon nova micro 1.0",
       "name": "Amazon nova micro 1.0",
-      "elo": 1209,
+      "elo": 1208,
       "superclue": null,
       "bench": null,
       "priceIn": null,
@@ -4348,7 +4360,7 @@
     {
       "id": "reka-flash-21b-online",
       "name": "Reka Flash 21b Online",
-      "elo": 1171,
+      "elo": 1170,
       "superclue": null,
       "bench": null,
       "priceIn": null,
@@ -4360,7 +4372,7 @@
     {
       "id": "reka-flash-21b",
       "name": "Reka Flash 21b",
-      "elo": 1171,
+      "elo": 1170,
       "superclue": null,
       "bench": null,
       "priceIn": null,
@@ -4420,7 +4432,7 @@
     {
       "id": "internlm2.5 20b chat",
       "name": "Internlm2.5 20b chat",
-      "elo": 1159,
+      "elo": 1158,
       "superclue": null,
       "bench": null,
       "priceIn": null,
@@ -4804,7 +4816,7 @@
     {
       "id": "granite-3.0-8b-instruct",
       "name": "Granite 3.0 8b Instruct",
-      "elo": 1097,
+      "elo": 1096,
       "superclue": null,
       "bench": null,
       "priceIn": null,
@@ -4876,7 +4888,7 @@
     {
       "id": "llama-2-13b-chat",
       "name": "Llama 2 13b Chat",
-      "elo": 1085,
+      "elo": 1084,
       "superclue": null,
       "bench": null,
       "priceIn": null,
@@ -4888,7 +4900,7 @@
     {
       "id": "qwen1.5-7b-chat",
       "name": "Qwen1.5 7b Chat",
-      "elo": 1084,
+      "elo": 1083,
       "superclue": null,
       "bench": null,
       "priceIn": null,
@@ -5176,7 +5188,7 @@
     {
       "id": "stripedhyena-nous-7b",
       "name": "Stripedhyena Nous 7b",
-      "elo": 1039,
+      "elo": 1038,
       "superclue": null,
       "bench": null,
       "priceIn": null,
@@ -5356,7 +5368,7 @@
     {
       "id": "chatglm-6b",
       "name": "Chatglm 6b",
-      "elo": 919,
+      "elo": 918,
       "superclue": null,
       "bench": null,
       "priceIn": null,

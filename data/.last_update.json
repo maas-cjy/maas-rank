@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "sources": {
     "lmarena": {
       "ok": true,
@@ -16,7 +16,7 @@
     "official": {
       "ok": true,
       "count": 29,
-      "date": "2026年12月19日",
+      "date": "2026年12月20日",
       "reports": [
         {
           "source": "deepseek",
@@ -58,57 +58,9 @@
     }
   },
   "changes": [
-    "gpt-6.3-astra.elo 1546→1545",
-    "gemini 4 carbon.elo 1538→1537",
-    "gemini-4-neon.elo 1521→1524",
-    "claude-fable-5.1.elo 1510→1511",
-    "gemini-4-hydrogen.elo 1507→1506",
-    "glm-5.3.elo 1475→1476",
-    "glm-5.3-flash.elo 1470→1469",
-    "claude-sonnet-5.5.elo 1469→1470",
-    "muse-ember.elo 1466→1465",
-    "kimi k3.1 pro.elo 1460→1461",
-    "gpt-5.6-sol.elo 1458→1457",
     "deepseek-v4-pro.priceIn 9.0→3.0",
     "deepseek-v4-pro.priceOut 27.0→6.0",
     "deepseek-v4-pro.priceIn 3.0→9.0",
-    "deepseek-v4-pro.priceOut 6.0→27.0",
-    "grok-4.20.elo 1451→1452",
-    "grok 4.20 beta.elo 1451→1452",
-    "qwen3.6.elo 1446→1447",
-    "ernie-5.0.elo 1442→1443",
-    "chatgpt-4o.elo 1428→1429",
-    "chatgpt-4o latest.elo 1428→1429",
-    "gpt-4o.elo 1428→1429",
-    "gpt-4.elo 1428→1429",
-    "gpt-6.1-terra.elo 1424→1425",
-    "mistral medium.elo 1424→1425",
-    "kimi-k2.5-instant.elo 1421→1420",
-    "mistral-large-4.elo 1416→1414",
-    "gpt-6.2-sol.elo 1415→1413",
-    "gpt-5.elo 1406→1407",
-    "gpt-6-sol.elo 1399→1400",
-    "qwen3.5-flash.elo 1398→1397",
-    "qwen3-235b-a22b-no.elo 1394→1393",
-    "muse-glimmer.elo 1390→1389",
-    "gpt-oss-120b.elo 1365→1366",
-    "qwen3-coder-480b-a35b-instruct.elo 1357→1356",
-    "mercury-2.elo 1354→1355",
-    "mercury.elo 1354→1355",
-    "inkling-2-mini.elo 1344→1347",
-    "mistral-small.elo 1339→1338",
-    "glm-4.5v.elo 1332→1333",
-    "gpt-oss-20b.elo 1288→1287",
-    "gpt-4 turbo preview.elo 1264→1263",
-    "amazon nova micro 1.0.elo 1209→1208",
-    "reka-flash-21b-online.elo 1171→1170",
-    "reka-flash-21b.elo 1171→1170",
-    "internlm2.5 20b chat.elo 1159→1158",
-    "granite-3.0-8b-instruct.elo 1097→1096",
-    "llama-2-13b-chat.elo 1085→1084",
-    "qwen1.5-7b-chat.elo 1084→1083",
-    "stripedhyena-nous-7b.elo 1039→1038",
-    "chatglm-6b.elo 919→918",
-    "+新增 1 个模型（家族归并后 LMArena 全量同步）"
+    "deepseek-v4-pro.priceOut 6.0→27.0"
   ]
 }
