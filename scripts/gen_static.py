@@ -544,6 +544,11 @@ def prerender_index():
         doc = f.read()
     models = MODELS
     total = len(models)
+    doc = set_head(
+        doc,
+        title=f"大模型排行榜与 API 价格对比（{ym_text()}更新）：{total} 个模型能力排名 | MaaS Rank",
+        desc=f"聚合 LMArena Elo 与 SuperCLUE 的大模型排行榜，收录 {total} 个大模型，对比 API 价格、上下文与输出速度；每周更新，覆盖 GPT、Claude、Gemini、DeepSeek、通义、Kimi 等主流 MaaS 模型。",
+    )
     cov = price_coverage()
     updated = META.get("updated", "")
     ym = ym_text()
@@ -1360,18 +1365,44 @@ var _hmt = _hmt || [];
 """
 
 
+def _redirect_page(target_file):
+    """已合并重复实体/改名的旧模型页：保留兼容入口，canonical 指向新页并立即跳转。"""
+    url = f"{SITE}/models/{target_file}"
+    return (
+        "<!doctype html>\n<html lang=\"zh-CN\">\n<head>\n<meta charset=\"utf-8\">\n"
+        "<title>模型页面已迁移 | MaaS Rank</title>\n"
+        "<meta name=\"robots\" content=\"noindex, follow\">\n"
+        f"<link rel=\"canonical\" href=\"{url}\">\n"
+        f"<meta http-equiv=\"refresh\" content=\"0; url={url}\">\n"
+        f"<script>location.replace({json.dumps(url)});</script>\n"
+        "</head>\n<body>\n"
+        f"<p>该模型条目已合并到 <a href=\"{url}\">{url}</a>，正在跳转…</p>\n"
+        "</body>\n</html>\n"
+    )
+
+
 def gen_model_pages():
     os.makedirs(MODELS_DIR, exist_ok=True)
-    # 清理不再对应任何模型的旧页面
     valid = {slug_of(m["id"]) + ".html" for m in MODELS}
+    # 合并后的旧 ID / 旧名称仍保留跳转页，避免历史链接 404
+    redirects = {}
+    for m in MODELS:
+        target = slug_of(m["id"]) + ".html"
+        for alias in (m.get("aliases") or []):
+            aslug = base_slug(alias)
+            if aslug and aslug + ".html" not in valid:
+                redirects[aslug + ".html"] = target
     for fn in os.listdir(MODELS_DIR):
-        if fn.endswith(".html") and fn not in valid:
+        if fn.endswith(".html") and fn not in valid and fn not in redirects:
             os.remove(os.path.join(MODELS_DIR, fn))
     for m in MODELS:
         out = os.path.join(MODELS_DIR, slug_of(m["id"]) + ".html")
         with open(out, "w", encoding="utf-8") as f:
             f.write(build_model_page(m))
-    print(f"[ok] models/*.html 生成 {len(MODELS)} 个静态模型详情页")
+    for fn, target in redirects.items():
+        with open(os.path.join(MODELS_DIR, fn), "w", encoding="utf-8") as f:
+            f.write(_redirect_page(target))
+    print(f"[ok] models/*.html 生成 {len(MODELS)} 个静态模型详情页 + {len(redirects)} 个旧地址跳转页")
 
 
 # ----------------------------------------------------------------------------
@@ -1527,6 +1558,132 @@ def prerender_about():
     print(f"[ok] about.html 预渲染：{values['modelCount']} 模型 / 有价 {values['aboutPriced']} 款 / 价格日 {price_date}")
 
 
+def prerender_report():
+    """把周报首屏（区间/摘要/关键变化表）预渲染进静态 HTML，避免爬虫与首屏只看到“正在加载”。"""
+    path = os.path.join(ROOT, "report.html")
+    with open(path, encoding="utf-8") as f:
+        doc = f.read()
+    cur = MODELS
+    updated = META.get("updated", "")
+    prev = PREV or {}
+    prev_models = prev.get("models") or []
+    prev_date = prev.get("date") or ""
+    if not prev_models or not prev_date:
+        top = sorted(cur, key=lambda m: -(m.get("elo") or -1))[:5]
+        rows = "".join(
+            f'<tr><td>{i + 1}</td><td><a class="r-model" href="{model_href(m)}">{esc(m["name"])}</a>'
+            f'<span class="r-vendor">{esc(m.get("provider", ""))}</span></td>'
+            f'<td>{esc(fmt_num(m.get("elo")))}</td><td>{esc(fmt_num(m.get("superclue")))}</td>'
+            f'<td>{esc(fmt_cny(m.get("priceIn")))}</td><td>{esc(fmt_cny(m.get("priceOut")))}</td></tr>'
+            for i, m in enumerate(top))
+        body = ('<section class="card r-section"><h2>当前榜单 Top 5</h2>'
+                '<p class="sub">首个周报周期的基线数据，便于后续对比排名与价格变化</p>'
+                '<div class="table-wrap"><table class="r-table"><thead><tr><th>排名</th><th>模型</th>'
+                '<th>竞技场 Elo</th><th>SuperCLUE</th><th>输入价</th><th>输出价</th></tr></thead>'
+                f'<tbody>{rows}</tbody></table></div></section>')
+        doc = set_head(doc, title="榜单变化周报 · 每周模型排名与价格变化 | MaaS Rank",
+                       desc="大模型榜单每周变化周报：竞技场 Elo 排名升降、SuperCLUE 中文能力变化、API 价格调整汇总。数据每周自动更新。")
+        mapping = {
+            "rDesc": "本期为首期基线快照，已完整记录当前榜单数据；下周起将在此展示与上一期的逐项变化。",
+            "rRange": f"基线快照 <b>{esc(updated)}</b>",
+            "rCount": f"收录模型 <b>{len(cur)}</b> 个",
+            "rUpdated": "数据每周自动更新",
+            "rBody": body,
+        }
+    else:
+        prev_map = {m["id"]: m for m in prev_models}
+        cur_map = {m["id"]: m for m in cur}
+        elo_changes, cn_changes, price_changes, added, removed = [], [], [], [], []
+        for m in cur:
+            p = prev_map.get(m["id"])
+            if not p:
+                added.append(m)
+                continue
+            if m.get("elo") is not None and p.get("elo") is not None and m["elo"] != p["elo"]:
+                elo_changes.append((m, p, m["elo"] - p["elo"]))
+            if m.get("superclue") is not None and p.get("superclue") is not None and m["superclue"] != p["superclue"]:
+                cn_changes.append((m, p, round(m["superclue"] - p["superclue"], 2)))
+            if ((p.get("priceIn") is not None and m.get("priceIn") != p.get("priceIn")) or
+                    (p.get("priceOut") is not None and m.get("priceOut") != p.get("priceOut"))):
+                price_changes.append((m, p))
+        for p in prev_models:
+            if p["id"] not in cur_map:
+                removed.append(p)
+        elo_changes.sort(key=lambda x: -abs(x[2]))
+        cn_changes.sort(key=lambda x: -abs(x[2]))
+        n_up = sum(1 for x in elo_changes if x[2] > 0)
+        n_down = len(elo_changes) - n_up
+        summary = (f"本期 {updated} 快照与 {prev_date} 相比："
+                   f"{len(elo_changes)} 个模型竞技场 Elo 变化（{n_up} 升 {n_down} 降），"
+                   f"{len(cn_changes)} 个模型中文能力变化，{len(price_changes)} 个模型调整 API 价格"
+                   + (f"，新增收录 {len(added)} 个模型" if added else "")
+                   + (f"，移出 {len(removed)} 个模型" if removed else "") + "。")
+        sections = []
+        if elo_changes:
+            rows = "".join(
+                f'<tr><td><a class="r-model" href="{model_href(m)}">{esc(m["name"])}</a>'
+                f'<span class="r-vendor">{esc(m.get("provider", ""))}</span></td>'
+                f'<td>{esc(fmt_num(p.get("elo")))}</td><td>{esc(fmt_num(m.get("elo")))}</td>'
+                f'<td><span class="{"diff-up" if dv > 0 else "diff-down"}">'
+                f'{"▲ +" if dv > 0 else "▼ "}{dv}</span></td></tr>'
+                for m, p, dv in elo_changes[:20])
+            more = f"（仅展示变化幅度前 {min(20, len(elo_changes))} 项，完整列表见页面数据）" if len(elo_changes) > 20 else ""
+            sections.append(
+                '<section class="card r-section"><h2>竞技场 Elo 变化</h2>'
+                '<p class="sub">LMArena 人类偏好盲测评分，按变化幅度排序' + more + '</p>'
+                '<div class="table-wrap"><table class="r-table"><thead><tr><th>模型</th><th>上期</th>'
+                f'<th>本期</th><th>变化</th></tr></thead><tbody>{rows}</tbody></table></div></section>')
+        if price_changes:
+            rows = "".join(
+                f'<tr><td><a class="r-model" href="{model_href(m)}">{esc(m["name"])}</a>'
+                f'<span class="r-vendor">{esc(m.get("provider", ""))}</span></td>'
+                f'<td>{esc(fmt_cny(p.get("priceIn")))} → {esc(fmt_cny(m.get("priceIn")))}</td>'
+                f'<td>{esc(fmt_cny(p.get("priceOut")))} → {esc(fmt_cny(m.get("priceOut")))}</td></tr>'
+                for m, p in price_changes[:20])
+            sections.append(
+                '<section class="card r-section"><h2>API 价格调整</h2>'
+                '<p class="sub">每百万 tokens 价格，按人民币折算</p>'
+                '<div class="table-wrap"><table class="r-table"><thead><tr><th>模型</th>'
+                f'<th>输入价格</th><th>输出价格</th></tr></thead><tbody>{rows}</tbody></table></div></section>')
+        if added:
+            rows = "".join(
+                f'<tr><td><a class="r-model" href="{model_href(m)}">{esc(m["name"])}</a>'
+                f'<span class="r-vendor">{esc(m.get("provider", ""))}</span></td>'
+                f'<td>{esc(fmt_num(m.get("elo")))}</td>'
+                f'<td>{esc(fmt_num(m.get("superclue")))}</td>'
+                f'<td>{esc(fmt_cny(m.get("priceOut")))}</td></tr>'
+                for m in added)
+            sections.append(
+                '<section class="card r-section"><h2>本期新增收录</h2><p class="sub">新进入榜单的模型</p>'
+                '<div class="table-wrap"><table class="r-table"><thead><tr><th>模型</th><th>竞技场 Elo</th>'
+                f'<th>SuperCLUE</th><th>输出价</th></tr></thead><tbody>{rows}</tbody></table></div></section>')
+        if not sections:
+            sections.append('<section class="card r-section">'
+                            '<h2>本期榜单保持稳定</h2>'
+                            f'<p class="sub">与 {esc(prev_date)} 快照相比，Elo、中文能力与 API 价格均无变化。</p></section>')
+        body = "".join(sections)
+        doc = set_head(
+            doc,
+            title=f"榜单变化周报 {prev_date} → {updated}：{len(elo_changes)} 个模型 Elo 变化 | MaaS Rank",
+            desc=summary)
+        mapping = {
+            "rDesc": esc(summary),
+            "rRange": f"对比区间 <b>{esc(prev_date)} → {esc(updated)}</b>",
+            "rCount": f"收录模型 <b>{len(cur)}</b> 个",
+            "rUpdated": f"数据快照 <b>{esc(updated)}</b>",
+            "rBody": body,
+        }
+    # 首屏直接展示内容；加载态默认隐藏，JS 接管后行为不变
+    doc = doc.replace('<section class="hero" id="viewLoading">',
+                      '<section class="hero" id="viewLoading" hidden>')
+    doc = doc.replace('<section class="hero" id="viewContent" hidden>',
+                      '<section class="hero" id="viewContent">')
+    doc = inject_ids(doc, mapping)
+    with open(path, "w", encoding="utf-8") as f:
+        f.write(doc)
+    print(f"[ok] report.html 预渲染：{mapping.get('rDesc', '')[:40]}…")
+
+
 def main():
     if not MODELS:
         print("[error] data/models.json 无数据", file=sys.stderr)
@@ -1537,6 +1694,7 @@ def main():
     prerender_pricing()
     prerender_articles()
     prerender_about()
+    prerender_report()
     gen_model_pages()
     cleanup_weekly_articles()
     rewrite_article_model_links()

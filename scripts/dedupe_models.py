@@ -22,11 +22,29 @@ FIELDS = ("elo", "superclue", "priceIn", "priceOut", "context", "speed",
           "bench", "dims", "release", "desc", "provider", "region", "open")
 
 
+# 同一实体、不同命名的显式合并（别名 id -> 规范 id）
+MERGE_ALIASES = {
+    "hy3": "hunyuan-hy3",
+}
+
+
 def canon(s: str) -> str:
+    """归一键：空白/下划线→连字符，数字间的点号也折叠为连字符。
+
+    这样 "claude opus 4.6" / "claude-opus-4.6" / "claude-opus-4-6"
+    都会归到 "claude-opus-4-6"；同时保留 "+" 等符号，避免把
+    "command-r+" 与 "command-r" 这类真正不同的型号误合并。
+    """
     s = str(s).lower().strip()
     s = re.sub(r"[\s_]+", "-", s)
     s = re.sub(r"-+", "-", s).strip("-")
+    s = re.sub(r"(\d)\.(\d)", r"\1-\2", s)
     return s
+
+
+def api_style(mid: str) -> int:
+    """规范 API 形态（纯小写字母数字与连字符）优先于带空格/下划线/点号的写法。"""
+    return 1 if re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", mid) else 0
 
 
 def completeness(m: dict) -> int:
@@ -39,8 +57,10 @@ def completeness(m: dict) -> int:
 
 
 def pick_canonical(group: list[dict]) -> dict:
+    preferred = set(MERGE_ALIASES.values())
+
     def sort_key(m):
-        return (m["id"] == canon(m["id"]), completeness(m), m.get("elo") or 0)
+        return (m["id"] in preferred, api_style(m["id"]), completeness(m), m.get("elo") or 0)
     return sorted(group, key=sort_key, reverse=True)[0]
 
 
@@ -69,8 +89,17 @@ def merge_group(group: list[dict]) -> dict:
 
 def dedupe_model_list(models: list[dict]) -> tuple[list[dict], list[tuple]]:
     groups: dict[str, list[dict]] = {}
-    for m in models:
-        groups.setdefault(canon(m["id"]), []).append(m)
+    first_pos: dict[str, int] = {}
+    for i, m in enumerate(models):
+        k = canon(m["id"])
+        groups.setdefault(k, []).append(m)
+        first_pos.setdefault(k, i)
+    # 显式别名合并：别名 id 归入规范 id 所在组
+    for alias, target in MERGE_ALIASES.items():
+        ak, tk = canon(alias), canon(target)
+        if ak != tk and ak in groups and tk in groups:
+            groups[tk].extend(groups.pop(ak))
+            first_pos[tk] = min(first_pos[tk], first_pos.pop(ak))
     out, merged_pairs = [], []
     for key, g in groups.items():
         if len(g) == 1:
@@ -78,33 +107,33 @@ def dedupe_model_list(models: list[dict]) -> tuple[list[dict], list[tuple]]:
         else:
             out.append(merge_group(g))
             merged_pairs.append((key, [m["id"] for m in g]))
-    # 保持原有相对顺序
-    order = {m["id"]: i for i, m in enumerate(models)}
-    out.sort(key=lambda m: order.get(m["id"], 10**9))
+    # 保持原有相对顺序（取组内首次出现的位置）
+    out.sort(key=lambda m: first_pos.get(canon(m["id"]), 10**9))
     return out, merged_pairs
 
 
 def dedupe_snapshot_models(models: list) -> list:
-    """快照里的模型行可能是 dict（含 id）。按规范键去重，保留 Elo 最高者。"""
+    """快照里的模型行（含 id）按同一规则去重，保留规范条目。"""
     if not models or not isinstance(models[0], dict) or "id" not in models[0]:
         return models
+    alias_key = {canon(a): canon(t) for a, t in MERGE_ALIASES.items()}
+    preferred = set(MERGE_ALIASES.values())
     groups: dict[str, list] = {}
     for m in models:
-        groups.setdefault(canon(m["id"]), []).append(m)
-    out = []
-    for g in groups.values():
-        best = max(g, key=lambda m: m.get("elo") or 0)
-        if best["id"] != canon(best["id"]):
-            best = dict(best)
-            best["id"] = canon(best["id"])
-        out.append(best)
-    # 按规范键排序稳定性不敏感——保持首次出现顺序
-    seen, ordered = set(), []
+        k = alias_key.get(canon(m["id"]), canon(m["id"]))
+        groups.setdefault(k, []).append(m)
+
+    def snap_key(m):
+        return (m["id"] in preferred, api_style(m["id"]), m.get("elo") or 0)
+
+    best = {k: max(g, key=snap_key) for k, g in groups.items()}
+    ordered, seen = [], set()
     for m in models:
-        k = canon(m["id"])
-        if k not in seen:
-            seen.add(k)
-            ordered.append(next(x for x in out if canon(x["id"]) == k))
+        k = alias_key.get(canon(m["id"]), canon(m["id"]))
+        if k in seen:
+            continue
+        seen.add(k)
+        ordered.append(best[k])
     return ordered
 
 

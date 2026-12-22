@@ -2,7 +2,7 @@
   "meta": {
     "name": "MaaS Rank · 数据快照",
     "updated": "2026-12-22",
-    "note": "榜单数据自动更新：Elo 来自 LMArena（数据期 2026-12-20）；中文能力来自 SuperCLUE（2026年11月）；API 价格 155 款官网直采/核录（核验于 2026年12月22日），其余沿用 SuperCLUE 2026年7月 价格表；未抓取到的字段保留上次快照。",
+    "note": "榜单数据自动更新：Elo 来自 LMArena（数据期 2026-12-20）；中文能力来自 SuperCLUE（2026年11月）；API 价格 146 款官网直采/核录（核验于 2026年12月22日），其余沿用 SuperCLUE 2026年7月 价格表；未抓取到的字段保留上次快照。",
     "exchangeRate": 7.2,
     "sources": [
       {
@@ -55,14 +55,14 @@
       },
       "price": {
         "label": "API 价格",
-        "source": "155 款官网直采（当日核验，取官方刊例价，口径见各模型价格说明）；其余国产：SuperCLUE 价格库（元/百万tokens，官方人民币报价）；海外模型：厂商官方美元定价，按 $1≈¥7.2 折算展示",
+        "source": "146 款官网直采（当日核验，取官方刊例价，口径见各模型价格说明）；其余国产：SuperCLUE 价格库（元/百万tokens，官方人民币报价）；海外模型：厂商官方美元定价，按 $1≈¥7.2 折算展示",
         "date": "2026年12月22日",
         "kind": "官方",
-        "note": "155 款官网直采（当日核验），其余沿用 SuperCLUE 2026年7月 价格表",
+        "note": "146 款官网直采（当日核验），其余沿用 SuperCLUE 2026年7月 价格表",
         "stale": false,
         "coverage": {
-          "priced": 164,
-          "total": 456
+          "priced": 153,
+          "total": 442
         }
       }
     },
@@ -260,7 +260,11 @@
       "priceCurrency": "USD",
       "priceSource": "官网",
       "priceDate": "2026年12月22日",
-      "priceNote": "官方美元定价（$/百万 tokens，标准档）"
+      "priceNote": "官方美元定价（$/百万 tokens，标准档）",
+      "aliases": [
+        "claude opus 4.6",
+        "Claude opus 4.6"
+      ]
     },
     {
       "id": "gemini-helium",
@@ -273,22 +277,6 @@
       "priceIn": 1.5,
       "priceOut": 7.5,
       "priceCacheHit": 0.075,
-      "priceCurrency": "USD",
-      "priceSource": "官网",
-      "priceDate": "2026年12月22日",
-      "priceNote": "官方美元定价（$/百万 tokens，标准档）"
-    },
-    {
-      "id": "claude opus 4.6",
-      "name": "Claude opus 4.6",
-      "provider": "Anthropic",
-      "region": "overseas",
-      "open": false,
-      "elo": 1501,
-      "desc": "来自 Anthropic 的模型，竞技场 Elo 1502 分。数据每周自动更新。",
-      "priceIn": 5,
-      "priceOut": 25,
-      "priceCacheHit": 0.5,
       "priceCurrency": "USD",
       "priceSource": "官网",
       "priceDate": "2026年12月22日",
@@ -412,23 +400,11 @@
       "priceCurrency": "USD",
       "priceSource": "官网",
       "priceDate": "2026年12月22日",
-      "priceNote": "官方美元定价（$/百万 tokens，标准档）"
-    },
-    {
-      "id": "claude opus 4.7",
-      "name": "Claude opus 4.7",
-      "provider": "Anthropic",
-      "region": "overseas",
-      "open": false,
-      "elo": 1490,
-      "desc": "来自 Anthropic 的模型，竞技场 Elo 1490 分。数据每周自动更新。",
-      "priceIn": 5,
-      "priceOut": 25,
-      "priceCacheHit": 0.5,
-      "priceCurrency": "USD",
-      "priceSource": "官网",
-      "priceDate": "2026年12月22日",
-      "priceNote": "官方美元定价（$/百万 tokens，标准档）"
+      "priceNote": "官方美元定价（$/百万 tokens，标准档）",
+      "aliases": [
+        "claude opus 4.7",
+        "Claude opus 4.7"
+      ]
     },
     {
       "id": "gemini-3.7-flash",
@@ -917,7 +893,13 @@
       "priceCurrency": "USD",
       "priceSource": "官网",
       "priceDate": "2026年12月22日",
-      "priceNote": "官方美元定价（$/百万 tokens，标准档）"
+      "priceNote": "官方美元定价（$/百万 tokens，标准档）",
+      "context": 1000000,
+      "speed": 72,
+      "release": "2026-05",
+      "aliases": [
+        "claude-opus-4.8"
+      ]
     },
     {
       "id": "mimo-v2.5-pro",
@@ -999,21 +981,6 @@
       "priceNote": "分段定价共 2 档（输入长度 [0, 32K)：¥6/¥24 起），此处取最高档（输入长度 ≥32K）"
     },
     {
-      "id": "claude-opus-4.8",
-      "name": "Claude Opus 4.8",
-      "provider": "Anthropic",
-      "open": false,
-      "region": "overseas",
-      "desc": "编码、智能体与计算机使用旗舰",
-      "release": "2026-05",
-      "elo": 1462,
-      "priceIn": 5.0,
-      "priceOut": 25.0,
-      "context": 1000000,
-      "speed": 72,
-      "priceDate": "2026年7月"
-    },
-    {
       "id": "kimi k3.1 pro",
       "name": "Kimi k3.1 pro",
       "provider": "月之暗面",
@@ -1059,28 +1026,6 @@
       "priceNote": "官方美元定价（$/百万 tokens，标准档）"
     },
     {
-      "id": "claude-sonnet-4.6",
-      "name": "Claude Sonnet 4.6",
-      "provider": "Anthropic",
-      "open": false,
-      "region": "overseas",
-      "desc": "生产级主力，写作与编码均衡",
-      "release": "2026-03",
-      "elo": 1458,
-      "priceIn": 3,
-      "priceOut": 15,
-      "context": 1000000,
-      "speed": 80,
-      "est": {
-        "speed": true
-      },
-      "priceDate": "2026年12月22日",
-      "priceCacheHit": 0.3,
-      "priceCurrency": "USD",
-      "priceSource": "官网",
-      "priceNote": "官方美元定价（$/百万 tokens，标准档）"
-    },
-    {
       "id": "claude-sonnet-4-6",
       "name": "Claude Sonnet 4.6",
       "provider": "Anthropic",
@@ -1094,7 +1039,13 @@
       "priceCurrency": "USD",
       "priceSource": "官网",
       "priceDate": "2026年12月22日",
-      "priceNote": "官方美元定价（$/百万 tokens，标准档）"
+      "priceNote": "官方美元定价（$/百万 tokens，标准档）",
+      "context": 1000000,
+      "speed": 80,
+      "release": "2026-03",
+      "aliases": [
+        "claude-sonnet-4.6"
+      ]
     },
     {
       "id": "gpt-5.6-sol",
@@ -1251,7 +1202,11 @@
       "priceCurrency": "USD",
       "priceSource": "官网",
       "priceDate": "2026年12月22日",
-      "priceNote": "官方美元定价（$/百万 tokens，标准档）"
+      "priceNote": "官方美元定价（$/百万 tokens，标准档）",
+      "aliases": [
+        "claude opus 4.5",
+        "Claude opus 4.5"
+      ]
     },
     {
       "id": "mimo-v2.6-flash",
@@ -1328,22 +1283,6 @@
         "dola seed 2.0 pro",
         "Dola seed 2.0 pro"
       ]
-    },
-    {
-      "id": "claude opus 4.5",
-      "name": "Claude opus 4.5",
-      "provider": "Anthropic",
-      "region": "overseas",
-      "open": false,
-      "elo": 1448,
-      "desc": "来自 Anthropic 的模型，竞技场 Elo 1451 分。数据每周自动更新。",
-      "priceIn": 5,
-      "priceOut": 25,
-      "priceCacheHit": 0.5,
-      "priceCurrency": "USD",
-      "priceSource": "官网",
-      "priceDate": "2026年12月22日",
-      "priceNote": "官方美元定价（$/百万 tokens，标准档）"
     },
     {
       "id": "grok-4.5",
@@ -1633,19 +1572,6 @@
       "priceNote": "官方美元定价（$/百万 tokens，标准档）"
     },
     {
-      "id": "hy3",
-      "name": "Hy3",
-      "provider": "腾讯",
-      "region": "china",
-      "open": true,
-      "elo": 1441,
-      "desc": "来自 腾讯 的模型，竞技场 Elo 1442 分。数据每周自动更新。",
-      "priceIn": 1.0,
-      "priceOut": 4.0,
-      "priceCurrency": "CNY",
-      "priceDate": "2026年7月"
-    },
-    {
       "id": "hunyuan-hy3",
       "name": "混元 Hy3",
       "provider": "腾讯",
@@ -1662,7 +1588,11 @@
         "speed": true
       },
       "priceCurrency": "CNY",
-      "priceDate": "2026年7月"
+      "priceDate": "2026年7月",
+      "aliases": [
+        "hy3",
+        "Hy3"
+      ]
     },
     {
       "id": "glm-4.6",
@@ -1696,7 +1626,11 @@
       "priceCurrency": "USD",
       "priceSource": "官网",
       "priceDate": "2026年12月22日",
-      "priceNote": "官方美元定价（$/百万 tokens，标准档）"
+      "priceNote": "官方美元定价（$/百万 tokens，标准档）",
+      "aliases": [
+        "claude sonnet 4.5",
+        "Claude sonnet 4.5"
+      ]
     },
     {
       "id": "gpt-5.2-chat",
@@ -1792,7 +1726,11 @@
       "priceCurrency": "USD",
       "priceSource": "官网",
       "priceDate": "2026年12月22日",
-      "priceNote": "官方美元定价（$/百万 tokens，标准档）"
+      "priceNote": "官方美元定价（$/百万 tokens，标准档）",
+      "aliases": [
+        "claude opus 4.1",
+        "Claude opus 4.1"
+      ]
     },
     {
       "id": "mimo-v2-pro",
@@ -1846,22 +1784,6 @@
         "gemma 4 26b a4b",
         "Gemma 4 26b a4b"
       ]
-    },
-    {
-      "id": "claude sonnet 4.5",
-      "name": "Claude sonnet 4.5",
-      "provider": "Anthropic",
-      "region": "overseas",
-      "open": false,
-      "elo": 1434,
-      "desc": "来自 Anthropic 的模型，竞技场 Elo 1438 分。数据每周自动更新。",
-      "priceIn": 3,
-      "priceOut": 15,
-      "priceCacheHit": 0.3,
-      "priceCurrency": "USD",
-      "priceSource": "官网",
-      "priceDate": "2026年12月22日",
-      "priceNote": "官方美元定价（$/百万 tokens，标准档）"
     },
     {
       "id": "deepseek-v4-flash",
@@ -2266,22 +2188,6 @@
       "desc": "来自 阿里云 的模型，竞技场 Elo 1419 分。数据每周自动更新。"
     },
     {
-      "id": "claude opus 4.1",
-      "name": "Claude opus 4.1",
-      "provider": "Anthropic",
-      "region": "overseas",
-      "open": false,
-      "elo": 1419,
-      "desc": "来自 Anthropic 的模型，竞技场 Elo 1419 分。数据每周自动更新。",
-      "priceIn": 15,
-      "priceOut": 75,
-      "priceCacheHit": 1.5,
-      "priceCurrency": "USD",
-      "priceSource": "官网",
-      "priceDate": "2026年12月22日",
-      "priceNote": "官方美元定价（$/百万 tokens，标准档）"
-    },
-    {
       "id": "qwen3-235b-a22b",
       "name": "Qwen3 235b A22b",
       "provider": "阿里云",
@@ -2512,7 +2418,11 @@
       "priceCurrency": "USD",
       "priceSource": "官网",
       "priceDate": "2026年12月22日",
-      "priceNote": "官方美元定价（$/百万 tokens，标准档）"
+      "priceNote": "官方美元定价（$/百万 tokens，标准档）",
+      "aliases": [
+        "grok 4.1 fast",
+        "Grok 4.1 fast"
+      ]
     },
     {
       "id": "gemini-2.5-flash-09",
@@ -2582,22 +2492,6 @@
       "priceSource": "官网",
       "priceDate": "2026年12月22日",
       "priceNote": "分段定价共 4 档（¥0.6/¥4.8 起），此处取最高档"
-    },
-    {
-      "id": "grok 4.1 fast",
-      "name": "Grok 4.1 fast",
-      "provider": "xAI",
-      "region": "overseas",
-      "open": false,
-      "elo": 1408,
-      "desc": "来自 xAI 的模型，竞技场 Elo 1408 分。数据每周自动更新。",
-      "priceIn": 0.2,
-      "priceOut": 0.5,
-      "priceCacheHit": null,
-      "priceCurrency": "USD",
-      "priceSource": "官网",
-      "priceDate": "2026年12月22日",
-      "priceNote": "官方美元定价（$/百万 tokens，标准档）"
     },
     {
       "id": "nvidia-nemotron-3.5-super-vl-120b-a12b-nvfp4",
@@ -2932,7 +2826,11 @@
       "priceCurrency": "USD",
       "priceSource": "官网",
       "priceDate": "2026年12月22日",
-      "priceNote": "官方美元定价（$/百万 tokens，标准档）"
+      "priceNote": "官方美元定价（$/百万 tokens，标准档）",
+      "aliases": [
+        "claude haiku 4.5",
+        "Claude haiku 4.5"
+      ]
     },
     {
       "id": "mai-1",
@@ -2942,22 +2840,6 @@
       "open": false,
       "elo": 1397,
       "desc": "来自 Microsoft-Ai 的模型，竞技场 Elo 1397 分。数据每周自动更新。"
-    },
-    {
-      "id": "claude haiku 4.5",
-      "name": "Claude haiku 4.5",
-      "provider": "Anthropic",
-      "region": "overseas",
-      "open": false,
-      "elo": 1397,
-      "desc": "来自 Anthropic 的模型，竞技场 Elo 1397 分。数据每周自动更新。",
-      "priceIn": 1,
-      "priceOut": 5,
-      "priceCacheHit": 0.1,
-      "priceCurrency": "USD",
-      "priceSource": "官网",
-      "priceDate": "2026年12月22日",
-      "priceNote": "官方美元定价（$/百万 tokens，标准档）"
     },
     {
       "id": "qwen3.5-35b-a3b",
@@ -3998,7 +3880,11 @@
       "region": "overseas",
       "open": false,
       "elo": 1319,
-      "desc": "来自 Anthropic 的模型，竞技场 Elo 1315 分。数据每周自动更新。"
+      "desc": "来自 Anthropic 的模型，竞技场 Elo 1315 分。数据每周自动更新。",
+      "aliases": [
+        "claude 3.7 sonnet",
+        "Claude 3.7 sonnet"
+      ]
     },
     {
       "id": "gemini 1.5 pro",
@@ -4026,15 +3912,6 @@
       "open": true,
       "elo": 1314,
       "desc": "来自 NVIDIA 的模型，竞技场 Elo 1308 分。数据每周自动更新。"
-    },
-    {
-      "id": "claude 3.7 sonnet",
-      "name": "Claude 3.7 sonnet",
-      "provider": "Anthropic",
-      "region": "overseas",
-      "open": false,
-      "elo": 1314,
-      "desc": "来自 Anthropic 的模型，竞技场 Elo 1314 分。数据每周自动更新。"
     },
     {
       "id": "olmo-3.1-32b-instruct",
@@ -4098,7 +3975,11 @@
       "priceCurrency": "USD",
       "priceSource": "官网",
       "priceDate": "2026年12月22日",
-      "priceNote": "官方美元定价（$/百万 tokens，标准档）"
+      "priceNote": "官方美元定价（$/百万 tokens，标准档）",
+      "aliases": [
+        "claude 3.5 sonnet",
+        "Claude 3.5 sonnet"
+      ]
     },
     {
       "id": "olmo-3-32b-think",
@@ -4121,22 +4002,6 @@
       "open": false,
       "elo": 1299,
       "desc": "来自 阿里云 的模型，竞技场 Elo 1299 分。数据每周自动更新。"
-    },
-    {
-      "id": "claude 3.5 sonnet",
-      "name": "Claude 3.5 sonnet",
-      "provider": "Anthropic",
-      "region": "overseas",
-      "open": false,
-      "elo": 1298,
-      "desc": "来自 Anthropic 的模型，竞技场 Elo 1298 分。数据每周自动更新。",
-      "priceIn": 3,
-      "priceOut": 15,
-      "priceCacheHit": 0.3,
-      "priceCurrency": "USD",
-      "priceSource": "官网",
-      "priceDate": "2026年12月22日",
-      "priceNote": "官方美元定价（$/百万 tokens，标准档）"
     },
     {
       "id": "granite-4.2-3b",
@@ -4611,7 +4476,11 @@
       "region": "overseas",
       "open": false,
       "elo": 1257,
-      "desc": "来自 Anthropic 的模型，竞技场 Elo 1255 分。数据每周自动更新。"
+      "desc": "来自 Anthropic 的模型，竞技场 Elo 1255 分。数据每周自动更新。",
+      "aliases": [
+        "claude 3.5 haiku",
+        "Claude 3.5 haiku"
+      ]
     },
     {
       "id": "llama-3.1-tulu-3-70b",
@@ -4634,15 +4503,6 @@
       "open": false,
       "elo": 1255,
       "desc": "来自 Mistral AI 的模型，竞技场 Elo 1254 分。数据每周自动更新。"
-    },
-    {
-      "id": "claude 3.5 haiku",
-      "name": "Claude 3.5 haiku",
-      "provider": "Anthropic",
-      "region": "overseas",
-      "open": false,
-      "elo": 1255,
-      "desc": "来自 Anthropic 的模型，竞技场 Elo 1255 分。数据每周自动更新。"
     },
     {
       "id": "magistral medium",
@@ -5179,7 +5039,11 @@
       "region": "overseas",
       "open": true,
       "elo": 1170,
-      "desc": "来自 其他 的模型，竞技场 Elo 1159 分。数据每周自动更新。"
+      "desc": "来自 其他 的模型，竞技场 Elo 1159 分。数据每周自动更新。",
+      "aliases": [
+        "internlm2.5 20b chat",
+        "Internlm2.5 20b chat"
+      ]
     },
     {
       "id": "llama-3-8b-instruct",
@@ -5215,15 +5079,6 @@
         "mixtral 8x22b instruct v0.1",
         "Mixtral 8x22b instruct v0.1"
       ]
-    },
-    {
-      "id": "internlm2.5 20b chat",
-      "name": "Internlm2.5 20b chat",
-      "provider": "其他",
-      "region": "overseas",
-      "open": true,
-      "elo": 1158,
-      "desc": "来自 其他 的模型，竞技场 Elo 1158 分。数据每周自动更新。"
     },
     {
       "id": "gemma-2-2b-it",

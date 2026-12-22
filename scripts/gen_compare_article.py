@@ -275,7 +275,7 @@ def build_sections(models, by_id, history, used_period="最近一期"):
     cur_rows = "".join(
         f"<tr><td>{LABELS[t]}</td><td><b>{by_id[t].get('elo') if by_id[t].get('elo') is not None else '—'}</b></td>"
         f"<td>{'开源' if by_id[t].get('open') else '闭源'}</td>"
-        f"<td>{(by_id[t].get('context') or 0) // 1000}k</td>"
+        f"<td>{(str(by_id[t].get('context') // 1000) + 'k') if by_id[t].get('context') else '未收录'}</td>"
         f"<td>{fmt_val(by_id[t].get('superclue'), 1)}</td></tr>"
         for t in TARGETS
     )
@@ -338,7 +338,7 @@ def build_sections(models, by_id, history, used_period="最近一期"):
     best_coding = winner_of("coding")
     best_math = winner_of("math")
     best_hallu = winner_of("hallu")
-    best_price = priced[0][0] if priced else None
+    best_price = max(priced, key=lambda x: x[1])[0] if priced else None
     best_elo = max(TARGETS, key=lambda t: by_id[t].get("elo") or 0)
 
     def li(scenario, tid, reason):

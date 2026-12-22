@@ -650,8 +650,12 @@ def normalize_family(name: str) -> str:
 
 
 def canon_id(s: str) -> str:
-    """宽松规范化：忽略大小写与分隔符，用于模型名匹配。"""
-    return re.sub(r"[^a-z0-9.\u4e00-\u9fff]", "", str(s).lower())
+    """宽松规范化：忽略大小写与分隔符（含小数点），用于模型名匹配。
+
+    注意必须同时去掉 "."：LMArena 会把 "claude-opus-4-6" 写成 "claude opus 4.6"，
+    若保留点号则两者规范形不同，会被误判为两个模型并重复收录。
+    """
+    return re.sub(r"[^a-z0-9\u4e00-\u9fff]", "", str(s).lower())
 
 
 def pretty_name(key: str) -> str:
@@ -999,6 +1003,17 @@ def main() -> int:
     if n_added:
         changes.append(f"+新增 {n_added} 个模型（家族归并后 LMArena 全量同步）")
         log(f"  ✓ 新增 {n_added} 个模型，当前共 {len(data['models'])} 个")
+    # 去重兜底：若数据源仍以不同命名风格（空格/点号/连字符）带来同一实体，直接合并
+    try:
+        import dedupe_models as _dedupe
+        merged_models, merged_pairs = _dedupe.dedupe_model_list(data["models"])
+        if merged_pairs:
+            data["models"] = merged_models
+            for mk, mids in merged_pairs:
+                changes.append(f"合并重复模型：{mk}（{' + '.join(mids)}）")
+            log(f"  ✓ 去重合并 {len(merged_pairs)} 组重复模型，当前共 {len(data['models'])} 个")
+    except Exception as e:  # noqa: BLE001
+        log(f"  ⚠ 去重步骤失败（不影响本次更新）：{e}")
     # 按 Elo 降序重排（前端自行排序不受影响，仅便于人工审阅与快照对比）
     data["models"].sort(
         key=lambda m: m.get("elo") if m.get("elo") is not None else -1, reverse=True)

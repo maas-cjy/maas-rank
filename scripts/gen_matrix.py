@@ -285,9 +285,10 @@ def build_provider_page(prov, all_providers, all_pairs):
 
     q2 = f"{pname} 有开源模型吗？"
     if opened:
-        names = "、".join(x["name"] for x in opened[:5])
+        rest_names = [x["name"] for x in opened[1:6]]
+        rest_txt = (f"，其他还包括 {'、'.join(rest_names)} 等" if rest_names else "")
         a2 = (f"有。{pname} 在本站收录的 {n} 款模型中，开源模型 {len(opened)} 款，Elo 最高的是 {opened[0]['name']}"
-              f"（{fmt_num(opened[0].get('elo'))} 分），其他还包括 {names} 等。"
+              f"（{fmt_num(opened[0].get('elo'))} 分）{rest_txt}。"
               f"完整开源模型见 <a href=\"../best/open-source.html\">开源大模型排行榜</a>。")
     else:
         a2 = (f"没有。本站收录的 {pname} 旗下 {n} 款模型目前均为闭源模型，"
@@ -309,10 +310,12 @@ def build_provider_page(prov, all_providers, all_pairs):
     if ctx_models:
         longest = ctx_models[0]
         q4 = f"{pname} 哪些模型支持长上下文？"
-        lst = "、".join(f"{m['name']}（{fmt_ctx(m.get('context'))}）" for m in ctx_models[:4])
+        rest_ctx = ctx_models[1:5]
+        lst = "、".join(f"{m['name']}（{fmt_ctx(m.get('context'))}）" for m in rest_ctx)
         a4 = (f"本站收录了 {len(ctx_models)} 款 {pname} 模型的上下文窗口数据，其中最大的是 {longest['name']}，"
-              f"支持 {fmt_ctx(longest.get('context'))} tokens；其余包括 {lst}。"
-              f"更多长上下文模型见 <a href=\"../best/long-context.html\">长上下文大模型排行</a>。")
+              f"支持 {fmt_ctx(longest.get('context'))} tokens"
+              + (f"；其余 1 款为 {lst}。" if len(rest_ctx) == 1 else (f"；其余 {len(rest_ctx)} 款包括 {lst}。" if lst else "。"))
+              + f"更多长上下文模型见 <a href=\"../best/long-context.html\">长上下文大模型排行</a>。")
         faq.append((q4, a4))
 
     # ---- 相关厂商 / 相关对比 ----
@@ -427,11 +430,40 @@ def build_compare_page(pair, all_pairs, prov_map):
     if outa is not None and outb is not None and outa != outb:
         price_win = a if outa < outb else b
 
-    # ---- 标题 / 描述 ----
-    title = f"{an} vs {bn}：价格、Elo 排名与上下文对比（{ym}） | MaaS Rank"
-    desc = (f"{an} 与 {bn} 横向对比：竞技场 Elo {fmt_num(elo_a)} vs {fmt_num(elo_b)}，"
-            f"输出价 {price_text(a, 'priceOut')} vs {price_text(b, 'priceOut')}，"
-            f"附参数对照表、成本测算与选型建议。")
+    # ---- 标题 / 描述（只承诺双方都确有数据的指标）----
+    both_elo = elo_a is not None and elo_b is not None
+    both_sc = a.get("superclue") is not None and b.get("superclue") is not None
+    both_bench = a.get("bench") is not None and b.get("bench") is not None
+    both_ctx = a.get("context") is not None and b.get("context") is not None
+    has_price = any(x is not None for x in (outa, outb, ina, inb))
+    title_parts = []
+    if ina is not None or outa is not None or inb is not None or outb is not None:
+        title_parts.append("价格")
+    if both_elo:
+        title_parts.append("Elo 排名")
+    if both_ctx:
+        title_parts.append("上下文")
+    if both_sc:
+        title_parts.append("中文能力")
+    if not title_parts:
+        title_parts.append("参数")
+    if len(title_parts) == 1:
+        title_tail = title_parts[0] + "对比"
+    else:
+        sp = " " if title_parts[-1][:1].isascii() else ""
+        title_tail = "、".join(title_parts[:-1]) + "与" + sp + title_parts[-1] + "对比"
+    title = f"{an} vs {bn}：{title_tail}（{ym}） | MaaS Rank"
+    desc_bits = []
+    if both_elo:
+        desc_bits.append(f"竞技场 Elo {fmt_num(elo_a)} vs {fmt_num(elo_b)}")
+    if has_price:
+        desc_bits.append(f"输出价 {price_text(a, 'priceOut')} vs {price_text(b, 'priceOut')}")
+    if both_sc:
+        desc_bits.append(f"SuperCLUE {fmt_num(a.get('superclue'))} vs {fmt_num(b.get('superclue'))}")
+    if both_ctx:
+        desc_bits.append(f"上下文 {fmt_ctx(a.get('context'))} vs {fmt_ctx(b.get('context'))}")
+    desc = (f"{an} 与 {bn} 横向对比：" + "，".join(desc_bits) + "，"
+            + ("附参数对照表、成本测算与选型建议。" if has_price else "附参数对照表与选型建议。"))
 
     # ---- 结论速览 ----
     verdict = []
@@ -495,22 +527,20 @@ def build_compare_page(pair, all_pairs, prov_map):
             f"{fmt_num(elo_a)}{G.est_mark(a, 'elo')}（第 {rank_a or '—'} 名）",
             f"{fmt_num(elo_b)}{G.est_mark(b, 'elo')}（第 {rank_b or '—'} 名）"),
     ]
-    if a.get("superclue") is not None or b.get("superclue") is not None:
-        comp_rows.append(row("SuperCLUE 中文能力",
-                             fmt_num(a.get("superclue")) if a.get("superclue") is not None else "未收录",
-                             fmt_num(b.get("superclue")) if b.get("superclue") is not None else "未收录"))
-    if a.get("bench") is not None or b.get("bench") is not None:
-        comp_rows.append(row("综合能力分",
-                             fmt_bench(a.get("bench")) if a.get("bench") is not None else "未收录",
-                             fmt_bench(b.get("bench")) if b.get("bench") is not None else "未收录"))
+    missing_cell = "未收录，不参与比较"
+    comp_rows.append(row("SuperCLUE 中文能力",
+                         fmt_num(a.get("superclue")) if a.get("superclue") is not None else missing_cell,
+                         fmt_num(b.get("superclue")) if b.get("superclue") is not None else missing_cell))
+    comp_rows.append(row("综合能力分",
+                         fmt_bench(a.get("bench")) if a.get("bench") is not None else missing_cell,
+                         fmt_bench(b.get("bench")) if b.get("bench") is not None else missing_cell))
     comp_rows.append(row("输入价 / 百万 tokens", price_text(a, "priceIn"), price_text(b, "priceIn")))
     comp_rows.append(row("输出价 / 百万 tokens", price_text(a, "priceOut"), price_text(b, "priceOut")))
     if a.get("priceCacheHit") is not None or b.get("priceCacheHit") is not None:
         comp_rows.append(row("缓存命中价 / 百万 tokens", price_text(a, "priceCacheHit"), price_text(b, "priceCacheHit")))
-    if a.get("context") is not None or b.get("context") is not None:
-        comp_rows.append(row("上下文窗口",
-                             fmt_ctx(a.get("context")) if a.get("context") is not None else "未收录",
-                             fmt_ctx(b.get("context")) if b.get("context") is not None else "未收录"))
+    comp_rows.append(row("上下文窗口",
+                         fmt_ctx(a.get("context")) if a.get("context") is not None else missing_cell,
+                         fmt_ctx(b.get("context")) if b.get("context") is not None else missing_cell))
     if a.get("speed") is not None or b.get("speed") is not None:
         comp_rows.append(row("输出速度",
                              fmt_speed(a.get("speed")) if a.get("speed") is not None else "未收录",
@@ -600,20 +630,33 @@ def build_compare_page(pair, all_pairs, prov_map):
         ld_web, faq_ld(faq),
     ]
 
-    chips = [f'<span class="chip">Elo <b>{fmt_num(elo_a)} vs {fmt_num(elo_b)}</b></span>',
-             f'<span class="chip">输出价 <b>{price_text(a, "priceOut", False)} vs {price_text(b, "priceOut", False)}</b></span>']
-    if a.get("context") is not None or b.get("context") is not None:
+    chips = []
+    if both_elo:
+        chips.append(f'<span class="chip">Elo <b>{fmt_num(elo_a)} vs {fmt_num(elo_b)}</b></span>')
+    if has_price and (outa is not None or outb is not None):
+        chips.append(f'<span class="chip">输出价 <b>{price_text(a, "priceOut", False)} vs {price_text(b, "priceOut", False)}</b></span>')
+    if both_ctx:
         chips.append(f'<span class="chip">上下文 <b>{fmt_ctx(a.get("context"))} vs {fmt_ctx(b.get("context"))}</b></span>')
     chips.append(f'<span class="chip">数据快照 <b>{esc(G.META.get("updated", ""))}</b></span>')
+
+    basis_bits = []
+    if both_elo:
+        basis_bits.append("LMArena Elo")
+    if both_sc:
+        basis_bits.append("SuperCLUE 中文测评")
+    if has_price:
+        basis_bits.append("官方定价")
+    hero_basis = "、".join(basis_bits) if basis_bits else "公开参数"
+    hero_offer = "参数对照、成本测算与选型建议" if has_price else "参数对照与选型建议"
 
     crumbs_items = [("首页", "../index.html"), ("模型对比", "../compare.html"), (f"{an} vs {bn}", None)]
 
     body = f"""{crumbs_html(crumbs_items)}
 
   <section class="hero">
-    <h1>{esc(an)} vs {esc(bn)}：价格、能力与上下文对比</h1>
+    <h1>{esc(an)} vs {esc(bn)}：{esc(title_tail)}</h1>
     <div class="hero-meta">{''.join(chips)}</div>
-    <p class="m-desc">{esc(an)} 与 {esc(bn)} 的横向对比：基于 LMArena Elo、SuperCLUE 与官方定价，给出参数对照、成本测算与选型建议。</p>
+    <p class="m-desc">{esc(an)} 与 {esc(bn)} 的横向对比：基于 {esc(hero_basis)}，给出{esc(hero_offer)}。</p>
     <div class="hero-actions">
       <a class="act-btn act-btn-lg" href="../models/{G.slug_of(a['id'])}.html">{esc(an)} 详情</a>
       <a class="act-btn act-btn-lg" href="../models/{G.slug_of(b['id'])}.html">{esc(bn)} 详情</a>
@@ -629,7 +672,7 @@ def build_compare_page(pair, all_pairs, prov_map):
 
   <section class="card">
     <h2>参数并排对比</h2>
-    <p class="sub">数据快照 {esc(G.META.get("updated", ""))} · {price_note_short()} 标注 <span class="est-mark">*</span> 为估算值</p>
+    <p class="sub">数据快照 {esc(G.META.get("updated", ""))} · {price_note_short()} 标注 <span class="est-mark">*</span> 为估算值 · 标注「{missing_cell}」的字段表示本期未收录，不参与该指标的比较</p>
     {comp_table}
   </section>
 
@@ -655,7 +698,7 @@ def build_compare_page(pair, all_pairs, prov_map):
   </section>"""
 
     return page_shell(title=title, desc=desc, url=url, body=body, ld_all=ld_all,
-                      keywords=f"{an}, {bn},模型对比,API价格,Elo,上下文,{pa},{pb}",
+                      keywords=f"{an}, {bn},模型对比" + (",API价格" if has_price else "") + (",Elo" if both_elo else "") + (",上下文" if both_ctx else "") + f",{pa},{pb}",
                       og_alt=f"{an} vs {bn}")
 
 
@@ -675,20 +718,23 @@ def _scene_cheapest():
             f'<td class="num">{i + 1}</td>', model_cell(m),
             f'<td class="num">{p_disp(m, "priceIn")}</td>',
             f'<td class="num">{p_disp(m, "priceOut")}</td>',
+            f'<td class="num">{G.fmt_price(m, "priceOut")}</td>',
             f'<td class="num">{fmt_num(m.get("elo"))}</td>',
             f'<td class="num">{fmt_num(m.get("superclue")) if m.get("superclue") is not None else "—"}</td>',
             f'<td>{G.badge_open(m)}</td>',
         ])
     cols = [("#", True), ("模型", False), ("输入价/M", True), ("输出价/M", True),
+            ("输出价（折合¥）", True),
             ("Elo", True), ("SuperCLUE", True), ("开源", False)]
     free = [m for m in ms if m.get("priceIn") == 0 or m.get("priceOut") == 0]
     cheapest_paid = next((m for m in ms if (G.price_to_cny(m, "priceOut") or 0) > 0), None)
     faq = []
     top = ms[0]
     faq.append((f"目前最便宜的大模型 API 是哪个？",
-                f"按输出价从低到高排序，第一是 {top['name']}（{price_text(top, 'priceOut')}"
+                f"榜单按统一折算为人民币后的输出价从低到高排序（美元按 $1≈¥{G.USD_CNY:g} 折算），"
+                f"第一是 {top['name']}（{price_text(top, 'priceOut')}"
                 + (f"，官方标注{price_text(top, 'priceIn')}" if top.get("priceIn") == 0 else "") + "）。"
-                + (f"其余有公开定价的模型中，输出价最低的付费模型是 {cheapest_paid['name']}（{price_text(cheapest_paid, 'priceOut')}）。" if cheapest_paid else "")
+                + (f"其余有公开定价的模型中，折算输出价最低的付费模型是 {cheapest_paid['name']}（{price_text(cheapest_paid, 'priceOut')}）。" if cheapest_paid else "")
                 + f"价格核验于 {G.price_date_text()}，恢复收费请以官网现价为准。"))
     faq.append((f"为什么榜上只有 {len(ms)} 款模型？",
                 f"本站共收录 {len(G.MODELS)} 个大模型，其中只有 {len(ms)} 款有可核验的官方公开定价；其余未公开报价或需按量询价，"
@@ -700,13 +746,15 @@ def _scene_cheapest():
     return {
         "slug": "cheapest",
         "title": f"最便宜的大模型 API 排行榜（{G.ym_text()}）：{len(ms)} 款低价模型输入输出价格对比 | MaaS Rank",
-        "desc": f"按输出价从低到高盘点 {len(ms)} 款有公开定价的大模型 API：输入价、输出价、Elo 与中文能力一表对比，附最低价与性价比解读。",
+        "desc": f"按统一折算人民币后的输出价（$1≈¥{G.USD_CNY:g}）从低到高盘点 {len(ms)} 款有公开定价的大模型 API：原币种价格、折合价、Elo 与中文能力一表对比，附最低价与性价比解读。",
         "h1": "最便宜的大模型 API 排行",
         "chips": [f'<span class="chip">有公开定价 <b>{len(ms)} 款</b></span>',
                   f'<span class="chip">最低输出价 <b>{price_text(top, "priceOut", False)}</b></span>',
+                  f'<span class="chip">排序口径 <b>折合¥（$1≈¥{G.USD_CNY:g}）</b></span>',
                   f'<span class="chip">价格核验 <b>{esc(G.price_date_text())}</b></span>'],
-        "intro": f"按每百万输出 tokens 价格从低到高排序，汇总 {len(ms)} 款有官方公开定价的大模型 API；"
-                 f"海外模型以美元报价原样展示，价格为 {G.price_date_text()} 核验口径。",
+        "intro": f"按每百万输出 tokens 的<b>折合人民币价格</b>从低到高排序（海外美元报价按 $1≈¥{G.USD_CNY:g} 折算），汇总 {len(ms)} 款有官方公开定价的大模型 API；"
+                 f"表中同时展示官方原币种价格（¥ / $）与折合人民币价格，避免不同币种直接比较造成误读。价格为 {G.price_date_text()} 核验口径。"
+                 f"同一模型的多个量化/精度部署版本（名称带 Nvfp4、Bf16 等后缀）分别列出，能力相近但计费可能不同。",
         "columns": cols, "rows": rows, "faq": faq,
         "picks": [f"最低价：{top['name']}（{price_text(top, 'priceOut')}）",
                   f"Elo 最高的低价选项：{hi['name']}（Elo {fmt_num(hi.get('elo'))}，输出 {price_text(hi, 'priceOut')}）"],

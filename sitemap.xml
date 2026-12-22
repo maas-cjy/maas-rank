@@ -49,13 +49,7 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://maasrank.com/articles/compare-2026-12.html</loc>
-    <lastmod>2026-12-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://maasrank.com/articles/provider-2026-12.html</loc>
+    <loc>https://maasrank.com/articles/weekly-2026-12-22.html</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -67,7 +61,13 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://maasrank.com/articles/weekly-2026-12-22.html</loc>
+    <loc>https://maasrank.com/articles/provider-2026-12.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://maasrank.com/articles/compare-2026-12.html</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -289,12 +289,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://maasrank.com/models/claude-opus-4.6.html</loc>
-    <lastmod>2026-12-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://maasrank.com/models/gemini-3.8-flash.html</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
@@ -326,12 +320,6 @@
   </url>
   <url>
     <loc>https://maasrank.com/models/claude-opus-4-7.html</loc>
-    <lastmod>2026-12-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://maasrank.com/models/claude-opus-4.7.html</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -505,12 +493,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://maasrank.com/models/claude-opus-4.8.html</loc>
-    <lastmod>2026-12-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://maasrank.com/models/kimi-k3.1-pro.html</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
@@ -518,12 +500,6 @@
   </url>
   <url>
     <loc>https://maasrank.com/models/gemini-2.5-pro.html</loc>
-    <lastmod>2026-12-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://maasrank.com/models/claude-sonnet-4.6.html</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -614,12 +590,6 @@
   </url>
   <url>
     <loc>https://maasrank.com/models/dola-seed-2.0-pro.html</loc>
-    <lastmod>2026-12-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://maasrank.com/models/claude-opus-4.5.html</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -727,12 +697,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://maasrank.com/models/hy3.html</loc>
-    <lastmod>2026-12-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://maasrank.com/models/hunyuan-hy3.html</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
@@ -818,12 +782,6 @@
   </url>
   <url>
     <loc>https://maasrank.com/models/gemma-4-26b-a4b.html</loc>
-    <lastmod>2026-12-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://maasrank.com/models/claude-sonnet-4.5.html</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -1021,12 +979,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://maasrank.com/models/claude-opus-4.1.html</loc>
-    <lastmod>2026-12-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://maasrank.com/models/qwen3-235b-a22b.html</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
@@ -1154,12 +1106,6 @@
   </url>
   <url>
     <loc>https://maasrank.com/models/qwen3.5-27b.html</loc>
-    <lastmod>2026-12-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://maasrank.com/models/grok-4.1-fast.html</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -1298,12 +1244,6 @@
   </url>
   <url>
     <loc>https://maasrank.com/models/mai-1.html</loc>
-    <lastmod>2026-12-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://maasrank.com/models/claude-haiku-4.5.html</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -1843,12 +1783,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://maasrank.com/models/claude-3.7-sonnet.html</loc>
-    <lastmod>2026-12-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://maasrank.com/models/olmo-3.1-32b-instruct.html</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
@@ -1886,12 +1820,6 @@
   </url>
   <url>
     <loc>https://maasrank.com/models/qwen2.5-plus.html</loc>
-    <lastmod>2026-12-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://maasrank.com/models/claude-3.5-sonnet.html</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -2138,12 +2066,6 @@
   </url>
   <url>
     <loc>https://maasrank.com/models/magistral.html</loc>
-    <lastmod>2026-12-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://maasrank.com/models/claude-3.5-haiku.html</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -2444,12 +2366,6 @@
   </url>
   <url>
     <loc>https://maasrank.com/models/mixtral-8x22b-instruct-v0.1.html</loc>
-    <lastmod>2026-12-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://maasrank.com/models/internlm2.5-20b-chat.html</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
