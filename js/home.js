@@ -334,6 +334,11 @@
     var meta = R.getMeta();
     document.getElementById('dataDate').textContent = meta.updated;
     document.getElementById('modelCount').textContent = R.getModels().length;
+    var covEl = document.getElementById('priceCoverage');
+    if (covEl) {
+      var pc = R.priceCoverage();
+      if (pc && pc.priced != null) covEl.textContent = pc.priced + ' / ' + pc.total + ' 款';
+    }
     document.getElementById('footDate').textContent = meta.updated;
     renderFreshness(meta);
     var ul = document.getElementById('sources');

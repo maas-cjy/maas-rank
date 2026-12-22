@@ -698,6 +698,7 @@ def prerender_index():
     mapping = {
         "dataDate": esc(updated),
         "modelCount": str(total),
+        "priceCoverage": f"{cov['priced']} / {cov['total']} 款",
         "footDate": esc(updated),
         "dataFreshness": freshness_html(),
         "top3Meta": esc(f"快照 {updated}"),

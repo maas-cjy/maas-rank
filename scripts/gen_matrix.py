@@ -66,15 +66,17 @@ def p_disp(m, field):
 
 
 def price_text(m, field, with_unit=True):
-    """自然语言价格：用于 FAQ / 结论段。"""
+    """自然语言价格：用于 FAQ / 结论段。统一人民币折合价为默认展示，美元原价放括号内。"""
     v = m.get(field)
     unit = "/百万 tokens" if with_unit else ""
     if v is None:
         return "未收录"
     if v == 0:
         return "限时免费"
-    cur = "¥" if m.get("priceCurrency") == "CNY" else "$"
-    return f"{cur}{float(v):.2f}{unit}"
+    if m.get("priceCurrency") == "CNY":
+        return f"¥{float(v):.2f}{unit}"
+    cny = float(v) * G.USD_CNY
+    return f"¥{cny:.2f}（${float(v):.2f}）{unit}"
 
 
 def model_cell(m, prefix="../"):
