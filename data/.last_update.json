@@ -76,7 +76,7 @@
     "deepseek-v4-pro.priceOut 27.0→6.0",
     "deepseek-v4-pro.priceIn 3.0→9.0",
     "deepseek-v4-pro.priceOut 6.0→27.0",
-    "+新增 3 个模型（家族归并后 LMArena 全量同步）",
+    "+新增 4 个模型（家族归并后 LMArena 全量同步）",
     "合并重复模型：muse-spark-1-3（muse-spark-1.3 + muse-spark）",
     "合并重复模型：nvidia-llama-3-3-nemotron-super-49b-v1-5（nvidia-llama-3.3-nemotron-super-49b-v1.5 + llama-3.3-nemotron-super-49b-v1.5）",
     "合并重复模型：llama-3-3-nemotron-49b-super-v1（llama-3.3-nemotron-49b-super-v1 + llama-3.3-nemotron-super-49b-v1）"
