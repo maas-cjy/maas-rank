@@ -499,6 +499,15 @@ def inject_ids(doc, mapping):
     return result
 
 
+
+def inject_jsonld(doc, blocks):
+    """把 JSON-LD 写入 </head> 前（用 LD 标记保证重复运行幂等）。"""
+    doc = re.sub(r"\s*<!-- LD:START -->.*?<!-- LD:END -->", "", doc, flags=re.S)
+    payload = "".join('<script type="application/ld+json">' + json.dumps(b, ensure_ascii=False)
+                      + "</script>\n" for b in blocks)
+    block = "<!-- LD:START -->\n" + payload + "<!-- LD:END -->\n"
+    return doc.replace("</head>", block + "</head>", 1)
+
 def set_head(doc, title=None, desc=None):
     """重写 title / description / og / twitter 标题描述。幂等。"""
     if title is not None:
@@ -754,6 +763,32 @@ def prerender_rank():
         "fieldInfo": field_info_html(),
     }
     doc = inject_ids(doc, mapping)
+
+    top20 = ordered[:20]
+    ld_rank = [
+        {"@context": "https://schema.org", "@type": "Dataset",
+         "name": f"大模型能力与价格排行榜（{ym}）",
+         "description": desc,
+         "url": f"{SITE}/rank.html",
+         "creator": {"@type": "Organization", "name": "MaaS Rank", "url": SITE},
+         "dateModified": updated,
+         "temporalCoverage": ym,
+         "license": "https://creativecommons.org/licenses/by/4.0/",
+         "variableMeasured": ["竞技场 Elo 得分", "SuperCLUE 智能指数", "输入价格（元/百万 tokens）",
+                              "输出价格（元/百万 tokens）", "上下文窗口（tokens）", "输出速度（tokens/秒）"]},
+        {"@context": "https://schema.org", "@type": "BreadcrumbList",
+         "itemListElement": [
+             {"@type": "ListItem", "position": 1, "name": "首页", "item": f"{SITE}/"},
+             {"@type": "ListItem", "position": 2, "name": "大模型排行榜", "item": f"{SITE}/rank.html"}]},
+        {"@context": "https://schema.org", "@type": "ItemList",
+         "name": f"{ym} 大模型 Elo 排行榜 Top 20",
+         "numberOfItems": len(top20),
+         "itemListOrder": "https://schema.org/ItemListOrderDescending",
+         "itemListElement": [
+             {"@type": "ListItem", "position": i + 1, "name": x["name"],
+              "url": f"{SITE}/models/{slug_of(x['id'])}.html"} for i, x in enumerate(top20)]},
+    ]
+    doc = inject_jsonld(doc, ld_rank)
     with open(path, "w", encoding="utf-8") as f:
         f.write(doc)
     print(f"[ok] rank.html 预渲染：{total} 行榜单 + 筛选 chip + 字段口径表")
@@ -783,6 +818,33 @@ def prerender_pricing():
         "footDate": esc(updated),
     }
     doc = inject_ids(doc, mapping)
+
+    ordered_priced = sorted(
+        priced, key=lambda m: (price_to_cny(m, "priceIn") if m.get("priceIn") is not None else 1e18,
+                               price_to_cny(m, "priceOut") if m.get("priceOut") is not None else 1e18))
+    ld_pricing = [
+        {"@context": "https://schema.org", "@type": "Dataset",
+         "name": f"大模型 API 价格表（{ym}）",
+         "description": desc,
+         "url": f"{SITE}/pricing.html",
+         "creator": {"@type": "Organization", "name": "MaaS Rank", "url": SITE},
+         "dateModified": updated,
+         "temporalCoverage": ym,
+         "license": "https://creativecommons.org/licenses/by/4.0/",
+         "variableMeasured": ["输入价格（元/百万 tokens）", "输出价格（元/百万 tokens）", "缓存命中价格（元/百万 tokens）"]},
+        {"@context": "https://schema.org", "@type": "BreadcrumbList",
+         "itemListElement": [
+             {"@type": "ListItem", "position": 1, "name": "首页", "item": f"{SITE}/"},
+             {"@type": "ListItem", "position": 2, "name": "大模型 API 价格表", "item": f"{SITE}/pricing.html"}]},
+        {"@context": "https://schema.org", "@type": "ItemList",
+         "name": f"{ym} 大模型 API 价格表（{len(priced)} 款）",
+         "numberOfItems": len(ordered_priced),
+         "itemListOrder": "https://schema.org/ItemListOrderAscending",
+         "itemListElement": [
+             {"@type": "ListItem", "position": i + 1, "name": x["name"],
+              "url": f"{SITE}/models/{slug_of(x['id'])}.html"} for i, x in enumerate(ordered_priced)]},
+    ]
+    doc = inject_jsonld(doc, ld_pricing)
     # 价格表页此前漏挂统计脚本，顺手补上（analytics.js 内部即百度统计，不重复加载）
     if "js/analytics.js" not in doc:
         doc = doc.replace("</body>", '<script src="js/analytics.js"></script>\n</body>')
