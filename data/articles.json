@@ -1,14 +1,14 @@
 [
   {
-    "file": "weekly-2026-12-22.html",
-    "title": "2026-12-22 榜单解读：GPT 6.3 Astra 领涨 2 分",
+    "file": "compare-2026-12.html",
+    "title": "2026-12 旗舰模型实测：Kimi K3.1 Pro vs Gemini 4 Argon vs DeepSeek V4.1 Flash 五维对比",
     "date": "2026-12-22",
-    "issue": 47,
-    "summary": "第 47 期：本期收录 438 个模型，竞技场第一 GPT 6.3 Astra（1547），本周榜单有新变化，附 Top 10 总览、六维能力看点、价格动向与选型建议。",
+    "issue": null,
+    "summary": "2026-12 更新：基于 SuperCLUE 2026年11月 口径的子维度评分与 LMArena Elo，对 Kimi K3.1 Pro vs Gemini 4 Argon vs DeepSeek V4.1 Flash 做维度雷达、Elo 趋势、价格与性价比的横向对比，给出分场景选型结论，随数据自动更新。",
     "tags": [
-      "周榜解读",
-      "Elo",
-      "选型建议"
+      "模型对比",
+      "维度评测",
+      "大模型选型"
     ]
   },
   {
@@ -36,15 +36,15 @@
     ]
   },
   {
-    "file": "compare-2026-12.html",
-    "title": "2026-12 旗舰模型实测：Kimi K3.1 Pro vs Gemini 4 Argon vs DeepSeek V4.1 Flash 五维对比",
+    "file": "weekly-2026-12-22.html",
+    "title": "2026-12-22 榜单解读：GPT 6.3 Astra 领涨 2 分",
     "date": "2026-12-22",
-    "issue": null,
-    "summary": "2026-12 更新：基于 SuperCLUE 2026年11月 口径的子维度评分与 LMArena Elo，对 Kimi K3.1 Pro vs Gemini 4 Argon vs DeepSeek V4.1 Flash 做维度雷达、Elo 趋势、价格与性价比的横向对比，给出分场景选型结论，随数据自动更新。",
+    "issue": 47,
+    "summary": "第 47 期：本期收录 438 个模型，竞技场第一 GPT 6.3 Astra（1547），本周榜单有新变化，附 Top 10 总览、六维能力看点、价格动向与选型建议。",
     "tags": [
-      "模型对比",
-      "维度评测",
-      "大模型选型"
+      "周榜解读",
+      "Elo",
+      "选型建议"
     ]
   },
   {
