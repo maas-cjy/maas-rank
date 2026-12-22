@@ -770,18 +770,6 @@
       "priceCacheHit": 1.5
     },
     {
-      "id": "nvidia-nemotron-3-ultra-550b-a55b-nvfp4",
-      "name": "NVIDIA Nemotron 3 Ultra 550b A55b Nvfp4",
-      "elo": 1446,
-      "superclue": null,
-      "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
-    },
-    {
       "id": "nvidia-nemotron-3-ultra-550b-a55b",
       "name": "NVIDIA Nemotron 3 Ultra 550b A55b",
       "elo": 1446,
@@ -1754,18 +1742,6 @@
       "priceCacheHit": null
     },
     {
-      "id": "nvidia-nemotron-3.5-super-vl-120b-a12b-nvfp4",
-      "name": "NVIDIA Nemotron 3.5 Super Vl 120b A12b Nvfp4",
-      "elo": 1408,
-      "superclue": null,
-      "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
-    },
-    {
       "id": "nvidia-nemotron-3.5-super-vl-120b-a12b",
       "name": "NVIDIA Nemotron 3.5 Super Vl 120b A12b",
       "elo": 1408,
@@ -2570,18 +2546,6 @@
       "priceCacheHit": null
     },
     {
-      "id": "nvidia-nemotron-3-nano-30b-a3b-bf16",
-      "name": "NVIDIA Nemotron 3 Nano 30b A3b Bf16",
-      "elo": 1348,
-      "superclue": null,
-      "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
-    },
-    {
       "id": "nvidia-nemotron-3-nano-30b-a3b",
       "name": "NVIDIA Nemotron 3 Nano 30b A3b",
       "elo": 1348,
@@ -2885,18 +2849,6 @@
       "id": "gemini 2.0 flash-lite preview",
       "name": "Gemini 2.0 flash Lite preview",
       "elo": 1330,
-      "superclue": null,
-      "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
-    },
-    {
-      "id": "nvidia-nemotron-3.5-lightning-30b-a3b-nvfp4",
-      "name": "NVIDIA Nemotron 3.5 Lightning 30b A3b Nvfp4",
-      "elo": 1329,
       "superclue": null,
       "bench": null,
       "priceIn": null,
@@ -3281,18 +3233,6 @@
       "id": "gpt-4.1-nano",
       "name": "GPT 4.1 Nano",
       "elo": 1285,
-      "superclue": null,
-      "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
-    },
-    {
-      "id": "llama-3.1-405b-instruct-bf16",
-      "name": "Llama 3.1 405b Instruct Bf16",
-      "elo": 1284,
       "superclue": null,
       "bench": null,
       "priceIn": null,

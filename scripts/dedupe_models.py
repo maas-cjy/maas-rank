@@ -32,6 +32,12 @@ MERGE_ALIASES = {
     "gemini 3.1 pro preview": "gemini-3.1-pro",
     # 无版本号的旧条目归并到 1.3
     "muse-spark": "muse-spark-1.3",
+    # 同模型的量化/精度部署版本（同分同价）归并到基础模型，避免榜单中重复占位
+    "nvidia-nemotron-3-ultra-550b-a55b-nvfp4": "nvidia-nemotron-3-ultra-550b-a55b",
+    "nvidia-nemotron-3.5-super-vl-120b-a12b-nvfp4": "nvidia-nemotron-3.5-super-vl-120b-a12b",
+    "nvidia-nemotron-3-nano-30b-a3b-bf16": "nvidia-nemotron-3-nano-30b-a3b",
+    "nvidia-nemotron-3.5-lightning-30b-a3b-nvfp4": "nvidia-nemotron-3.5-lightning-30b-a3b",
+    "llama-3.1-405b-instruct-bf16": "llama-3.1-405b-instruct",
 }
 
 

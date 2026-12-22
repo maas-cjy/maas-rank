@@ -256,7 +256,7 @@ def build_provider_page(prov, all_providers, all_pairs):
     intro = "".join(intro_bits)
     if any(re.search(r"(?i)\b(nvfp4|bf16|fp8|fp4|int4|int8|awq|gptq)\b", m.get("name", "")) for m in ms):
         intro += ("<br><br><strong>关于量化版本</strong>：名称带 Nvfp4、Bf16、Fp8 等后缀的条目是同一模型的"
-                  "不同量化/精度部署版本，分别列出；它们是独立计费项，不等同于别名重复。")
+                  "不同量化/精度部署版本；评测与计费一致的已合并到基础型号展示（原地址自动跳转），评测分数不同的版本单独列出。")
 
     # ---- 全部模型表 ----
     rows = []
@@ -757,7 +757,7 @@ def _scene_cheapest():
                   f'<span class="chip">价格核验 <b>{esc(G.price_date_text())}</b></span>'],
         "intro": f"按每百万输出 tokens 的「折合人民币价格」从低到高排序（海外美元报价按 $1≈¥{G.USD_CNY:g} 折算），汇总 {len(ms)} 款有官方公开定价的大模型 API；"
                  f"表中同时展示官方原币种价格（¥ / $）与折合人民币价格，避免不同币种直接比较造成误读。价格为 {G.price_date_text()} 核验口径。"
-                 f"同一模型的多个量化/精度部署版本（名称带 Nvfp4、Bf16 等后缀）分别列出，能力相近但计费可能不同。",
+                 f"同一模型的量化/精度部署版本（如 Nvfp4、Bf16）若评测与计费一致，已合并到基础型号避免重复计数，原地址自动跳转；评测分数不同的精度版本仍单独列出。",
         "columns": cols, "rows": rows, "faq": faq,
         "picks": [f"最低价：{top['name']}（{price_text(top, 'priceOut')}）",
                   f"Elo 最高的低价选项：{hi['name']}（Elo {fmt_num(hi.get('elo'))}，输出 {price_text(hi, 'priceOut')}）"],

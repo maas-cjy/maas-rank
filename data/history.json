@@ -12687,8 +12687,8 @@
           "priceOut": 6.0
         },
         {
-          "id": "nvidia-nemotron-3-ultra-550b-a55b-nvfp4",
-          "name": "NVIDIA Nemotron 3 Ultra 550b A55b Nvfp4",
+          "id": "nvidia-nemotron-3-ultra-550b-a55b",
+          "name": "NVIDIA Nemotron 3 Ultra 550b A55b",
           "elo": 1445,
           "superclue": null,
           "bench": null,
@@ -12707,15 +12707,6 @@
         {
           "id": "deepseek-v4-pro-preview",
           "name": "DeepSeek V4 Pro preview",
-          "elo": 1445,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null
-        },
-        {
-          "id": "nvidia-nemotron-3-ultra-550b-a55b",
-          "name": "NVIDIA Nemotron 3 Ultra 550b A55b",
           "elo": 1445,
           "superclue": null,
           "bench": null,
@@ -13326,9 +13317,9 @@
           "priceOut": 30.0
         },
         {
-          "id": "nvidia-nemotron-3.5-super-vl-120b-a12b-nvfp4",
-          "name": "NVIDIA Nemotron 3.5 Super Vl 120b A12b Nvfp4",
-          "elo": 1409,
+          "id": "nvidia-nemotron-3.5-super-vl-120b-a12b",
+          "name": "NVIDIA Nemotron 3.5 Super Vl 120b A12b",
+          "elo": 1405,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -13383,15 +13374,6 @@
           "id": "minimax-m2.7",
           "name": "MiniMax M2.7",
           "elo": 1406,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null
-        },
-        {
-          "id": "nvidia-nemotron-3.5-super-vl-120b-a12b",
-          "name": "NVIDIA Nemotron 3.5 Super Vl 120b A12b",
-          "elo": 1405,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -13857,9 +13839,9 @@
           "priceOut": null
         },
         {
-          "id": "nvidia-nemotron-3-nano-30b-a3b-bf16",
-          "name": "NVIDIA Nemotron 3 Nano 30b A3b Bf16",
-          "elo": 1360,
+          "id": "nvidia-nemotron-3-nano-30b-a3b",
+          "name": "NVIDIA Nemotron 3 Nano 30b A3b",
+          "elo": 1348,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -13905,15 +13887,6 @@
           "id": "claude-sonnet-4",
           "name": "Claude Sonnet 4",
           "elo": 1353,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null
-        },
-        {
-          "id": "nvidia-nemotron-3-nano-30b-a3b",
-          "name": "NVIDIA Nemotron 3 Nano 30b A3b",
-          "elo": 1348,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -14028,9 +14001,9 @@
           "priceOut": null
         },
         {
-          "id": "nvidia-nemotron-3.5-lightning-30b-a3b-nvfp4",
-          "name": "NVIDIA Nemotron 3.5 Lightning 30b A3b Nvfp4",
-          "elo": 1335,
+          "id": "nvidia-nemotron-3.5-lightning-30b-a3b",
+          "name": "NVIDIA Nemotron 3.5 Lightning 30b A3b",
+          "elo": 1331,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -14093,15 +14066,6 @@
         {
           "id": "command-a",
           "name": "Command a",
-          "elo": 1331,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null
-        },
-        {
-          "id": "nvidia-nemotron-3.5-lightning-30b-a3b",
-          "name": "NVIDIA Nemotron 3.5 Lightning 30b A3b",
           "elo": 1331,
           "superclue": null,
           "bench": null,
@@ -14415,9 +14379,9 @@
           "priceOut": 0.85
         },
         {
-          "id": "llama-3.1-405b-instruct-bf16",
-          "name": "Llama 3.1 405b Instruct Bf16",
-          "elo": 1287,
+          "id": "llama-3.1-405b-instruct",
+          "name": "Llama 3.1 405b instruct",
+          "elo": 1284,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -14480,15 +14444,6 @@
         {
           "id": "gemini-advanced",
           "name": "Gemini Advanced",
-          "elo": 1284,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null
-        },
-        {
-          "id": "llama-3.1-405b-instruct",
-          "name": "Llama 3.1 405b instruct",
           "elo": 1284,
           "superclue": null,
           "bench": null,
@@ -16490,8 +16445,8 @@
           "priceOut": 6.0
         },
         {
-          "id": "nvidia-nemotron-3-ultra-550b-a55b-nvfp4",
-          "name": "NVIDIA Nemotron 3 Ultra 550b A55b Nvfp4",
+          "id": "nvidia-nemotron-3-ultra-550b-a55b",
+          "name": "NVIDIA Nemotron 3 Ultra 550b A55b",
           "elo": 1445,
           "superclue": null,
           "bench": null,
@@ -16510,15 +16465,6 @@
         {
           "id": "deepseek-v4-pro-preview",
           "name": "DeepSeek V4 Pro preview",
-          "elo": 1445,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null
-        },
-        {
-          "id": "nvidia-nemotron-3-ultra-550b-a55b",
-          "name": "NVIDIA Nemotron 3 Ultra 550b A55b",
           "elo": 1445,
           "superclue": null,
           "bench": null,
@@ -17129,9 +17075,9 @@
           "priceOut": 30.0
         },
         {
-          "id": "nvidia-nemotron-3.5-super-vl-120b-a12b-nvfp4",
-          "name": "NVIDIA Nemotron 3.5 Super Vl 120b A12b Nvfp4",
-          "elo": 1409,
+          "id": "nvidia-nemotron-3.5-super-vl-120b-a12b",
+          "name": "NVIDIA Nemotron 3.5 Super Vl 120b A12b",
+          "elo": 1405,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -17186,15 +17132,6 @@
           "id": "minimax-m2.7",
           "name": "MiniMax M2.7",
           "elo": 1406,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null
-        },
-        {
-          "id": "nvidia-nemotron-3.5-super-vl-120b-a12b",
-          "name": "NVIDIA Nemotron 3.5 Super Vl 120b A12b",
-          "elo": 1405,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -17660,9 +17597,9 @@
           "priceOut": null
         },
         {
-          "id": "nvidia-nemotron-3-nano-30b-a3b-bf16",
-          "name": "NVIDIA Nemotron 3 Nano 30b A3b Bf16",
-          "elo": 1360,
+          "id": "nvidia-nemotron-3-nano-30b-a3b",
+          "name": "NVIDIA Nemotron 3 Nano 30b A3b",
+          "elo": 1348,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -17708,15 +17645,6 @@
           "id": "claude-sonnet-4",
           "name": "Claude Sonnet 4",
           "elo": 1353,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null
-        },
-        {
-          "id": "nvidia-nemotron-3-nano-30b-a3b",
-          "name": "NVIDIA Nemotron 3 Nano 30b A3b",
-          "elo": 1348,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -17831,9 +17759,9 @@
           "priceOut": null
         },
         {
-          "id": "nvidia-nemotron-3.5-lightning-30b-a3b-nvfp4",
-          "name": "NVIDIA Nemotron 3.5 Lightning 30b A3b Nvfp4",
-          "elo": 1335,
+          "id": "nvidia-nemotron-3.5-lightning-30b-a3b",
+          "name": "NVIDIA Nemotron 3.5 Lightning 30b A3b",
+          "elo": 1331,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -17896,15 +17824,6 @@
         {
           "id": "command-a",
           "name": "Command a",
-          "elo": 1331,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null
-        },
-        {
-          "id": "nvidia-nemotron-3.5-lightning-30b-a3b",
-          "name": "NVIDIA Nemotron 3.5 Lightning 30b A3b",
           "elo": 1331,
           "superclue": null,
           "bench": null,
@@ -18218,9 +18137,9 @@
           "priceOut": 0.85
         },
         {
-          "id": "llama-3.1-405b-instruct-bf16",
-          "name": "Llama 3.1 405b Instruct Bf16",
-          "elo": 1287,
+          "id": "llama-3.1-405b-instruct",
+          "name": "Llama 3.1 405b instruct",
+          "elo": 1284,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -18283,15 +18202,6 @@
         {
           "id": "gemini-advanced",
           "name": "Gemini Advanced",
-          "elo": 1284,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null
-        },
-        {
-          "id": "llama-3.1-405b-instruct",
-          "name": "Llama 3.1 405b instruct",
           "elo": 1284,
           "superclue": null,
           "bench": null,
@@ -20302,8 +20212,8 @@
           "priceOut": 6.0
         },
         {
-          "id": "nvidia-nemotron-3-ultra-550b-a55b-nvfp4",
-          "name": "NVIDIA Nemotron 3 Ultra 550b A55b Nvfp4",
+          "id": "nvidia-nemotron-3-ultra-550b-a55b",
+          "name": "NVIDIA Nemotron 3 Ultra 550b A55b",
           "elo": 1445,
           "superclue": null,
           "bench": null,
@@ -20322,15 +20232,6 @@
         {
           "id": "deepseek-v4-pro-preview",
           "name": "DeepSeek V4 Pro preview",
-          "elo": 1445,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null
-        },
-        {
-          "id": "nvidia-nemotron-3-ultra-550b-a55b",
-          "name": "NVIDIA Nemotron 3 Ultra 550b A55b",
           "elo": 1445,
           "superclue": null,
           "bench": null,
@@ -20932,9 +20833,9 @@
           "priceOut": 30.0
         },
         {
-          "id": "nvidia-nemotron-3.5-super-vl-120b-a12b-nvfp4",
-          "name": "NVIDIA Nemotron 3.5 Super Vl 120b A12b Nvfp4",
-          "elo": 1409,
+          "id": "nvidia-nemotron-3.5-super-vl-120b-a12b",
+          "name": "NVIDIA Nemotron 3.5 Super Vl 120b A12b",
+          "elo": 1405,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -20989,15 +20890,6 @@
           "id": "minimax-m2.7",
           "name": "MiniMax M2.7",
           "elo": 1406,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null
-        },
-        {
-          "id": "nvidia-nemotron-3.5-super-vl-120b-a12b",
-          "name": "NVIDIA Nemotron 3.5 Super Vl 120b A12b",
-          "elo": 1405,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -21463,9 +21355,9 @@
           "priceOut": null
         },
         {
-          "id": "nvidia-nemotron-3-nano-30b-a3b-bf16",
-          "name": "NVIDIA Nemotron 3 Nano 30b A3b Bf16",
-          "elo": 1360,
+          "id": "nvidia-nemotron-3-nano-30b-a3b",
+          "name": "NVIDIA Nemotron 3 Nano 30b A3b",
+          "elo": 1348,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -21511,15 +21403,6 @@
           "id": "claude-sonnet-4",
           "name": "Claude Sonnet 4",
           "elo": 1353,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null
-        },
-        {
-          "id": "nvidia-nemotron-3-nano-30b-a3b",
-          "name": "NVIDIA Nemotron 3 Nano 30b A3b",
-          "elo": 1348,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -21634,9 +21517,9 @@
           "priceOut": null
         },
         {
-          "id": "nvidia-nemotron-3.5-lightning-30b-a3b-nvfp4",
-          "name": "NVIDIA Nemotron 3.5 Lightning 30b A3b Nvfp4",
-          "elo": 1335,
+          "id": "nvidia-nemotron-3.5-lightning-30b-a3b",
+          "name": "NVIDIA Nemotron 3.5 Lightning 30b A3b",
+          "elo": 1331,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -21699,15 +21582,6 @@
         {
           "id": "command-a",
           "name": "Command a",
-          "elo": 1331,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null
-        },
-        {
-          "id": "nvidia-nemotron-3.5-lightning-30b-a3b",
-          "name": "NVIDIA Nemotron 3.5 Lightning 30b A3b",
           "elo": 1331,
           "superclue": null,
           "bench": null,
@@ -22021,9 +21895,9 @@
           "priceOut": 0.85
         },
         {
-          "id": "llama-3.1-405b-instruct-bf16",
-          "name": "Llama 3.1 405b Instruct Bf16",
-          "elo": 1287,
+          "id": "llama-3.1-405b-instruct",
+          "name": "Llama 3.1 405b instruct",
+          "elo": 1284,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -22086,15 +21960,6 @@
         {
           "id": "gemini-advanced",
           "name": "Gemini Advanced",
-          "elo": 1284,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null
-        },
-        {
-          "id": "llama-3.1-405b-instruct",
-          "name": "Llama 3.1 405b instruct",
           "elo": 1284,
           "superclue": null,
           "bench": null,
@@ -24105,8 +23970,8 @@
           "priceOut": 6.0
         },
         {
-          "id": "nvidia-nemotron-3-ultra-550b-a55b-nvfp4",
-          "name": "NVIDIA Nemotron 3 Ultra 550b A55b Nvfp4",
+          "id": "nvidia-nemotron-3-ultra-550b-a55b",
+          "name": "NVIDIA Nemotron 3 Ultra 550b A55b",
           "elo": 1445,
           "superclue": null,
           "bench": null,
@@ -24125,15 +23990,6 @@
         {
           "id": "deepseek-v4-pro-preview",
           "name": "DeepSeek V4 Pro preview",
-          "elo": 1445,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null
-        },
-        {
-          "id": "nvidia-nemotron-3-ultra-550b-a55b",
-          "name": "NVIDIA Nemotron 3 Ultra 550b A55b",
           "elo": 1445,
           "superclue": null,
           "bench": null,
@@ -24735,9 +24591,9 @@
           "priceOut": 30.0
         },
         {
-          "id": "nvidia-nemotron-3.5-super-vl-120b-a12b-nvfp4",
-          "name": "NVIDIA Nemotron 3.5 Super Vl 120b A12b Nvfp4",
-          "elo": 1409,
+          "id": "nvidia-nemotron-3.5-super-vl-120b-a12b",
+          "name": "NVIDIA Nemotron 3.5 Super Vl 120b A12b",
+          "elo": 1405,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -24792,15 +24648,6 @@
           "id": "minimax-m2.7",
           "name": "MiniMax M2.7",
           "elo": 1406,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null
-        },
-        {
-          "id": "nvidia-nemotron-3.5-super-vl-120b-a12b",
-          "name": "NVIDIA Nemotron 3.5 Super Vl 120b A12b",
-          "elo": 1405,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -25266,9 +25113,9 @@
           "priceOut": null
         },
         {
-          "id": "nvidia-nemotron-3-nano-30b-a3b-bf16",
-          "name": "NVIDIA Nemotron 3 Nano 30b A3b Bf16",
-          "elo": 1360,
+          "id": "nvidia-nemotron-3-nano-30b-a3b",
+          "name": "NVIDIA Nemotron 3 Nano 30b A3b",
+          "elo": 1348,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -25314,15 +25161,6 @@
           "id": "claude-sonnet-4",
           "name": "Claude Sonnet 4",
           "elo": 1353,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null
-        },
-        {
-          "id": "nvidia-nemotron-3-nano-30b-a3b",
-          "name": "NVIDIA Nemotron 3 Nano 30b A3b",
-          "elo": 1348,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -25437,9 +25275,9 @@
           "priceOut": null
         },
         {
-          "id": "nvidia-nemotron-3.5-lightning-30b-a3b-nvfp4",
-          "name": "NVIDIA Nemotron 3.5 Lightning 30b A3b Nvfp4",
-          "elo": 1335,
+          "id": "nvidia-nemotron-3.5-lightning-30b-a3b",
+          "name": "NVIDIA Nemotron 3.5 Lightning 30b A3b",
+          "elo": 1331,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -25502,15 +25340,6 @@
         {
           "id": "command-a",
           "name": "Command a",
-          "elo": 1331,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null
-        },
-        {
-          "id": "nvidia-nemotron-3.5-lightning-30b-a3b",
-          "name": "NVIDIA Nemotron 3.5 Lightning 30b A3b",
           "elo": 1331,
           "superclue": null,
           "bench": null,
@@ -25824,9 +25653,9 @@
           "priceOut": 0.85
         },
         {
-          "id": "llama-3.1-405b-instruct-bf16",
-          "name": "Llama 3.1 405b Instruct Bf16",
-          "elo": 1287,
+          "id": "llama-3.1-405b-instruct",
+          "name": "Llama 3.1 405b instruct",
+          "elo": 1284,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -25889,15 +25718,6 @@
         {
           "id": "gemini-advanced",
           "name": "Gemini Advanced",
-          "elo": 1284,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null
-        },
-        {
-          "id": "llama-3.1-405b-instruct",
-          "name": "Llama 3.1 405b instruct",
           "elo": 1284,
           "superclue": null,
           "bench": null,
@@ -27908,8 +27728,8 @@
           "priceOut": 6.0
         },
         {
-          "id": "nvidia-nemotron-3-ultra-550b-a55b-nvfp4",
-          "name": "NVIDIA Nemotron 3 Ultra 550b A55b Nvfp4",
+          "id": "nvidia-nemotron-3-ultra-550b-a55b",
+          "name": "NVIDIA Nemotron 3 Ultra 550b A55b",
           "elo": 1445,
           "superclue": null,
           "bench": null,
@@ -27928,15 +27748,6 @@
         {
           "id": "deepseek-v4-pro-preview",
           "name": "DeepSeek V4 Pro preview",
-          "elo": 1445,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null
-        },
-        {
-          "id": "nvidia-nemotron-3-ultra-550b-a55b",
-          "name": "NVIDIA Nemotron 3 Ultra 550b A55b",
           "elo": 1445,
           "superclue": null,
           "bench": null,
@@ -28538,9 +28349,9 @@
           "priceOut": 30.0
         },
         {
-          "id": "nvidia-nemotron-3.5-super-vl-120b-a12b-nvfp4",
-          "name": "NVIDIA Nemotron 3.5 Super Vl 120b A12b Nvfp4",
-          "elo": 1409,
+          "id": "nvidia-nemotron-3.5-super-vl-120b-a12b",
+          "name": "NVIDIA Nemotron 3.5 Super Vl 120b A12b",
+          "elo": 1405,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -28595,15 +28406,6 @@
           "id": "minimax-m2.7",
           "name": "MiniMax M2.7",
           "elo": 1406,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null
-        },
-        {
-          "id": "nvidia-nemotron-3.5-super-vl-120b-a12b",
-          "name": "NVIDIA Nemotron 3.5 Super Vl 120b A12b",
-          "elo": 1405,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -29069,9 +28871,9 @@
           "priceOut": null
         },
         {
-          "id": "nvidia-nemotron-3-nano-30b-a3b-bf16",
-          "name": "NVIDIA Nemotron 3 Nano 30b A3b Bf16",
-          "elo": 1360,
+          "id": "nvidia-nemotron-3-nano-30b-a3b",
+          "name": "NVIDIA Nemotron 3 Nano 30b A3b",
+          "elo": 1348,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -29117,15 +28919,6 @@
           "id": "claude-sonnet-4",
           "name": "Claude Sonnet 4",
           "elo": 1353,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null
-        },
-        {
-          "id": "nvidia-nemotron-3-nano-30b-a3b",
-          "name": "NVIDIA Nemotron 3 Nano 30b A3b",
-          "elo": 1348,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -29240,9 +29033,9 @@
           "priceOut": null
         },
         {
-          "id": "nvidia-nemotron-3.5-lightning-30b-a3b-nvfp4",
-          "name": "NVIDIA Nemotron 3.5 Lightning 30b A3b Nvfp4",
-          "elo": 1335,
+          "id": "nvidia-nemotron-3.5-lightning-30b-a3b",
+          "name": "NVIDIA Nemotron 3.5 Lightning 30b A3b",
+          "elo": 1331,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -29305,15 +29098,6 @@
         {
           "id": "command-a",
           "name": "Command a",
-          "elo": 1331,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null
-        },
-        {
-          "id": "nvidia-nemotron-3.5-lightning-30b-a3b",
-          "name": "NVIDIA Nemotron 3.5 Lightning 30b A3b",
           "elo": 1331,
           "superclue": null,
           "bench": null,
@@ -29627,9 +29411,9 @@
           "priceOut": 0.85
         },
         {
-          "id": "llama-3.1-405b-instruct-bf16",
-          "name": "Llama 3.1 405b Instruct Bf16",
-          "elo": 1287,
+          "id": "llama-3.1-405b-instruct",
+          "name": "Llama 3.1 405b instruct",
+          "elo": 1284,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -29692,15 +29476,6 @@
         {
           "id": "gemini-advanced",
           "name": "Gemini Advanced",
-          "elo": 1284,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null
-        },
-        {
-          "id": "llama-3.1-405b-instruct",
-          "name": "Llama 3.1 405b instruct",
           "elo": 1284,
           "superclue": null,
           "bench": null,
@@ -31711,8 +31486,8 @@
           "priceOut": 6.0
         },
         {
-          "id": "nvidia-nemotron-3-ultra-550b-a55b-nvfp4",
-          "name": "NVIDIA Nemotron 3 Ultra 550b A55b Nvfp4",
+          "id": "nvidia-nemotron-3-ultra-550b-a55b",
+          "name": "NVIDIA Nemotron 3 Ultra 550b A55b",
           "elo": 1445,
           "superclue": null,
           "bench": null,
@@ -31731,15 +31506,6 @@
         {
           "id": "deepseek-v4-pro-preview",
           "name": "DeepSeek V4 Pro preview",
-          "elo": 1445,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null
-        },
-        {
-          "id": "nvidia-nemotron-3-ultra-550b-a55b",
-          "name": "NVIDIA Nemotron 3 Ultra 550b A55b",
           "elo": 1445,
           "superclue": null,
           "bench": null,
@@ -32341,9 +32107,9 @@
           "priceOut": 30.0
         },
         {
-          "id": "nvidia-nemotron-3.5-super-vl-120b-a12b-nvfp4",
-          "name": "NVIDIA Nemotron 3.5 Super Vl 120b A12b Nvfp4",
-          "elo": 1409,
+          "id": "nvidia-nemotron-3.5-super-vl-120b-a12b",
+          "name": "NVIDIA Nemotron 3.5 Super Vl 120b A12b",
+          "elo": 1407,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -32370,15 +32136,6 @@
         {
           "id": "grok-4-fast",
           "name": "Grok 4 fast",
-          "elo": 1407,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null
-        },
-        {
-          "id": "nvidia-nemotron-3.5-super-vl-120b-a12b",
-          "name": "NVIDIA Nemotron 3.5 Super Vl 120b A12b",
           "elo": 1407,
           "superclue": null,
           "bench": null,
@@ -32872,9 +32629,9 @@
           "priceOut": null
         },
         {
-          "id": "nvidia-nemotron-3-nano-30b-a3b-bf16",
-          "name": "NVIDIA Nemotron 3 Nano 30b A3b Bf16",
-          "elo": 1360,
+          "id": "nvidia-nemotron-3-nano-30b-a3b",
+          "name": "NVIDIA Nemotron 3 Nano 30b A3b",
+          "elo": 1348,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -32920,15 +32677,6 @@
           "id": "claude-sonnet-4",
           "name": "Claude Sonnet 4",
           "elo": 1353,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null
-        },
-        {
-          "id": "nvidia-nemotron-3-nano-30b-a3b",
-          "name": "NVIDIA Nemotron 3 Nano 30b A3b",
-          "elo": 1348,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -33043,9 +32791,9 @@
           "priceOut": null
         },
         {
-          "id": "nvidia-nemotron-3.5-lightning-30b-a3b-nvfp4",
-          "name": "NVIDIA Nemotron 3.5 Lightning 30b A3b Nvfp4",
-          "elo": 1335,
+          "id": "nvidia-nemotron-3.5-lightning-30b-a3b",
+          "name": "NVIDIA Nemotron 3.5 Lightning 30b A3b",
+          "elo": 1331,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -33108,15 +32856,6 @@
         {
           "id": "command-a",
           "name": "Command a",
-          "elo": 1331,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null
-        },
-        {
-          "id": "nvidia-nemotron-3.5-lightning-30b-a3b",
-          "name": "NVIDIA Nemotron 3.5 Lightning 30b A3b",
           "elo": 1331,
           "superclue": null,
           "bench": null,
@@ -33430,9 +33169,9 @@
           "priceOut": 0.85
         },
         {
-          "id": "llama-3.1-405b-instruct-bf16",
-          "name": "Llama 3.1 405b Instruct Bf16",
-          "elo": 1287,
+          "id": "llama-3.1-405b-instruct",
+          "name": "Llama 3.1 405b instruct",
+          "elo": 1284,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -33495,15 +33234,6 @@
         {
           "id": "gemini-advanced",
           "name": "Gemini Advanced",
-          "elo": 1284,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null
-        },
-        {
-          "id": "llama-3.1-405b-instruct",
-          "name": "Llama 3.1 405b instruct",
           "elo": 1284,
           "superclue": null,
           "bench": null,
@@ -35469,8 +35199,8 @@
           "priceOut": null
         },
         {
-          "id": "nvidia-nemotron-3-ultra-550b-a55b-nvfp4",
-          "name": "NVIDIA Nemotron 3 Ultra 550b A55b Nvfp4",
+          "id": "nvidia-nemotron-3-ultra-550b-a55b",
+          "name": "NVIDIA Nemotron 3 Ultra 550b A55b",
           "elo": 1445,
           "superclue": null,
           "bench": null,
@@ -35489,15 +35219,6 @@
         {
           "id": "deepseek-v4-pro-preview",
           "name": "DeepSeek V4 Pro preview",
-          "elo": 1445,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null
-        },
-        {
-          "id": "nvidia-nemotron-3-ultra-550b-a55b",
-          "name": "NVIDIA Nemotron 3 Ultra 550b A55b",
           "elo": 1445,
           "superclue": null,
           "bench": null,
@@ -36135,9 +35856,9 @@
           "priceOut": null
         },
         {
-          "id": "nvidia-nemotron-3.5-super-vl-120b-a12b-nvfp4",
-          "name": "NVIDIA Nemotron 3.5 Super Vl 120b A12b Nvfp4",
-          "elo": 1409,
+          "id": "nvidia-nemotron-3.5-super-vl-120b-a12b",
+          "name": "NVIDIA Nemotron 3.5 Super Vl 120b A12b",
+          "elo": 1405,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -36192,15 +35913,6 @@
           "id": "hunyuan-vision-1.5-thinking",
           "name": "Hunyuan vision 1.5 thinking",
           "elo": 1406,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null
-        },
-        {
-          "id": "nvidia-nemotron-3.5-super-vl-120b-a12b",
-          "name": "NVIDIA Nemotron 3.5 Super Vl 120b A12b",
-          "elo": 1405,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -36630,9 +36342,9 @@
           "priceOut": null
         },
         {
-          "id": "nvidia-nemotron-3-nano-30b-a3b-bf16",
-          "name": "NVIDIA Nemotron 3 Nano 30b A3b Bf16",
-          "elo": 1360,
+          "id": "nvidia-nemotron-3-nano-30b-a3b",
+          "name": "NVIDIA Nemotron 3 Nano 30b A3b",
+          "elo": 1348,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -36714,15 +36426,6 @@
           "id": "step-3",
           "name": "Step 3",
           "elo": 1350,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null
-        },
-        {
-          "id": "nvidia-nemotron-3-nano-30b-a3b",
-          "name": "NVIDIA Nemotron 3 Nano 30b A3b",
-          "elo": 1348,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -36846,9 +36549,9 @@
           "priceOut": null
         },
         {
-          "id": "nvidia-nemotron-3.5-lightning-30b-a3b-nvfp4",
-          "name": "NVIDIA Nemotron 3.5 Lightning 30b A3b Nvfp4",
-          "elo": 1335,
+          "id": "nvidia-nemotron-3.5-lightning-30b-a3b",
+          "name": "NVIDIA Nemotron 3.5 Lightning 30b A3b",
+          "elo": 1331,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -36902,15 +36605,6 @@
         {
           "id": "command-a",
           "name": "Command a",
-          "elo": 1331,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null
-        },
-        {
-          "id": "nvidia-nemotron-3.5-lightning-30b-a3b",
-          "name": "NVIDIA Nemotron 3.5 Lightning 30b A3b",
           "elo": 1331,
           "superclue": null,
           "bench": null,
@@ -37224,9 +36918,9 @@
           "priceOut": 0.85
         },
         {
-          "id": "llama-3.1-405b-instruct-bf16",
-          "name": "Llama 3.1 405b Instruct Bf16",
-          "elo": 1287,
+          "id": "llama-3.1-405b-instruct",
+          "name": "Llama 3.1 405b instruct",
+          "elo": 1284,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -37280,15 +36974,6 @@
         {
           "id": "gemini-advanced",
           "name": "Gemini Advanced",
-          "elo": 1284,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null
-        },
-        {
-          "id": "llama-3.1-405b-instruct",
-          "name": "Llama 3.1 405b instruct",
           "elo": 1284,
           "superclue": null,
           "bench": null,
@@ -39281,8 +38966,8 @@
           "priceOut": null
         },
         {
-          "id": "nvidia-nemotron-3-ultra-550b-a55b-nvfp4",
-          "name": "NVIDIA Nemotron 3 Ultra 550b A55b Nvfp4",
+          "id": "nvidia-nemotron-3-ultra-550b-a55b",
+          "name": "NVIDIA Nemotron 3 Ultra 550b A55b",
           "elo": 1445,
           "superclue": null,
           "bench": null,
@@ -39301,15 +38986,6 @@
         {
           "id": "deepseek-v4-pro preview",
           "name": "DeepSeek V4 Pro preview",
-          "elo": 1445,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null
-        },
-        {
-          "id": "nvidia-nemotron-3-ultra-550b-a55b",
-          "name": "NVIDIA Nemotron 3 Ultra 550b A55b",
           "elo": 1445,
           "superclue": null,
           "bench": null,
@@ -39947,15 +39623,6 @@
           "priceOut": null
         },
         {
-          "id": "nvidia-nemotron-3.5-super-vl-120b-a12b-nvfp4",
-          "name": "NVIDIA Nemotron 3.5 Super Vl 120b A12b Nvfp4",
-          "elo": 1409,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null
-        },
-        {
           "id": "nvidia-nemotron-3.5-super-vl-120b-a12b",
           "name": "NVIDIA Nemotron 3.5 Super Vl 120b A12b",
           "elo": 1408,
@@ -40451,9 +40118,9 @@
           "priceOut": null
         },
         {
-          "id": "nvidia-nemotron-3-nano-30b-a3b-bf16",
-          "name": "NVIDIA Nemotron 3 Nano 30b A3b Bf16",
-          "elo": 1360,
+          "id": "nvidia-nemotron-3-nano-30b-a3b",
+          "name": "NVIDIA Nemotron 3 Nano 30b A3b",
+          "elo": 1348,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -40535,15 +40202,6 @@
           "id": "step-3",
           "name": "Step 3",
           "elo": 1350,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null
-        },
-        {
-          "id": "nvidia-nemotron-3-nano-30b-a3b",
-          "name": "NVIDIA Nemotron 3 Nano 30b A3b",
-          "elo": 1348,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -40667,9 +40325,9 @@
           "priceOut": null
         },
         {
-          "id": "nvidia-nemotron-3.5-lightning-30b-a3b-nvfp4",
-          "name": "NVIDIA Nemotron 3.5 Lightning 30b A3b Nvfp4",
-          "elo": 1335,
+          "id": "nvidia-nemotron-3.5-lightning-30b-a3b",
+          "name": "NVIDIA Nemotron 3.5 Lightning 30b A3b",
+          "elo": 1329,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -40733,15 +40391,6 @@
           "id": "gemini 2.0 flash-lite preview",
           "name": "Gemini 2.0 flash Lite preview",
           "elo": 1330,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null
-        },
-        {
-          "id": "nvidia-nemotron-3.5-lightning-30b-a3b",
-          "name": "NVIDIA Nemotron 3.5 Lightning 30b A3b",
-          "elo": 1329,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -41045,9 +40694,9 @@
           "priceOut": 0.85
         },
         {
-          "id": "llama-3.1-405b-instruct-bf16",
-          "name": "Llama 3.1 405b Instruct Bf16",
-          "elo": 1287,
+          "id": "llama-3.1-405b-instruct",
+          "name": "Llama 3.1 405b Instruct",
+          "elo": 1284,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -41101,15 +40750,6 @@
         {
           "id": "gemini-advanced",
           "name": "Gemini Advanced",
-          "elo": 1284,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null
-        },
-        {
-          "id": "llama-3.1-405b-instruct",
-          "name": "Llama 3.1 405b Instruct",
           "elo": 1284,
           "superclue": null,
           "bench": null,
@@ -43102,8 +42742,8 @@
           "priceOut": null
         },
         {
-          "id": "nvidia-nemotron-3-ultra-550b-a55b-nvfp4",
-          "name": "NVIDIA Nemotron 3 Ultra 550b A55b Nvfp4",
+          "id": "nvidia-nemotron-3-ultra-550b-a55b",
+          "name": "NVIDIA Nemotron 3 Ultra 550b A55b",
           "elo": 1445,
           "superclue": null,
           "bench": null,
@@ -43113,15 +42753,6 @@
         {
           "id": "deepseek-v4-pro preview",
           "name": "DeepSeek V4 Pro preview",
-          "elo": 1445,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null
-        },
-        {
-          "id": "nvidia-nemotron-3-ultra-550b-a55b",
-          "name": "NVIDIA Nemotron 3 Ultra 550b A55b",
           "elo": 1445,
           "superclue": null,
           "bench": null,
@@ -43813,15 +43444,6 @@
           "priceOut": null
         },
         {
-          "id": "nvidia-nemotron-3.5-super-vl-120b-a12b-nvfp4",
-          "name": "NVIDIA Nemotron 3.5 Super Vl 120b A12b Nvfp4",
-          "elo": 1407,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null
-        },
-        {
           "id": "nvidia-nemotron-3.5-super-vl-120b-a12b",
           "name": "NVIDIA Nemotron 3.5 Super Vl 120b A12b",
           "elo": 1407,
@@ -44407,15 +44029,6 @@
           "priceOut": null
         },
         {
-          "id": "nvidia-nemotron-3-nano-30b-a3b-bf16",
-          "name": "NVIDIA Nemotron 3 Nano 30b A3b Bf16",
-          "elo": 1348,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null
-        },
-        {
           "id": "nvidia-nemotron-3-nano-30b-a3b",
           "name": "NVIDIA Nemotron 3 Nano 30b A3b",
           "elo": 1348,
@@ -44635,15 +44248,6 @@
           "id": "gemini 2.0 flash-lite preview",
           "name": "Gemini 2.0 flash Lite preview",
           "elo": 1330,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null
-        },
-        {
-          "id": "nvidia-nemotron-3.5-lightning-30b-a3b-nvfp4",
-          "name": "NVIDIA Nemotron 3.5 Lightning 30b A3b Nvfp4",
-          "elo": 1329,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -44932,15 +44536,6 @@
           "id": "gpt-4.1-nano",
           "name": "GPT 4.1 Nano",
           "elo": 1285,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null
-        },
-        {
-          "id": "llama-3.1-405b-instruct-bf16",
-          "name": "Llama 3.1 405b Instruct Bf16",
-          "elo": 1284,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -47121,8 +46716,8 @@
           "priceCacheHit": null
         },
         {
-          "id": "nvidia-nemotron-3-ultra-550b-a55b-nvfp4",
-          "name": "NVIDIA Nemotron 3 Ultra 550b A55b Nvfp4",
+          "id": "nvidia-nemotron-3-ultra-550b-a55b",
+          "name": "NVIDIA Nemotron 3 Ultra 550b A55b",
           "elo": 1445,
           "superclue": null,
           "bench": null,
@@ -47143,18 +46738,6 @@
           "priceCurrency": "CNY",
           "priceSource": "官网",
           "priceCacheHit": 0.3
-        },
-        {
-          "id": "nvidia-nemotron-3-ultra-550b-a55b",
-          "name": "NVIDIA Nemotron 3 Ultra 550b A55b",
-          "elo": 1445,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
         },
         {
           "id": "grok 4.20 beta 1",
@@ -48069,18 +47652,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "nvidia-nemotron-3.5-super-vl-120b-a12b-nvfp4",
-          "name": "NVIDIA Nemotron 3.5 Super Vl 120b A12b Nvfp4",
-          "elo": 1407,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "nvidia-nemotron-3.5-super-vl-120b-a12b",
           "name": "NVIDIA Nemotron 3.5 Super Vl 120b A12b",
           "elo": 1407,
@@ -48861,18 +48432,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "nvidia-nemotron-3-nano-30b-a3b-bf16",
-          "name": "NVIDIA Nemotron 3 Nano 30b A3b Bf16",
-          "elo": 1348,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "nvidia-nemotron-3-nano-30b-a3b",
           "name": "NVIDIA Nemotron 3 Nano 30b A3b",
           "elo": 1348,
@@ -49164,18 +48723,6 @@
           "id": "gemini 2.0 flash-lite preview",
           "name": "Gemini 2.0 flash Lite preview",
           "elo": 1330,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "nvidia-nemotron-3.5-lightning-30b-a3b-nvfp4",
-          "name": "NVIDIA Nemotron 3.5 Lightning 30b A3b Nvfp4",
-          "elo": 1329,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -49560,18 +49107,6 @@
           "id": "gpt-4.1-nano",
           "name": "GPT 4.1 Nano",
           "elo": 1285,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "llama-3.1-405b-instruct-bf16",
-          "name": "Llama 3.1 405b Instruct Bf16",
-          "elo": 1284,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -52238,8 +51773,8 @@
           "priceCacheHit": null
         },
         {
-          "id": "nvidia-nemotron-3-ultra-550b-a55b-nvfp4",
-          "name": "NVIDIA Nemotron 3 Ultra 550b A55b Nvfp4",
+          "id": "nvidia-nemotron-3-ultra-550b-a55b",
+          "name": "NVIDIA Nemotron 3 Ultra 550b A55b",
           "elo": 1445,
           "superclue": null,
           "bench": null,
@@ -52260,18 +51795,6 @@
           "priceCurrency": "CNY",
           "priceSource": "官网",
           "priceCacheHit": 0.3
-        },
-        {
-          "id": "nvidia-nemotron-3-ultra-550b-a55b",
-          "name": "NVIDIA Nemotron 3 Ultra 550b A55b",
-          "elo": 1445,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
         },
         {
           "id": "grok 4.20 beta 1",
@@ -53186,18 +52709,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "nvidia-nemotron-3.5-super-vl-120b-a12b-nvfp4",
-          "name": "NVIDIA Nemotron 3.5 Super Vl 120b A12b Nvfp4",
-          "elo": 1407,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "nvidia-nemotron-3.5-super-vl-120b-a12b",
           "name": "NVIDIA Nemotron 3.5 Super Vl 120b A12b",
           "elo": 1407,
@@ -53978,18 +53489,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "nvidia-nemotron-3-nano-30b-a3b-bf16",
-          "name": "NVIDIA Nemotron 3 Nano 30b A3b Bf16",
-          "elo": 1348,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "nvidia-nemotron-3-nano-30b-a3b",
           "name": "NVIDIA Nemotron 3 Nano 30b A3b",
           "elo": 1348,
@@ -54281,18 +53780,6 @@
           "id": "gemini 2.0 flash-lite preview",
           "name": "Gemini 2.0 flash Lite preview",
           "elo": 1330,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "nvidia-nemotron-3.5-lightning-30b-a3b-nvfp4",
-          "name": "NVIDIA Nemotron 3.5 Lightning 30b A3b Nvfp4",
-          "elo": 1329,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -54677,18 +54164,6 @@
           "id": "gpt-4.1-nano",
           "name": "GPT 4.1 Nano",
           "elo": 1285,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "llama-3.1-405b-instruct-bf16",
-          "name": "Llama 3.1 405b Instruct Bf16",
-          "elo": 1284,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -57367,8 +56842,8 @@
           "priceCacheHit": null
         },
         {
-          "id": "nvidia-nemotron-3-ultra-550b-a55b-nvfp4",
-          "name": "NVIDIA Nemotron 3 Ultra 550b A55b Nvfp4",
+          "id": "nvidia-nemotron-3-ultra-550b-a55b",
+          "name": "NVIDIA Nemotron 3 Ultra 550b A55b",
           "elo": 1445,
           "superclue": null,
           "bench": null,
@@ -57389,18 +56864,6 @@
           "priceCurrency": "CNY",
           "priceSource": "官网",
           "priceCacheHit": 0.3
-        },
-        {
-          "id": "nvidia-nemotron-3-ultra-550b-a55b",
-          "name": "NVIDIA Nemotron 3 Ultra 550b A55b",
-          "elo": 1445,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
         },
         {
           "id": "grok 4.20 beta 1",
@@ -58303,18 +57766,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "nvidia-nemotron-3.5-super-vl-120b-a12b-nvfp4",
-          "name": "NVIDIA Nemotron 3.5 Super Vl 120b A12b Nvfp4",
-          "elo": 1408,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "nvidia-nemotron-3.5-super-vl-120b-a12b",
           "name": "NVIDIA Nemotron 3.5 Super Vl 120b A12b",
           "elo": 1408,
@@ -59107,18 +58558,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "nvidia-nemotron-3-nano-30b-a3b-bf16",
-          "name": "NVIDIA Nemotron 3 Nano 30b A3b Bf16",
-          "elo": 1348,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "nvidia-nemotron-3-nano-30b-a3b",
           "name": "NVIDIA Nemotron 3 Nano 30b A3b",
           "elo": 1348,
@@ -59409,18 +58848,6 @@
         {
           "id": "gemini 2.0 flash-lite preview",
           "name": "Gemini 2.0 flash Lite preview",
-          "elo": 1330,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "nvidia-nemotron-3.5-lightning-30b-a3b-nvfp4",
-          "name": "NVIDIA Nemotron 3.5 Lightning 30b A3b Nvfp4",
           "elo": 1330,
           "superclue": null,
           "bench": null,
@@ -59806,18 +59233,6 @@
           "id": "gpt-4.1-nano",
           "name": "GPT 4.1 Nano",
           "elo": 1285,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "llama-3.1-405b-instruct-bf16",
-          "name": "Llama 3.1 405b Instruct Bf16",
-          "elo": 1284,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -62508,8 +61923,8 @@
           "priceCacheHit": null
         },
         {
-          "id": "nvidia-nemotron-3-ultra-550b-a55b-nvfp4",
-          "name": "NVIDIA Nemotron 3 Ultra 550b A55b Nvfp4",
+          "id": "nvidia-nemotron-3-ultra-550b-a55b",
+          "name": "NVIDIA Nemotron 3 Ultra 550b A55b",
           "elo": 1445,
           "superclue": null,
           "bench": null,
@@ -62530,18 +61945,6 @@
           "priceCurrency": "CNY",
           "priceSource": "官网",
           "priceCacheHit": 0.3
-        },
-        {
-          "id": "nvidia-nemotron-3-ultra-550b-a55b",
-          "name": "NVIDIA Nemotron 3 Ultra 550b A55b",
-          "elo": 1445,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
         },
         {
           "id": "grok 4.20 beta 1",
@@ -63480,18 +62883,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "nvidia-nemotron-3.5-super-vl-120b-a12b-nvfp4",
-          "name": "NVIDIA Nemotron 3.5 Super Vl 120b A12b Nvfp4",
-          "elo": 1408,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "nvidia-nemotron-3.5-super-vl-120b-a12b",
           "name": "NVIDIA Nemotron 3.5 Super Vl 120b A12b",
           "elo": 1408,
@@ -64284,18 +63675,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "nvidia-nemotron-3-nano-30b-a3b-bf16",
-          "name": "NVIDIA Nemotron 3 Nano 30b A3b Bf16",
-          "elo": 1348,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "nvidia-nemotron-3-nano-30b-a3b",
           "name": "NVIDIA Nemotron 3 Nano 30b A3b",
           "elo": 1348,
@@ -64586,18 +63965,6 @@
         {
           "id": "gemini 2.0 flash-lite preview",
           "name": "Gemini 2.0 flash Lite preview",
-          "elo": 1330,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "nvidia-nemotron-3.5-lightning-30b-a3b-nvfp4",
-          "name": "NVIDIA Nemotron 3.5 Lightning 30b A3b Nvfp4",
           "elo": 1330,
           "superclue": null,
           "bench": null,
@@ -64983,18 +64350,6 @@
           "id": "gpt-4.1-nano",
           "name": "GPT 4.1 Nano",
           "elo": 1285,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "llama-3.1-405b-instruct-bf16",
-          "name": "Llama 3.1 405b Instruct Bf16",
-          "elo": 1284,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -67685,8 +67040,8 @@
           "priceCacheHit": null
         },
         {
-          "id": "nvidia-nemotron-3-ultra-550b-a55b-nvfp4",
-          "name": "NVIDIA Nemotron 3 Ultra 550b A55b Nvfp4",
+          "id": "nvidia-nemotron-3-ultra-550b-a55b",
+          "name": "NVIDIA Nemotron 3 Ultra 550b A55b",
           "elo": 1445,
           "superclue": null,
           "bench": null,
@@ -67707,18 +67062,6 @@
           "priceCurrency": "CNY",
           "priceSource": "官网",
           "priceCacheHit": 0.3
-        },
-        {
-          "id": "nvidia-nemotron-3-ultra-550b-a55b",
-          "name": "NVIDIA Nemotron 3 Ultra 550b A55b",
-          "elo": 1445,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
         },
         {
           "id": "grok 4.20 beta 1",
@@ -68657,18 +68000,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "nvidia-nemotron-3.5-super-vl-120b-a12b-nvfp4",
-          "name": "NVIDIA Nemotron 3.5 Super Vl 120b A12b Nvfp4",
-          "elo": 1408,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "nvidia-nemotron-3.5-super-vl-120b-a12b",
           "name": "NVIDIA Nemotron 3.5 Super Vl 120b A12b",
           "elo": 1408,
@@ -69461,18 +68792,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "nvidia-nemotron-3-nano-30b-a3b-bf16",
-          "name": "NVIDIA Nemotron 3 Nano 30b A3b Bf16",
-          "elo": 1348,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "nvidia-nemotron-3-nano-30b-a3b",
           "name": "NVIDIA Nemotron 3 Nano 30b A3b",
           "elo": 1348,
@@ -69763,18 +69082,6 @@
         {
           "id": "gemini 2.0 flash-lite preview",
           "name": "Gemini 2.0 flash Lite preview",
-          "elo": 1330,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "nvidia-nemotron-3.5-lightning-30b-a3b-nvfp4",
-          "name": "NVIDIA Nemotron 3.5 Lightning 30b A3b Nvfp4",
           "elo": 1330,
           "superclue": null,
           "bench": null,
@@ -70160,18 +69467,6 @@
           "id": "gpt-4.1-nano",
           "name": "GPT 4.1 Nano",
           "elo": 1285,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "llama-3.1-405b-instruct-bf16",
-          "name": "Llama 3.1 405b Instruct Bf16",
-          "elo": 1284,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -72862,8 +72157,8 @@
           "priceCacheHit": null
         },
         {
-          "id": "nvidia-nemotron-3-ultra-550b-a55b-nvfp4",
-          "name": "NVIDIA Nemotron 3 Ultra 550b A55b Nvfp4",
+          "id": "nvidia-nemotron-3-ultra-550b-a55b",
+          "name": "NVIDIA Nemotron 3 Ultra 550b A55b",
           "elo": 1445,
           "superclue": null,
           "bench": null,
@@ -72884,18 +72179,6 @@
           "priceCurrency": "CNY",
           "priceSource": "官网",
           "priceCacheHit": 0.3
-        },
-        {
-          "id": "nvidia-nemotron-3-ultra-550b-a55b",
-          "name": "NVIDIA Nemotron 3 Ultra 550b A55b",
-          "elo": 1445,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
         },
         {
           "id": "grok 4.20 beta 1",
@@ -73834,18 +73117,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "nvidia-nemotron-3.5-super-vl-120b-a12b-nvfp4",
-          "name": "NVIDIA Nemotron 3.5 Super Vl 120b A12b Nvfp4",
-          "elo": 1408,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "nvidia-nemotron-3.5-super-vl-120b-a12b",
           "name": "NVIDIA Nemotron 3.5 Super Vl 120b A12b",
           "elo": 1408,
@@ -74638,18 +73909,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "nvidia-nemotron-3-nano-30b-a3b-bf16",
-          "name": "NVIDIA Nemotron 3 Nano 30b A3b Bf16",
-          "elo": 1348,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "nvidia-nemotron-3-nano-30b-a3b",
           "name": "NVIDIA Nemotron 3 Nano 30b A3b",
           "elo": 1348,
@@ -74940,18 +74199,6 @@
         {
           "id": "gemini 2.0 flash-lite preview",
           "name": "Gemini 2.0 flash Lite preview",
-          "elo": 1330,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "nvidia-nemotron-3.5-lightning-30b-a3b-nvfp4",
-          "name": "NVIDIA Nemotron 3.5 Lightning 30b A3b Nvfp4",
           "elo": 1330,
           "superclue": null,
           "bench": null,
@@ -75337,18 +74584,6 @@
           "id": "gpt-4.1-nano",
           "name": "GPT 4.1 Nano",
           "elo": 1285,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "llama-3.1-405b-instruct-bf16",
-          "name": "Llama 3.1 405b Instruct Bf16",
-          "elo": 1284,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -78027,18 +77262,6 @@
           "priceCacheHit": 1.5
         },
         {
-          "id": "nvidia-nemotron-3-ultra-550b-a55b-nvfp4",
-          "name": "NVIDIA Nemotron 3 Ultra 550b A55b Nvfp4",
-          "elo": 1446,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "nvidia-nemotron-3-ultra-550b-a55b",
           "name": "NVIDIA Nemotron 3 Ultra 550b A55b",
           "elo": 1446,
@@ -79011,18 +78234,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "nvidia-nemotron-3.5-super-vl-120b-a12b-nvfp4",
-          "name": "NVIDIA Nemotron 3.5 Super Vl 120b A12b Nvfp4",
-          "elo": 1407,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "nvidia-nemotron-3.5-super-vl-120b-a12b",
           "name": "NVIDIA Nemotron 3.5 Super Vl 120b A12b",
           "elo": 1407,
@@ -79815,18 +79026,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "nvidia-nemotron-3-nano-30b-a3b-bf16",
-          "name": "NVIDIA Nemotron 3 Nano 30b A3b Bf16",
-          "elo": 1348,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "nvidia-nemotron-3-nano-30b-a3b",
           "name": "NVIDIA Nemotron 3 Nano 30b A3b",
           "elo": 1348,
@@ -80129,18 +79328,6 @@
         {
           "id": "gemini 2.0 flash-lite preview",
           "name": "Gemini 2.0 flash Lite preview",
-          "elo": 1330,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "nvidia-nemotron-3.5-lightning-30b-a3b-nvfp4",
-          "name": "NVIDIA Nemotron 3.5 Lightning 30b A3b Nvfp4",
           "elo": 1330,
           "superclue": null,
           "bench": null,
@@ -80526,18 +79713,6 @@
           "id": "gpt-4.1-nano",
           "name": "GPT 4.1 Nano",
           "elo": 1285,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "llama-3.1-405b-instruct-bf16",
-          "name": "Llama 3.1 405b Instruct Bf16",
-          "elo": 1284,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -83216,18 +82391,6 @@
           "priceCacheHit": 1.5
         },
         {
-          "id": "nvidia-nemotron-3-ultra-550b-a55b-nvfp4",
-          "name": "NVIDIA Nemotron 3 Ultra 550b A55b Nvfp4",
-          "elo": 1446,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "nvidia-nemotron-3-ultra-550b-a55b",
           "name": "NVIDIA Nemotron 3 Ultra 550b A55b",
           "elo": 1446,
@@ -84200,18 +83363,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "nvidia-nemotron-3.5-super-vl-120b-a12b-nvfp4",
-          "name": "NVIDIA Nemotron 3.5 Super Vl 120b A12b Nvfp4",
-          "elo": 1407,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "nvidia-nemotron-3.5-super-vl-120b-a12b",
           "name": "NVIDIA Nemotron 3.5 Super Vl 120b A12b",
           "elo": 1407,
@@ -85004,18 +84155,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "nvidia-nemotron-3-nano-30b-a3b-bf16",
-          "name": "NVIDIA Nemotron 3 Nano 30b A3b Bf16",
-          "elo": 1348,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "nvidia-nemotron-3-nano-30b-a3b",
           "name": "NVIDIA Nemotron 3 Nano 30b A3b",
           "elo": 1348,
@@ -85318,18 +84457,6 @@
         {
           "id": "gemini 2.0 flash-lite preview",
           "name": "Gemini 2.0 flash Lite preview",
-          "elo": 1330,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "nvidia-nemotron-3.5-lightning-30b-a3b-nvfp4",
-          "name": "NVIDIA Nemotron 3.5 Lightning 30b A3b Nvfp4",
           "elo": 1330,
           "superclue": null,
           "bench": null,
@@ -85715,18 +84842,6 @@
           "id": "gpt-4.1-nano",
           "name": "GPT 4.1 Nano",
           "elo": 1285,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "llama-3.1-405b-instruct-bf16",
-          "name": "Llama 3.1 405b Instruct Bf16",
-          "elo": 1284,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -88405,18 +87520,6 @@
           "priceCacheHit": 1.5
         },
         {
-          "id": "nvidia-nemotron-3-ultra-550b-a55b-nvfp4",
-          "name": "NVIDIA Nemotron 3 Ultra 550b A55b Nvfp4",
-          "elo": 1446,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "nvidia-nemotron-3-ultra-550b-a55b",
           "name": "NVIDIA Nemotron 3 Ultra 550b A55b",
           "elo": 1446,
@@ -89389,18 +88492,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "nvidia-nemotron-3.5-super-vl-120b-a12b-nvfp4",
-          "name": "NVIDIA Nemotron 3.5 Super Vl 120b A12b Nvfp4",
-          "elo": 1407,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "nvidia-nemotron-3.5-super-vl-120b-a12b",
           "name": "NVIDIA Nemotron 3.5 Super Vl 120b A12b",
           "elo": 1407,
@@ -90193,18 +89284,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "nvidia-nemotron-3-nano-30b-a3b-bf16",
-          "name": "NVIDIA Nemotron 3 Nano 30b A3b Bf16",
-          "elo": 1348,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "nvidia-nemotron-3-nano-30b-a3b",
           "name": "NVIDIA Nemotron 3 Nano 30b A3b",
           "elo": 1348,
@@ -90507,18 +89586,6 @@
         {
           "id": "gemini 2.0 flash-lite preview",
           "name": "Gemini 2.0 flash Lite preview",
-          "elo": 1330,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "nvidia-nemotron-3.5-lightning-30b-a3b-nvfp4",
-          "name": "NVIDIA Nemotron 3.5 Lightning 30b A3b Nvfp4",
           "elo": 1330,
           "superclue": null,
           "bench": null,
@@ -90904,18 +89971,6 @@
           "id": "gpt-4.1-nano",
           "name": "GPT 4.1 Nano",
           "elo": 1285,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "llama-3.1-405b-instruct-bf16",
-          "name": "Llama 3.1 405b Instruct Bf16",
-          "elo": 1284,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -93594,18 +92649,6 @@
           "priceCacheHit": 1.5
         },
         {
-          "id": "nvidia-nemotron-3-ultra-550b-a55b-nvfp4",
-          "name": "NVIDIA Nemotron 3 Ultra 550b A55b Nvfp4",
-          "elo": 1446,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "nvidia-nemotron-3-ultra-550b-a55b",
           "name": "NVIDIA Nemotron 3 Ultra 550b A55b",
           "elo": 1446,
@@ -94578,18 +93621,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "nvidia-nemotron-3.5-super-vl-120b-a12b-nvfp4",
-          "name": "NVIDIA Nemotron 3.5 Super Vl 120b A12b Nvfp4",
-          "elo": 1407,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "nvidia-nemotron-3.5-super-vl-120b-a12b",
           "name": "NVIDIA Nemotron 3.5 Super Vl 120b A12b",
           "elo": 1407,
@@ -95382,18 +94413,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "nvidia-nemotron-3-nano-30b-a3b-bf16",
-          "name": "NVIDIA Nemotron 3 Nano 30b A3b Bf16",
-          "elo": 1348,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "nvidia-nemotron-3-nano-30b-a3b",
           "name": "NVIDIA Nemotron 3 Nano 30b A3b",
           "elo": 1348,
@@ -95696,18 +94715,6 @@
         {
           "id": "gemini 2.0 flash-lite preview",
           "name": "Gemini 2.0 flash Lite preview",
-          "elo": 1330,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "nvidia-nemotron-3.5-lightning-30b-a3b-nvfp4",
-          "name": "NVIDIA Nemotron 3.5 Lightning 30b A3b Nvfp4",
           "elo": 1330,
           "superclue": null,
           "bench": null,
@@ -96093,18 +95100,6 @@
           "id": "gpt-4.1-nano",
           "name": "GPT 4.1 Nano",
           "elo": 1285,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "llama-3.1-405b-instruct-bf16",
-          "name": "Llama 3.1 405b Instruct Bf16",
-          "elo": 1284,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -98783,18 +97778,6 @@
           "priceCacheHit": 1.5
         },
         {
-          "id": "nvidia-nemotron-3-ultra-550b-a55b-nvfp4",
-          "name": "NVIDIA Nemotron 3 Ultra 550b A55b Nvfp4",
-          "elo": 1446,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "nvidia-nemotron-3-ultra-550b-a55b",
           "name": "NVIDIA Nemotron 3 Ultra 550b A55b",
           "elo": 1446,
@@ -99767,18 +98750,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "nvidia-nemotron-3.5-super-vl-120b-a12b-nvfp4",
-          "name": "NVIDIA Nemotron 3.5 Super Vl 120b A12b Nvfp4",
-          "elo": 1407,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "nvidia-nemotron-3.5-super-vl-120b-a12b",
           "name": "NVIDIA Nemotron 3.5 Super Vl 120b A12b",
           "elo": 1407,
@@ -100571,18 +99542,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "nvidia-nemotron-3-nano-30b-a3b-bf16",
-          "name": "NVIDIA Nemotron 3 Nano 30b A3b Bf16",
-          "elo": 1348,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "nvidia-nemotron-3-nano-30b-a3b",
           "name": "NVIDIA Nemotron 3 Nano 30b A3b",
           "elo": 1348,
@@ -100885,18 +99844,6 @@
         {
           "id": "gemini 2.0 flash-lite preview",
           "name": "Gemini 2.0 flash Lite preview",
-          "elo": 1330,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "nvidia-nemotron-3.5-lightning-30b-a3b-nvfp4",
-          "name": "NVIDIA Nemotron 3.5 Lightning 30b A3b Nvfp4",
           "elo": 1330,
           "superclue": null,
           "bench": null,
@@ -101282,18 +100229,6 @@
           "id": "gpt-4.1-nano",
           "name": "GPT 4.1 Nano",
           "elo": 1285,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "llama-3.1-405b-instruct-bf16",
-          "name": "Llama 3.1 405b Instruct Bf16",
-          "elo": 1284,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -103972,18 +102907,6 @@
           "priceCacheHit": 1.5
         },
         {
-          "id": "nvidia-nemotron-3-ultra-550b-a55b-nvfp4",
-          "name": "NVIDIA Nemotron 3 Ultra 550b A55b Nvfp4",
-          "elo": 1446,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "nvidia-nemotron-3-ultra-550b-a55b",
           "name": "NVIDIA Nemotron 3 Ultra 550b A55b",
           "elo": 1446,
@@ -104956,18 +103879,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "nvidia-nemotron-3.5-super-vl-120b-a12b-nvfp4",
-          "name": "NVIDIA Nemotron 3.5 Super Vl 120b A12b Nvfp4",
-          "elo": 1407,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "nvidia-nemotron-3.5-super-vl-120b-a12b",
           "name": "NVIDIA Nemotron 3.5 Super Vl 120b A12b",
           "elo": 1407,
@@ -105760,18 +104671,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "nvidia-nemotron-3-nano-30b-a3b-bf16",
-          "name": "NVIDIA Nemotron 3 Nano 30b A3b Bf16",
-          "elo": 1348,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "nvidia-nemotron-3-nano-30b-a3b",
           "name": "NVIDIA Nemotron 3 Nano 30b A3b",
           "elo": 1348,
@@ -106074,18 +104973,6 @@
         {
           "id": "gemini 2.0 flash-lite preview",
           "name": "Gemini 2.0 flash Lite preview",
-          "elo": 1330,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "nvidia-nemotron-3.5-lightning-30b-a3b-nvfp4",
-          "name": "NVIDIA Nemotron 3.5 Lightning 30b A3b Nvfp4",
           "elo": 1330,
           "superclue": null,
           "bench": null,
@@ -106471,18 +105358,6 @@
           "id": "gpt-4.1-nano",
           "name": "GPT 4.1 Nano",
           "elo": 1285,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "llama-3.1-405b-instruct-bf16",
-          "name": "Llama 3.1 405b Instruct Bf16",
-          "elo": 1284,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -109161,18 +108036,6 @@
           "priceCacheHit": 1.5
         },
         {
-          "id": "nvidia-nemotron-3-ultra-550b-a55b-nvfp4",
-          "name": "NVIDIA Nemotron 3 Ultra 550b A55b Nvfp4",
-          "elo": 1446,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "nvidia-nemotron-3-ultra-550b-a55b",
           "name": "NVIDIA Nemotron 3 Ultra 550b A55b",
           "elo": 1446,
@@ -110145,18 +109008,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "nvidia-nemotron-3.5-super-vl-120b-a12b-nvfp4",
-          "name": "NVIDIA Nemotron 3.5 Super Vl 120b A12b Nvfp4",
-          "elo": 1407,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "nvidia-nemotron-3.5-super-vl-120b-a12b",
           "name": "NVIDIA Nemotron 3.5 Super Vl 120b A12b",
           "elo": 1407,
@@ -110949,18 +109800,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "nvidia-nemotron-3-nano-30b-a3b-bf16",
-          "name": "NVIDIA Nemotron 3 Nano 30b A3b Bf16",
-          "elo": 1348,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "nvidia-nemotron-3-nano-30b-a3b",
           "name": "NVIDIA Nemotron 3 Nano 30b A3b",
           "elo": 1348,
@@ -111263,18 +110102,6 @@
         {
           "id": "gemini 2.0 flash-lite preview",
           "name": "Gemini 2.0 flash Lite preview",
-          "elo": 1330,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "nvidia-nemotron-3.5-lightning-30b-a3b-nvfp4",
-          "name": "NVIDIA Nemotron 3.5 Lightning 30b A3b Nvfp4",
           "elo": 1330,
           "superclue": null,
           "bench": null,
@@ -111660,18 +110487,6 @@
           "id": "gpt-4.1-nano",
           "name": "GPT 4.1 Nano",
           "elo": 1285,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "llama-3.1-405b-instruct-bf16",
-          "name": "Llama 3.1 405b Instruct Bf16",
-          "elo": 1284,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -114350,18 +113165,6 @@
           "priceCacheHit": 1.5
         },
         {
-          "id": "nvidia-nemotron-3-ultra-550b-a55b-nvfp4",
-          "name": "NVIDIA Nemotron 3 Ultra 550b A55b Nvfp4",
-          "elo": 1446,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "nvidia-nemotron-3-ultra-550b-a55b",
           "name": "NVIDIA Nemotron 3 Ultra 550b A55b",
           "elo": 1446,
@@ -115334,18 +114137,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "nvidia-nemotron-3.5-super-vl-120b-a12b-nvfp4",
-          "name": "NVIDIA Nemotron 3.5 Super Vl 120b A12b Nvfp4",
-          "elo": 1407,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "nvidia-nemotron-3.5-super-vl-120b-a12b",
           "name": "NVIDIA Nemotron 3.5 Super Vl 120b A12b",
           "elo": 1407,
@@ -116138,18 +114929,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "nvidia-nemotron-3-nano-30b-a3b-bf16",
-          "name": "NVIDIA Nemotron 3 Nano 30b A3b Bf16",
-          "elo": 1348,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "nvidia-nemotron-3-nano-30b-a3b",
           "name": "NVIDIA Nemotron 3 Nano 30b A3b",
           "elo": 1348,
@@ -116452,18 +115231,6 @@
         {
           "id": "gemini 2.0 flash-lite preview",
           "name": "Gemini 2.0 flash Lite preview",
-          "elo": 1330,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "nvidia-nemotron-3.5-lightning-30b-a3b-nvfp4",
-          "name": "NVIDIA Nemotron 3.5 Lightning 30b A3b Nvfp4",
           "elo": 1330,
           "superclue": null,
           "bench": null,
@@ -116849,18 +115616,6 @@
           "id": "gpt-4.1-nano",
           "name": "GPT 4.1 Nano",
           "elo": 1285,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "llama-3.1-405b-instruct-bf16",
-          "name": "Llama 3.1 405b Instruct Bf16",
-          "elo": 1284,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -119539,18 +118294,6 @@
           "priceCacheHit": 1.5
         },
         {
-          "id": "nvidia-nemotron-3-ultra-550b-a55b-nvfp4",
-          "name": "NVIDIA Nemotron 3 Ultra 550b A55b Nvfp4",
-          "elo": 1446,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "nvidia-nemotron-3-ultra-550b-a55b",
           "name": "NVIDIA Nemotron 3 Ultra 550b A55b",
           "elo": 1446,
@@ -120523,18 +119266,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "nvidia-nemotron-3.5-super-vl-120b-a12b-nvfp4",
-          "name": "NVIDIA Nemotron 3.5 Super Vl 120b A12b Nvfp4",
-          "elo": 1407,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "nvidia-nemotron-3.5-super-vl-120b-a12b",
           "name": "NVIDIA Nemotron 3.5 Super Vl 120b A12b",
           "elo": 1407,
@@ -121327,18 +120058,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "nvidia-nemotron-3-nano-30b-a3b-bf16",
-          "name": "NVIDIA Nemotron 3 Nano 30b A3b Bf16",
-          "elo": 1348,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "nvidia-nemotron-3-nano-30b-a3b",
           "name": "NVIDIA Nemotron 3 Nano 30b A3b",
           "elo": 1348,
@@ -121641,18 +120360,6 @@
         {
           "id": "gemini 2.0 flash-lite preview",
           "name": "Gemini 2.0 flash Lite preview",
-          "elo": 1330,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "nvidia-nemotron-3.5-lightning-30b-a3b-nvfp4",
-          "name": "NVIDIA Nemotron 3.5 Lightning 30b A3b Nvfp4",
           "elo": 1330,
           "superclue": null,
           "bench": null,
@@ -122038,18 +120745,6 @@
           "id": "gpt-4.1-nano",
           "name": "GPT 4.1 Nano",
           "elo": 1285,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "llama-3.1-405b-instruct-bf16",
-          "name": "Llama 3.1 405b Instruct Bf16",
-          "elo": 1284,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -124728,18 +123423,6 @@
           "priceCacheHit": 1.5
         },
         {
-          "id": "nvidia-nemotron-3-ultra-550b-a55b-nvfp4",
-          "name": "NVIDIA Nemotron 3 Ultra 550b A55b Nvfp4",
-          "elo": 1446,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "nvidia-nemotron-3-ultra-550b-a55b",
           "name": "NVIDIA Nemotron 3 Ultra 550b A55b",
           "elo": 1446,
@@ -125712,18 +124395,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "nvidia-nemotron-3.5-super-vl-120b-a12b-nvfp4",
-          "name": "NVIDIA Nemotron 3.5 Super Vl 120b A12b Nvfp4",
-          "elo": 1407,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "nvidia-nemotron-3.5-super-vl-120b-a12b",
           "name": "NVIDIA Nemotron 3.5 Super Vl 120b A12b",
           "elo": 1407,
@@ -126516,18 +125187,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "nvidia-nemotron-3-nano-30b-a3b-bf16",
-          "name": "NVIDIA Nemotron 3 Nano 30b A3b Bf16",
-          "elo": 1348,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "nvidia-nemotron-3-nano-30b-a3b",
           "name": "NVIDIA Nemotron 3 Nano 30b A3b",
           "elo": 1348,
@@ -126830,18 +125489,6 @@
         {
           "id": "gemini 2.0 flash-lite preview",
           "name": "Gemini 2.0 flash Lite preview",
-          "elo": 1330,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "nvidia-nemotron-3.5-lightning-30b-a3b-nvfp4",
-          "name": "NVIDIA Nemotron 3.5 Lightning 30b A3b Nvfp4",
           "elo": 1330,
           "superclue": null,
           "bench": null,
@@ -127227,18 +125874,6 @@
           "id": "gpt-4.1-nano",
           "name": "GPT 4.1 Nano",
           "elo": 1285,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "llama-3.1-405b-instruct-bf16",
-          "name": "Llama 3.1 405b Instruct Bf16",
-          "elo": 1284,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -129917,18 +128552,6 @@
           "priceCacheHit": 1.5
         },
         {
-          "id": "nvidia-nemotron-3-ultra-550b-a55b-nvfp4",
-          "name": "NVIDIA Nemotron 3 Ultra 550b A55b Nvfp4",
-          "elo": 1446,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "nvidia-nemotron-3-ultra-550b-a55b",
           "name": "NVIDIA Nemotron 3 Ultra 550b A55b",
           "elo": 1446,
@@ -130901,18 +129524,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "nvidia-nemotron-3.5-super-vl-120b-a12b-nvfp4",
-          "name": "NVIDIA Nemotron 3.5 Super Vl 120b A12b Nvfp4",
-          "elo": 1407,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "nvidia-nemotron-3.5-super-vl-120b-a12b",
           "name": "NVIDIA Nemotron 3.5 Super Vl 120b A12b",
           "elo": 1407,
@@ -131705,18 +130316,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "nvidia-nemotron-3-nano-30b-a3b-bf16",
-          "name": "NVIDIA Nemotron 3 Nano 30b A3b Bf16",
-          "elo": 1348,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "nvidia-nemotron-3-nano-30b-a3b",
           "name": "NVIDIA Nemotron 3 Nano 30b A3b",
           "elo": 1348,
@@ -132019,18 +130618,6 @@
         {
           "id": "gemini 2.0 flash-lite preview",
           "name": "Gemini 2.0 flash Lite preview",
-          "elo": 1330,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "nvidia-nemotron-3.5-lightning-30b-a3b-nvfp4",
-          "name": "NVIDIA Nemotron 3.5 Lightning 30b A3b Nvfp4",
           "elo": 1330,
           "superclue": null,
           "bench": null,
@@ -132416,18 +131003,6 @@
           "id": "gpt-4.1-nano",
           "name": "GPT 4.1 Nano",
           "elo": 1285,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "llama-3.1-405b-instruct-bf16",
-          "name": "Llama 3.1 405b Instruct Bf16",
-          "elo": 1284,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -135106,18 +133681,6 @@
           "priceCacheHit": 1.5
         },
         {
-          "id": "nvidia-nemotron-3-ultra-550b-a55b-nvfp4",
-          "name": "NVIDIA Nemotron 3 Ultra 550b A55b Nvfp4",
-          "elo": 1446,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "nvidia-nemotron-3-ultra-550b-a55b",
           "name": "NVIDIA Nemotron 3 Ultra 550b A55b",
           "elo": 1446,
@@ -136090,18 +134653,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "nvidia-nemotron-3.5-super-vl-120b-a12b-nvfp4",
-          "name": "NVIDIA Nemotron 3.5 Super Vl 120b A12b Nvfp4",
-          "elo": 1407,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "nvidia-nemotron-3.5-super-vl-120b-a12b",
           "name": "NVIDIA Nemotron 3.5 Super Vl 120b A12b",
           "elo": 1407,
@@ -136894,18 +135445,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "nvidia-nemotron-3-nano-30b-a3b-bf16",
-          "name": "NVIDIA Nemotron 3 Nano 30b A3b Bf16",
-          "elo": 1348,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "nvidia-nemotron-3-nano-30b-a3b",
           "name": "NVIDIA Nemotron 3 Nano 30b A3b",
           "elo": 1348,
@@ -137208,18 +135747,6 @@
         {
           "id": "gemini 2.0 flash-lite preview",
           "name": "Gemini 2.0 flash Lite preview",
-          "elo": 1330,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "nvidia-nemotron-3.5-lightning-30b-a3b-nvfp4",
-          "name": "NVIDIA Nemotron 3.5 Lightning 30b A3b Nvfp4",
           "elo": 1330,
           "superclue": null,
           "bench": null,
@@ -137605,18 +136132,6 @@
           "id": "gpt-4.1-nano",
           "name": "GPT 4.1 Nano",
           "elo": 1285,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "llama-3.1-405b-instruct-bf16",
-          "name": "Llama 3.1 405b Instruct Bf16",
-          "elo": 1284,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -140295,18 +138810,6 @@
           "priceCacheHit": 1.5
         },
         {
-          "id": "nvidia-nemotron-3-ultra-550b-a55b-nvfp4",
-          "name": "NVIDIA Nemotron 3 Ultra 550b A55b Nvfp4",
-          "elo": 1446,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "nvidia-nemotron-3-ultra-550b-a55b",
           "name": "NVIDIA Nemotron 3 Ultra 550b A55b",
           "elo": 1446,
@@ -141279,18 +139782,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "nvidia-nemotron-3.5-super-vl-120b-a12b-nvfp4",
-          "name": "NVIDIA Nemotron 3.5 Super Vl 120b A12b Nvfp4",
-          "elo": 1407,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "nvidia-nemotron-3.5-super-vl-120b-a12b",
           "name": "NVIDIA Nemotron 3.5 Super Vl 120b A12b",
           "elo": 1407,
@@ -142083,18 +140574,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "nvidia-nemotron-3-nano-30b-a3b-bf16",
-          "name": "NVIDIA Nemotron 3 Nano 30b A3b Bf16",
-          "elo": 1348,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "nvidia-nemotron-3-nano-30b-a3b",
           "name": "NVIDIA Nemotron 3 Nano 30b A3b",
           "elo": 1348,
@@ -142397,18 +140876,6 @@
         {
           "id": "gemini 2.0 flash-lite preview",
           "name": "Gemini 2.0 flash Lite preview",
-          "elo": 1330,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "nvidia-nemotron-3.5-lightning-30b-a3b-nvfp4",
-          "name": "NVIDIA Nemotron 3.5 Lightning 30b A3b Nvfp4",
           "elo": 1330,
           "superclue": null,
           "bench": null,
@@ -142794,18 +141261,6 @@
           "id": "gpt-4.1-nano",
           "name": "GPT 4.1 Nano",
           "elo": 1285,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "llama-3.1-405b-instruct-bf16",
-          "name": "Llama 3.1 405b Instruct Bf16",
-          "elo": 1284,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -145484,18 +143939,6 @@
           "priceCacheHit": 1.5
         },
         {
-          "id": "nvidia-nemotron-3-ultra-550b-a55b-nvfp4",
-          "name": "NVIDIA Nemotron 3 Ultra 550b A55b Nvfp4",
-          "elo": 1446,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "nvidia-nemotron-3-ultra-550b-a55b",
           "name": "NVIDIA Nemotron 3 Ultra 550b A55b",
           "elo": 1446,
@@ -146468,18 +144911,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "nvidia-nemotron-3.5-super-vl-120b-a12b-nvfp4",
-          "name": "NVIDIA Nemotron 3.5 Super Vl 120b A12b Nvfp4",
-          "elo": 1407,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "nvidia-nemotron-3.5-super-vl-120b-a12b",
           "name": "NVIDIA Nemotron 3.5 Super Vl 120b A12b",
           "elo": 1407,
@@ -147272,18 +145703,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "nvidia-nemotron-3-nano-30b-a3b-bf16",
-          "name": "NVIDIA Nemotron 3 Nano 30b A3b Bf16",
-          "elo": 1348,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "nvidia-nemotron-3-nano-30b-a3b",
           "name": "NVIDIA Nemotron 3 Nano 30b A3b",
           "elo": 1348,
@@ -147586,18 +146005,6 @@
         {
           "id": "gemini 2.0 flash-lite preview",
           "name": "Gemini 2.0 flash Lite preview",
-          "elo": 1330,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "nvidia-nemotron-3.5-lightning-30b-a3b-nvfp4",
-          "name": "NVIDIA Nemotron 3.5 Lightning 30b A3b Nvfp4",
           "elo": 1330,
           "superclue": null,
           "bench": null,
@@ -147983,18 +146390,6 @@
           "id": "gpt-4.1-nano",
           "name": "GPT 4.1 Nano",
           "elo": 1285,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "llama-3.1-405b-instruct-bf16",
-          "name": "Llama 3.1 405b Instruct Bf16",
-          "elo": 1284,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -150673,18 +149068,6 @@
           "priceCacheHit": 1.5
         },
         {
-          "id": "nvidia-nemotron-3-ultra-550b-a55b-nvfp4",
-          "name": "NVIDIA Nemotron 3 Ultra 550b A55b Nvfp4",
-          "elo": 1446,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "nvidia-nemotron-3-ultra-550b-a55b",
           "name": "NVIDIA Nemotron 3 Ultra 550b A55b",
           "elo": 1446,
@@ -151657,18 +150040,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "nvidia-nemotron-3.5-super-vl-120b-a12b-nvfp4",
-          "name": "NVIDIA Nemotron 3.5 Super Vl 120b A12b Nvfp4",
-          "elo": 1407,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "nvidia-nemotron-3.5-super-vl-120b-a12b",
           "name": "NVIDIA Nemotron 3.5 Super Vl 120b A12b",
           "elo": 1407,
@@ -152461,18 +150832,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "nvidia-nemotron-3-nano-30b-a3b-bf16",
-          "name": "NVIDIA Nemotron 3 Nano 30b A3b Bf16",
-          "elo": 1348,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "nvidia-nemotron-3-nano-30b-a3b",
           "name": "NVIDIA Nemotron 3 Nano 30b A3b",
           "elo": 1348,
@@ -152775,18 +151134,6 @@
         {
           "id": "gemini 2.0 flash-lite preview",
           "name": "Gemini 2.0 flash Lite preview",
-          "elo": 1330,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "nvidia-nemotron-3.5-lightning-30b-a3b-nvfp4",
-          "name": "NVIDIA Nemotron 3.5 Lightning 30b A3b Nvfp4",
           "elo": 1330,
           "superclue": null,
           "bench": null,
@@ -153172,18 +151519,6 @@
           "id": "gpt-4.1-nano",
           "name": "GPT 4.1 Nano",
           "elo": 1285,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "llama-3.1-405b-instruct-bf16",
-          "name": "Llama 3.1 405b Instruct Bf16",
-          "elo": 1284,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -155862,18 +154197,6 @@
           "priceCacheHit": 1.5
         },
         {
-          "id": "nvidia-nemotron-3-ultra-550b-a55b-nvfp4",
-          "name": "NVIDIA Nemotron 3 Ultra 550b A55b Nvfp4",
-          "elo": 1446,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "nvidia-nemotron-3-ultra-550b-a55b",
           "name": "NVIDIA Nemotron 3 Ultra 550b A55b",
           "elo": 1446,
@@ -156846,18 +155169,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "nvidia-nemotron-3.5-super-vl-120b-a12b-nvfp4",
-          "name": "NVIDIA Nemotron 3.5 Super Vl 120b A12b Nvfp4",
-          "elo": 1407,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "nvidia-nemotron-3.5-super-vl-120b-a12b",
           "name": "NVIDIA Nemotron 3.5 Super Vl 120b A12b",
           "elo": 1407,
@@ -157650,18 +155961,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "nvidia-nemotron-3-nano-30b-a3b-bf16",
-          "name": "NVIDIA Nemotron 3 Nano 30b A3b Bf16",
-          "elo": 1348,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "nvidia-nemotron-3-nano-30b-a3b",
           "name": "NVIDIA Nemotron 3 Nano 30b A3b",
           "elo": 1348,
@@ -157964,18 +156263,6 @@
         {
           "id": "gemini 2.0 flash-lite preview",
           "name": "Gemini 2.0 flash Lite preview",
-          "elo": 1330,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "nvidia-nemotron-3.5-lightning-30b-a3b-nvfp4",
-          "name": "NVIDIA Nemotron 3.5 Lightning 30b A3b Nvfp4",
           "elo": 1330,
           "superclue": null,
           "bench": null,
@@ -158361,18 +156648,6 @@
           "id": "gpt-4.1-nano",
           "name": "GPT 4.1 Nano",
           "elo": 1285,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "llama-3.1-405b-instruct-bf16",
-          "name": "Llama 3.1 405b Instruct Bf16",
-          "elo": 1284,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -161051,18 +159326,6 @@
           "priceCacheHit": 1.5
         },
         {
-          "id": "nvidia-nemotron-3-ultra-550b-a55b-nvfp4",
-          "name": "NVIDIA Nemotron 3 Ultra 550b A55b Nvfp4",
-          "elo": 1446,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "nvidia-nemotron-3-ultra-550b-a55b",
           "name": "NVIDIA Nemotron 3 Ultra 550b A55b",
           "elo": 1446,
@@ -162035,18 +160298,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "nvidia-nemotron-3.5-super-vl-120b-a12b-nvfp4",
-          "name": "NVIDIA Nemotron 3.5 Super Vl 120b A12b Nvfp4",
-          "elo": 1407,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "nvidia-nemotron-3.5-super-vl-120b-a12b",
           "name": "NVIDIA Nemotron 3.5 Super Vl 120b A12b",
           "elo": 1407,
@@ -162839,18 +161090,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "nvidia-nemotron-3-nano-30b-a3b-bf16",
-          "name": "NVIDIA Nemotron 3 Nano 30b A3b Bf16",
-          "elo": 1348,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "nvidia-nemotron-3-nano-30b-a3b",
           "name": "NVIDIA Nemotron 3 Nano 30b A3b",
           "elo": 1348,
@@ -163153,18 +161392,6 @@
         {
           "id": "gemini 2.0 flash-lite preview",
           "name": "Gemini 2.0 flash Lite preview",
-          "elo": 1330,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "nvidia-nemotron-3.5-lightning-30b-a3b-nvfp4",
-          "name": "NVIDIA Nemotron 3.5 Lightning 30b A3b Nvfp4",
           "elo": 1330,
           "superclue": null,
           "bench": null,
@@ -163550,18 +161777,6 @@
           "id": "gpt-4.1-nano",
           "name": "GPT 4.1 Nano",
           "elo": 1285,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "llama-3.1-405b-instruct-bf16",
-          "name": "Llama 3.1 405b Instruct Bf16",
-          "elo": 1284,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -166240,18 +164455,6 @@
           "priceCacheHit": 1.5
         },
         {
-          "id": "nvidia-nemotron-3-ultra-550b-a55b-nvfp4",
-          "name": "NVIDIA Nemotron 3 Ultra 550b A55b Nvfp4",
-          "elo": 1446,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "nvidia-nemotron-3-ultra-550b-a55b",
           "name": "NVIDIA Nemotron 3 Ultra 550b A55b",
           "elo": 1446,
@@ -167224,18 +165427,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "nvidia-nemotron-3.5-super-vl-120b-a12b-nvfp4",
-          "name": "NVIDIA Nemotron 3.5 Super Vl 120b A12b Nvfp4",
-          "elo": 1407,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "nvidia-nemotron-3.5-super-vl-120b-a12b",
           "name": "NVIDIA Nemotron 3.5 Super Vl 120b A12b",
           "elo": 1407,
@@ -168028,18 +166219,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "nvidia-nemotron-3-nano-30b-a3b-bf16",
-          "name": "NVIDIA Nemotron 3 Nano 30b A3b Bf16",
-          "elo": 1348,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "nvidia-nemotron-3-nano-30b-a3b",
           "name": "NVIDIA Nemotron 3 Nano 30b A3b",
           "elo": 1348,
@@ -168342,18 +166521,6 @@
         {
           "id": "gemini 2.0 flash-lite preview",
           "name": "Gemini 2.0 flash Lite preview",
-          "elo": 1330,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "nvidia-nemotron-3.5-lightning-30b-a3b-nvfp4",
-          "name": "NVIDIA Nemotron 3.5 Lightning 30b A3b Nvfp4",
           "elo": 1330,
           "superclue": null,
           "bench": null,
@@ -168739,18 +166906,6 @@
           "id": "gpt-4.1-nano",
           "name": "GPT 4.1 Nano",
           "elo": 1285,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "llama-3.1-405b-instruct-bf16",
-          "name": "Llama 3.1 405b Instruct Bf16",
-          "elo": 1284,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -171429,18 +169584,6 @@
           "priceCacheHit": 1.5
         },
         {
-          "id": "nvidia-nemotron-3-ultra-550b-a55b-nvfp4",
-          "name": "NVIDIA Nemotron 3 Ultra 550b A55b Nvfp4",
-          "elo": 1446,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "nvidia-nemotron-3-ultra-550b-a55b",
           "name": "NVIDIA Nemotron 3 Ultra 550b A55b",
           "elo": 1446,
@@ -172413,18 +170556,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "nvidia-nemotron-3.5-super-vl-120b-a12b-nvfp4",
-          "name": "NVIDIA Nemotron 3.5 Super Vl 120b A12b Nvfp4",
-          "elo": 1407,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "nvidia-nemotron-3.5-super-vl-120b-a12b",
           "name": "NVIDIA Nemotron 3.5 Super Vl 120b A12b",
           "elo": 1407,
@@ -173217,18 +171348,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "nvidia-nemotron-3-nano-30b-a3b-bf16",
-          "name": "NVIDIA Nemotron 3 Nano 30b A3b Bf16",
-          "elo": 1348,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "nvidia-nemotron-3-nano-30b-a3b",
           "name": "NVIDIA Nemotron 3 Nano 30b A3b",
           "elo": 1348,
@@ -173531,18 +171650,6 @@
         {
           "id": "gemini 2.0 flash-lite preview",
           "name": "Gemini 2.0 flash Lite preview",
-          "elo": 1330,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "nvidia-nemotron-3.5-lightning-30b-a3b-nvfp4",
-          "name": "NVIDIA Nemotron 3.5 Lightning 30b A3b Nvfp4",
           "elo": 1330,
           "superclue": null,
           "bench": null,
@@ -173928,18 +172035,6 @@
           "id": "gpt-4.1-nano",
           "name": "GPT 4.1 Nano",
           "elo": 1285,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "llama-3.1-405b-instruct-bf16",
-          "name": "Llama 3.1 405b Instruct Bf16",
-          "elo": 1284,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -176618,18 +174713,6 @@
           "priceCacheHit": 1.5
         },
         {
-          "id": "nvidia-nemotron-3-ultra-550b-a55b-nvfp4",
-          "name": "NVIDIA Nemotron 3 Ultra 550b A55b Nvfp4",
-          "elo": 1446,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "nvidia-nemotron-3-ultra-550b-a55b",
           "name": "NVIDIA Nemotron 3 Ultra 550b A55b",
           "elo": 1446,
@@ -177602,18 +175685,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "nvidia-nemotron-3.5-super-vl-120b-a12b-nvfp4",
-          "name": "NVIDIA Nemotron 3.5 Super Vl 120b A12b Nvfp4",
-          "elo": 1407,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "nvidia-nemotron-3.5-super-vl-120b-a12b",
           "name": "NVIDIA Nemotron 3.5 Super Vl 120b A12b",
           "elo": 1407,
@@ -178406,18 +176477,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "nvidia-nemotron-3-nano-30b-a3b-bf16",
-          "name": "NVIDIA Nemotron 3 Nano 30b A3b Bf16",
-          "elo": 1348,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "nvidia-nemotron-3-nano-30b-a3b",
           "name": "NVIDIA Nemotron 3 Nano 30b A3b",
           "elo": 1348,
@@ -178720,18 +176779,6 @@
         {
           "id": "gemini 2.0 flash-lite preview",
           "name": "Gemini 2.0 flash Lite preview",
-          "elo": 1330,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "nvidia-nemotron-3.5-lightning-30b-a3b-nvfp4",
-          "name": "NVIDIA Nemotron 3.5 Lightning 30b A3b Nvfp4",
           "elo": 1330,
           "superclue": null,
           "bench": null,
@@ -179117,18 +177164,6 @@
           "id": "gpt-4.1-nano",
           "name": "GPT 4.1 Nano",
           "elo": 1285,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "llama-3.1-405b-instruct-bf16",
-          "name": "Llama 3.1 405b Instruct Bf16",
-          "elo": 1284,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -181807,18 +179842,6 @@
           "priceCacheHit": 1.5
         },
         {
-          "id": "nvidia-nemotron-3-ultra-550b-a55b-nvfp4",
-          "name": "NVIDIA Nemotron 3 Ultra 550b A55b Nvfp4",
-          "elo": 1446,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "nvidia-nemotron-3-ultra-550b-a55b",
           "name": "NVIDIA Nemotron 3 Ultra 550b A55b",
           "elo": 1446,
@@ -182791,18 +180814,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "nvidia-nemotron-3.5-super-vl-120b-a12b-nvfp4",
-          "name": "NVIDIA Nemotron 3.5 Super Vl 120b A12b Nvfp4",
-          "elo": 1407,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "nvidia-nemotron-3.5-super-vl-120b-a12b",
           "name": "NVIDIA Nemotron 3.5 Super Vl 120b A12b",
           "elo": 1407,
@@ -183595,18 +181606,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "nvidia-nemotron-3-nano-30b-a3b-bf16",
-          "name": "NVIDIA Nemotron 3 Nano 30b A3b Bf16",
-          "elo": 1348,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "nvidia-nemotron-3-nano-30b-a3b",
           "name": "NVIDIA Nemotron 3 Nano 30b A3b",
           "elo": 1348,
@@ -183909,18 +181908,6 @@
         {
           "id": "gemini 2.0 flash-lite preview",
           "name": "Gemini 2.0 flash Lite preview",
-          "elo": 1330,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "nvidia-nemotron-3.5-lightning-30b-a3b-nvfp4",
-          "name": "NVIDIA Nemotron 3.5 Lightning 30b A3b Nvfp4",
           "elo": 1330,
           "superclue": null,
           "bench": null,
@@ -184306,18 +182293,6 @@
           "id": "gpt-4.1-nano",
           "name": "GPT 4.1 Nano",
           "elo": 1285,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "llama-3.1-405b-instruct-bf16",
-          "name": "Llama 3.1 405b Instruct Bf16",
-          "elo": 1284,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -186996,18 +184971,6 @@
           "priceCacheHit": 1.5
         },
         {
-          "id": "nvidia-nemotron-3-ultra-550b-a55b-nvfp4",
-          "name": "NVIDIA Nemotron 3 Ultra 550b A55b Nvfp4",
-          "elo": 1446,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "nvidia-nemotron-3-ultra-550b-a55b",
           "name": "NVIDIA Nemotron 3 Ultra 550b A55b",
           "elo": 1446,
@@ -187980,18 +185943,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "nvidia-nemotron-3.5-super-vl-120b-a12b-nvfp4",
-          "name": "NVIDIA Nemotron 3.5 Super Vl 120b A12b Nvfp4",
-          "elo": 1407,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "nvidia-nemotron-3.5-super-vl-120b-a12b",
           "name": "NVIDIA Nemotron 3.5 Super Vl 120b A12b",
           "elo": 1407,
@@ -188784,18 +186735,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "nvidia-nemotron-3-nano-30b-a3b-bf16",
-          "name": "NVIDIA Nemotron 3 Nano 30b A3b Bf16",
-          "elo": 1348,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "nvidia-nemotron-3-nano-30b-a3b",
           "name": "NVIDIA Nemotron 3 Nano 30b A3b",
           "elo": 1348,
@@ -189098,18 +187037,6 @@
         {
           "id": "gemini 2.0 flash-lite preview",
           "name": "Gemini 2.0 flash Lite preview",
-          "elo": 1330,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "nvidia-nemotron-3.5-lightning-30b-a3b-nvfp4",
-          "name": "NVIDIA Nemotron 3.5 Lightning 30b A3b Nvfp4",
           "elo": 1330,
           "superclue": null,
           "bench": null,
@@ -189495,18 +187422,6 @@
           "id": "gpt-4.1-nano",
           "name": "GPT 4.1 Nano",
           "elo": 1285,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "llama-3.1-405b-instruct-bf16",
-          "name": "Llama 3.1 405b Instruct Bf16",
-          "elo": 1284,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -192209,18 +190124,6 @@
           "priceCacheHit": 1.5
         },
         {
-          "id": "nvidia-nemotron-3-ultra-550b-a55b-nvfp4",
-          "name": "NVIDIA Nemotron 3 Ultra 550b A55b Nvfp4",
-          "elo": 1446,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "nvidia-nemotron-3-ultra-550b-a55b",
           "name": "NVIDIA Nemotron 3 Ultra 550b A55b",
           "elo": 1446,
@@ -193193,18 +191096,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "nvidia-nemotron-3.5-super-vl-120b-a12b-nvfp4",
-          "name": "NVIDIA Nemotron 3.5 Super Vl 120b A12b Nvfp4",
-          "elo": 1408,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "nvidia-nemotron-3.5-super-vl-120b-a12b",
           "name": "NVIDIA Nemotron 3.5 Super Vl 120b A12b",
           "elo": 1408,
@@ -194009,18 +191900,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "nvidia-nemotron-3-nano-30b-a3b-bf16",
-          "name": "NVIDIA Nemotron 3 Nano 30b A3b Bf16",
-          "elo": 1348,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "nvidia-nemotron-3-nano-30b-a3b",
           "name": "NVIDIA Nemotron 3 Nano 30b A3b",
           "elo": 1348,
@@ -194324,18 +192203,6 @@
           "id": "gemini 2.0 flash-lite preview",
           "name": "Gemini 2.0 flash Lite preview",
           "elo": 1330,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "nvidia-nemotron-3.5-lightning-30b-a3b-nvfp4",
-          "name": "NVIDIA Nemotron 3.5 Lightning 30b A3b Nvfp4",
-          "elo": 1329,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -194720,18 +192587,6 @@
           "id": "gpt-4.1-nano",
           "name": "GPT 4.1 Nano",
           "elo": 1285,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "llama-3.1-405b-instruct-bf16",
-          "name": "Llama 3.1 405b Instruct Bf16",
-          "elo": 1284,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -197434,18 +195289,6 @@
           "priceCacheHit": 1.5
         },
         {
-          "id": "nvidia-nemotron-3-ultra-550b-a55b-nvfp4",
-          "name": "NVIDIA Nemotron 3 Ultra 550b A55b Nvfp4",
-          "elo": 1446,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "nvidia-nemotron-3-ultra-550b-a55b",
           "name": "NVIDIA Nemotron 3 Ultra 550b A55b",
           "elo": 1446,
@@ -198418,18 +196261,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "nvidia-nemotron-3.5-super-vl-120b-a12b-nvfp4",
-          "name": "NVIDIA Nemotron 3.5 Super Vl 120b A12b Nvfp4",
-          "elo": 1408,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "nvidia-nemotron-3.5-super-vl-120b-a12b",
           "name": "NVIDIA Nemotron 3.5 Super Vl 120b A12b",
           "elo": 1408,
@@ -199234,18 +197065,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "nvidia-nemotron-3-nano-30b-a3b-bf16",
-          "name": "NVIDIA Nemotron 3 Nano 30b A3b Bf16",
-          "elo": 1348,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "nvidia-nemotron-3-nano-30b-a3b",
           "name": "NVIDIA Nemotron 3 Nano 30b A3b",
           "elo": 1348,
@@ -199549,18 +197368,6 @@
           "id": "gemini 2.0 flash-lite preview",
           "name": "Gemini 2.0 flash Lite preview",
           "elo": 1330,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "nvidia-nemotron-3.5-lightning-30b-a3b-nvfp4",
-          "name": "NVIDIA Nemotron 3.5 Lightning 30b A3b Nvfp4",
-          "elo": 1329,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -199945,18 +197752,6 @@
           "id": "gpt-4.1-nano",
           "name": "GPT 4.1 Nano",
           "elo": 1285,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "llama-3.1-405b-instruct-bf16",
-          "name": "Llama 3.1 405b Instruct Bf16",
-          "elo": 1284,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -202659,18 +200454,6 @@
           "priceCacheHit": 1.5
         },
         {
-          "id": "nvidia-nemotron-3-ultra-550b-a55b-nvfp4",
-          "name": "NVIDIA Nemotron 3 Ultra 550b A55b Nvfp4",
-          "elo": 1446,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "nvidia-nemotron-3-ultra-550b-a55b",
           "name": "NVIDIA Nemotron 3 Ultra 550b A55b",
           "elo": 1446,
@@ -203643,18 +201426,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "nvidia-nemotron-3.5-super-vl-120b-a12b-nvfp4",
-          "name": "NVIDIA Nemotron 3.5 Super Vl 120b A12b Nvfp4",
-          "elo": 1408,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "nvidia-nemotron-3.5-super-vl-120b-a12b",
           "name": "NVIDIA Nemotron 3.5 Super Vl 120b A12b",
           "elo": 1408,
@@ -204459,18 +202230,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "nvidia-nemotron-3-nano-30b-a3b-bf16",
-          "name": "NVIDIA Nemotron 3 Nano 30b A3b Bf16",
-          "elo": 1348,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "nvidia-nemotron-3-nano-30b-a3b",
           "name": "NVIDIA Nemotron 3 Nano 30b A3b",
           "elo": 1348,
@@ -204774,18 +202533,6 @@
           "id": "gemini 2.0 flash-lite preview",
           "name": "Gemini 2.0 flash Lite preview",
           "elo": 1330,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "nvidia-nemotron-3.5-lightning-30b-a3b-nvfp4",
-          "name": "NVIDIA Nemotron 3.5 Lightning 30b A3b Nvfp4",
-          "elo": 1329,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -205170,18 +202917,6 @@
           "id": "gpt-4.1-nano",
           "name": "GPT 4.1 Nano",
           "elo": 1285,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "llama-3.1-405b-instruct-bf16",
-          "name": "Llama 3.1 405b Instruct Bf16",
-          "elo": 1284,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -207896,18 +205631,6 @@
           "priceCacheHit": 1.5
         },
         {
-          "id": "nvidia-nemotron-3-ultra-550b-a55b-nvfp4",
-          "name": "NVIDIA Nemotron 3 Ultra 550b A55b Nvfp4",
-          "elo": 1446,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "nvidia-nemotron-3-ultra-550b-a55b",
           "name": "NVIDIA Nemotron 3 Ultra 550b A55b",
           "elo": 1446,
@@ -208880,18 +206603,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "nvidia-nemotron-3.5-super-vl-120b-a12b-nvfp4",
-          "name": "NVIDIA Nemotron 3.5 Super Vl 120b A12b Nvfp4",
-          "elo": 1408,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "nvidia-nemotron-3.5-super-vl-120b-a12b",
           "name": "NVIDIA Nemotron 3.5 Super Vl 120b A12b",
           "elo": 1408,
@@ -209696,18 +207407,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "nvidia-nemotron-3-nano-30b-a3b-bf16",
-          "name": "NVIDIA Nemotron 3 Nano 30b A3b Bf16",
-          "elo": 1348,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "nvidia-nemotron-3-nano-30b-a3b",
           "name": "NVIDIA Nemotron 3 Nano 30b A3b",
           "elo": 1348,
@@ -210011,18 +207710,6 @@
           "id": "gemini 2.0 flash-lite preview",
           "name": "Gemini 2.0 flash Lite preview",
           "elo": 1330,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "nvidia-nemotron-3.5-lightning-30b-a3b-nvfp4",
-          "name": "NVIDIA Nemotron 3.5 Lightning 30b A3b Nvfp4",
-          "elo": 1329,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -210407,18 +208094,6 @@
           "id": "gpt-4.1-nano",
           "name": "GPT 4.1 Nano",
           "elo": 1285,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "llama-3.1-405b-instruct-bf16",
-          "name": "Llama 3.1 405b Instruct Bf16",
-          "elo": 1284,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -213133,18 +210808,6 @@
           "priceCacheHit": 1.5
         },
         {
-          "id": "nvidia-nemotron-3-ultra-550b-a55b-nvfp4",
-          "name": "NVIDIA Nemotron 3 Ultra 550b A55b Nvfp4",
-          "elo": 1446,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "nvidia-nemotron-3-ultra-550b-a55b",
           "name": "NVIDIA Nemotron 3 Ultra 550b A55b",
           "elo": 1446,
@@ -214117,18 +211780,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "nvidia-nemotron-3.5-super-vl-120b-a12b-nvfp4",
-          "name": "NVIDIA Nemotron 3.5 Super Vl 120b A12b Nvfp4",
-          "elo": 1408,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "nvidia-nemotron-3.5-super-vl-120b-a12b",
           "name": "NVIDIA Nemotron 3.5 Super Vl 120b A12b",
           "elo": 1408,
@@ -214933,18 +212584,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "nvidia-nemotron-3-nano-30b-a3b-bf16",
-          "name": "NVIDIA Nemotron 3 Nano 30b A3b Bf16",
-          "elo": 1348,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "nvidia-nemotron-3-nano-30b-a3b",
           "name": "NVIDIA Nemotron 3 Nano 30b A3b",
           "elo": 1348,
@@ -215248,18 +212887,6 @@
           "id": "gemini 2.0 flash-lite preview",
           "name": "Gemini 2.0 flash Lite preview",
           "elo": 1330,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "nvidia-nemotron-3.5-lightning-30b-a3b-nvfp4",
-          "name": "NVIDIA Nemotron 3.5 Lightning 30b A3b Nvfp4",
-          "elo": 1329,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -215644,18 +213271,6 @@
           "id": "gpt-4.1-nano",
           "name": "GPT 4.1 Nano",
           "elo": 1285,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "llama-3.1-405b-instruct-bf16",
-          "name": "Llama 3.1 405b Instruct Bf16",
-          "elo": 1284,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -218370,18 +215985,6 @@
           "priceCacheHit": 1.5
         },
         {
-          "id": "nvidia-nemotron-3-ultra-550b-a55b-nvfp4",
-          "name": "NVIDIA Nemotron 3 Ultra 550b A55b Nvfp4",
-          "elo": 1446,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "nvidia-nemotron-3-ultra-550b-a55b",
           "name": "NVIDIA Nemotron 3 Ultra 550b A55b",
           "elo": 1446,
@@ -219354,18 +216957,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "nvidia-nemotron-3.5-super-vl-120b-a12b-nvfp4",
-          "name": "NVIDIA Nemotron 3.5 Super Vl 120b A12b Nvfp4",
-          "elo": 1408,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "nvidia-nemotron-3.5-super-vl-120b-a12b",
           "name": "NVIDIA Nemotron 3.5 Super Vl 120b A12b",
           "elo": 1408,
@@ -220170,18 +217761,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "nvidia-nemotron-3-nano-30b-a3b-bf16",
-          "name": "NVIDIA Nemotron 3 Nano 30b A3b Bf16",
-          "elo": 1348,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "nvidia-nemotron-3-nano-30b-a3b",
           "name": "NVIDIA Nemotron 3 Nano 30b A3b",
           "elo": 1348,
@@ -220485,18 +218064,6 @@
           "id": "gemini 2.0 flash-lite preview",
           "name": "Gemini 2.0 flash Lite preview",
           "elo": 1330,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "nvidia-nemotron-3.5-lightning-30b-a3b-nvfp4",
-          "name": "NVIDIA Nemotron 3.5 Lightning 30b A3b Nvfp4",
-          "elo": 1329,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -220881,18 +218448,6 @@
           "id": "gpt-4.1-nano",
           "name": "GPT 4.1 Nano",
           "elo": 1285,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "llama-3.1-405b-instruct-bf16",
-          "name": "Llama 3.1 405b Instruct Bf16",
-          "elo": 1284,
           "superclue": null,
           "bench": null,
           "priceIn": null,

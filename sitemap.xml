@@ -49,7 +49,7 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://maasrank.com/articles/compare-2026-12.html</loc>
+    <loc>https://maasrank.com/articles/weekly-2026-12-22.html</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -67,7 +67,7 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://maasrank.com/articles/weekly-2026-12-22.html</loc>
+    <loc>https://maasrank.com/articles/compare-2026-12.html</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -607,12 +607,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://maasrank.com/models/nvidia-nemotron-3-ultra-550b-a55b-nvfp4.html</loc>
-    <lastmod>2026-12-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://maasrank.com/models/nvidia-nemotron-3-ultra-550b-a55b.html</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
@@ -1099,12 +1093,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://maasrank.com/models/nvidia-nemotron-3.5-super-vl-120b-a12b-nvfp4.html</loc>
-    <lastmod>2026-12-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://maasrank.com/models/nvidia-nemotron-3.5-super-vl-120b-a12b.html</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
@@ -1519,12 +1507,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://maasrank.com/models/nvidia-nemotron-3-nano-30b-a3b-bf16.html</loc>
-    <lastmod>2026-12-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://maasrank.com/models/nvidia-nemotron-3-nano-30b-a3b.html</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
@@ -1676,12 +1658,6 @@
   </url>
   <url>
     <loc>https://maasrank.com/models/gemini-2.0-flash-lite-preview.html</loc>
-    <lastmod>2026-12-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://maasrank.com/models/nvidia-nemotron-3.5-lightning-30b-a3b-nvfp4.html</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -1874,12 +1850,6 @@
   </url>
   <url>
     <loc>https://maasrank.com/models/gpt-4.1-nano.html</loc>
-    <lastmod>2026-12-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://maasrank.com/models/llama-3.1-405b-instruct-bf16.html</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
