@@ -2822,18 +2822,6 @@
       "priceCacheHit": null
     },
     {
-      "id": "command a",
-      "name": "Command a",
-      "elo": 1331,
-      "superclue": null,
-      "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
-    },
-    {
       "id": "glm-4",
       "name": "GLM 4",
       "elo": 1331,

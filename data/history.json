@@ -14064,15 +14064,6 @@
           "priceOut": null
         },
         {
-          "id": "command-a",
-          "name": "Command a",
-          "elo": 1331,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null
-        },
-        {
           "id": "gemini-2.0-flash-lite-preview",
           "name": "Gemini 2.0 flash Lite preview",
           "elo": 1330,
@@ -17815,15 +17806,6 @@
         {
           "id": "command-a-03",
           "name": "Command A 03",
-          "elo": 1331,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null
-        },
-        {
-          "id": "command-a",
-          "name": "Command a",
           "elo": 1331,
           "superclue": null,
           "bench": null,
@@ -21580,15 +21562,6 @@
           "priceOut": null
         },
         {
-          "id": "command-a",
-          "name": "Command a",
-          "elo": 1331,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null
-        },
-        {
           "id": "gemini-2.0-flash-lite-preview",
           "name": "Gemini 2.0 flash Lite preview",
           "elo": 1330,
@@ -25331,15 +25304,6 @@
         {
           "id": "command-a-03",
           "name": "Command A 03",
-          "elo": 1331,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null
-        },
-        {
-          "id": "command-a",
-          "name": "Command a",
           "elo": 1331,
           "superclue": null,
           "bench": null,
@@ -29096,15 +29060,6 @@
           "priceOut": null
         },
         {
-          "id": "command-a",
-          "name": "Command a",
-          "elo": 1331,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null
-        },
-        {
           "id": "gemini-2.0-flash-lite-preview",
           "name": "Gemini 2.0 flash Lite preview",
           "elo": 1330,
@@ -32854,15 +32809,6 @@
           "priceOut": null
         },
         {
-          "id": "command-a",
-          "name": "Command a",
-          "elo": 1331,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null
-        },
-        {
           "id": "gemini-2.0-flash-lite-preview",
           "name": "Gemini 2.0 flash Lite preview",
           "elo": 1330,
@@ -36596,15 +36542,6 @@
         {
           "id": "command-a-03",
           "name": "Command A 03",
-          "elo": 1331,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null
-        },
-        {
-          "id": "command-a",
-          "name": "Command a",
           "elo": 1331,
           "superclue": null,
           "bench": null,
@@ -40372,15 +40309,6 @@
         {
           "id": "command-a-03",
           "name": "Command A 03",
-          "elo": 1331,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null
-        },
-        {
-          "id": "command a",
-          "name": "Command a",
           "elo": 1331,
           "superclue": null,
           "bench": null,
@@ -44220,15 +44148,6 @@
         {
           "id": "command-a-03",
           "name": "Command A 03",
-          "elo": 1331,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null
-        },
-        {
-          "id": "command a",
-          "name": "Command a",
           "elo": 1331,
           "superclue": null,
           "bench": null,
@@ -48686,18 +48605,6 @@
         {
           "id": "command-a-03",
           "name": "Command A 03",
-          "elo": 1331,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "command a",
-          "name": "Command a",
           "elo": 1331,
           "superclue": null,
           "bench": null,
@@ -53743,18 +53650,6 @@
         {
           "id": "command-a-03",
           "name": "Command A 03",
-          "elo": 1331,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "command a",
-          "name": "Command a",
           "elo": 1331,
           "superclue": null,
           "bench": null,
@@ -58812,18 +58707,6 @@
         {
           "id": "command-a-03",
           "name": "Command A 03",
-          "elo": 1331,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "command a",
-          "name": "Command a",
           "elo": 1331,
           "superclue": null,
           "bench": null,
@@ -63939,18 +63822,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "command a",
-          "name": "Command a",
-          "elo": 1331,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "glm-4",
           "name": "GLM 4",
           "elo": 1331,
@@ -69056,18 +68927,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "command a",
-          "name": "Command a",
-          "elo": 1331,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "glm-4",
           "name": "GLM 4",
           "elo": 1331,
@@ -74163,18 +74022,6 @@
         {
           "id": "command-a-03",
           "name": "Command A 03",
-          "elo": 1331,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "command a",
-          "name": "Command a",
           "elo": 1331,
           "superclue": null,
           "bench": null,
@@ -79302,18 +79149,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "command a",
-          "name": "Command a",
-          "elo": 1331,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "glm-4",
           "name": "GLM 4",
           "elo": 1331,
@@ -84421,18 +84256,6 @@
         {
           "id": "command-a-03",
           "name": "Command A 03",
-          "elo": 1331,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "command a",
-          "name": "Command a",
           "elo": 1331,
           "superclue": null,
           "bench": null,
@@ -89560,18 +89383,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "command a",
-          "name": "Command a",
-          "elo": 1331,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "glm-4",
           "name": "GLM 4",
           "elo": 1331,
@@ -94679,18 +94490,6 @@
         {
           "id": "command-a-03",
           "name": "Command A 03",
-          "elo": 1331,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "command a",
-          "name": "Command a",
           "elo": 1331,
           "superclue": null,
           "bench": null,
@@ -99818,18 +99617,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "command a",
-          "name": "Command a",
-          "elo": 1331,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "glm-4",
           "name": "GLM 4",
           "elo": 1331,
@@ -104937,18 +104724,6 @@
         {
           "id": "command-a-03",
           "name": "Command A 03",
-          "elo": 1331,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "command a",
-          "name": "Command a",
           "elo": 1331,
           "superclue": null,
           "bench": null,
@@ -110076,18 +109851,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "command a",
-          "name": "Command a",
-          "elo": 1331,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "glm-4",
           "name": "GLM 4",
           "elo": 1331,
@@ -115195,18 +114958,6 @@
         {
           "id": "command-a-03",
           "name": "Command A 03",
-          "elo": 1331,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "command a",
-          "name": "Command a",
           "elo": 1331,
           "superclue": null,
           "bench": null,
@@ -120334,18 +120085,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "command a",
-          "name": "Command a",
-          "elo": 1331,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "glm-4",
           "name": "GLM 4",
           "elo": 1331,
@@ -125453,18 +125192,6 @@
         {
           "id": "command-a-03",
           "name": "Command A 03",
-          "elo": 1331,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "command a",
-          "name": "Command a",
           "elo": 1331,
           "superclue": null,
           "bench": null,
@@ -130592,18 +130319,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "command a",
-          "name": "Command a",
-          "elo": 1331,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "glm-4",
           "name": "GLM 4",
           "elo": 1331,
@@ -135711,18 +135426,6 @@
         {
           "id": "command-a-03",
           "name": "Command A 03",
-          "elo": 1331,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "command a",
-          "name": "Command a",
           "elo": 1331,
           "superclue": null,
           "bench": null,
@@ -140850,18 +140553,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "command a",
-          "name": "Command a",
-          "elo": 1331,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "glm-4",
           "name": "GLM 4",
           "elo": 1331,
@@ -145969,18 +145660,6 @@
         {
           "id": "command-a-03",
           "name": "Command A 03",
-          "elo": 1331,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "command a",
-          "name": "Command a",
           "elo": 1331,
           "superclue": null,
           "bench": null,
@@ -151108,18 +150787,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "command a",
-          "name": "Command a",
-          "elo": 1331,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "glm-4",
           "name": "GLM 4",
           "elo": 1331,
@@ -156227,18 +155894,6 @@
         {
           "id": "command-a-03",
           "name": "Command A 03",
-          "elo": 1331,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "command a",
-          "name": "Command a",
           "elo": 1331,
           "superclue": null,
           "bench": null,
@@ -161366,18 +161021,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "command a",
-          "name": "Command a",
-          "elo": 1331,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "glm-4",
           "name": "GLM 4",
           "elo": 1331,
@@ -166485,18 +166128,6 @@
         {
           "id": "command-a-03",
           "name": "Command A 03",
-          "elo": 1331,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "command a",
-          "name": "Command a",
           "elo": 1331,
           "superclue": null,
           "bench": null,
@@ -171624,18 +171255,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "command a",
-          "name": "Command a",
-          "elo": 1331,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "glm-4",
           "name": "GLM 4",
           "elo": 1331,
@@ -176743,18 +176362,6 @@
         {
           "id": "command-a-03",
           "name": "Command A 03",
-          "elo": 1331,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "command a",
-          "name": "Command a",
           "elo": 1331,
           "superclue": null,
           "bench": null,
@@ -181882,18 +181489,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "command a",
-          "name": "Command a",
-          "elo": 1331,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "glm-4",
           "name": "GLM 4",
           "elo": 1331,
@@ -187001,18 +186596,6 @@
         {
           "id": "command-a-03",
           "name": "Command A 03",
-          "elo": 1331,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "command a",
-          "name": "Command a",
           "elo": 1331,
           "superclue": null,
           "bench": null,
@@ -192176,18 +191759,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "command a",
-          "name": "Command a",
-          "elo": 1331,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "glm-4",
           "name": "GLM 4",
           "elo": 1331,
@@ -197341,18 +196912,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "command a",
-          "name": "Command a",
-          "elo": 1331,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "glm-4",
           "name": "GLM 4",
           "elo": 1331,
@@ -202496,18 +202055,6 @@
         {
           "id": "command-a-03",
           "name": "Command A 03",
-          "elo": 1331,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "command a",
-          "name": "Command a",
           "elo": 1331,
           "superclue": null,
           "bench": null,
@@ -207683,18 +207230,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "command a",
-          "name": "Command a",
-          "elo": 1331,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "glm-4",
           "name": "GLM 4",
           "elo": 1331,
@@ -212860,18 +212395,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "command a",
-          "name": "Command a",
-          "elo": 1331,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "glm-4",
           "name": "GLM 4",
           "elo": 1331,
@@ -218027,18 +217550,6 @@
         {
           "id": "command-a-03",
           "name": "Command A 03",
-          "elo": 1331,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "command a",
-          "name": "Command a",
           "elo": 1331,
           "superclue": null,
           "bench": null,

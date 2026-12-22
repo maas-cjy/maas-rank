@@ -38,6 +38,8 @@ MERGE_ALIASES = {
     "nvidia-nemotron-3-nano-30b-a3b-bf16": "nvidia-nemotron-3-nano-30b-a3b",
     "nvidia-nemotron-3.5-lightning-30b-a3b-nvfp4": "nvidia-nemotron-3.5-lightning-30b-a3b",
     "llama-3.1-405b-instruct-bf16": "llama-3.1-405b-instruct",
+    # 上游重新抓回的裸名条目（无比价）与已收录版本同分同名
+    "command-a": "command-a-03",
 }
 
 
