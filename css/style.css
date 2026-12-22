@@ -79,7 +79,7 @@ a:hover { text-decoration: underline; }
 main { max-width: 1180px; margin: 0 auto; padding: 32px 24px 64px; }
 
 .hero { margin-bottom: 24px; }
-.hero h1 { font-size: 28px; font-weight: 600; letter-spacing: -0.5px; }
+.hero h1, .hero .hero-title { font-size: 28px; font-weight: 600; letter-spacing: -0.5px; }
 .hero p { color: var(--muted); margin-top: 8px; max-width: 720px; }
 .hero-meta { display: flex; gap: 12px; margin-top: 14px; flex-wrap: wrap; }
 .chip {

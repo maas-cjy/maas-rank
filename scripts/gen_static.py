@@ -1440,7 +1440,24 @@ def rewrite_article_model_links():
     for m in MODELS:
         for al in (m.get("aliases") or []):
             lookup.setdefault(al, m)
-    pat = re.compile(r'(\.\./)?model\.html\?id=([^"\'&#<>\s]+)')
+
+    def norm_key(s):
+        # 模型 id 里常带空格（如 "gemini 4 carbon"），别名又可能是连字符写法，
+        # 统一成小写+单空格再匹配，避免漏配。
+        return re.sub(r"[\s_\-]+", " ", (s or "").strip().lower())
+
+    lookup_norm = {}
+    for k, m in lookup.items():
+        lookup_norm.setdefault(norm_key(k), m)
+
+    def find_model(raw):
+        raw = urllib.parse.unquote(raw).strip()
+        return lookup.get(raw) or lookup.get(raw.strip()) or lookup_norm.get(norm_key(raw))
+
+    # 1) 旧格式 model.html?id=<模型名>（id 可能含空格，如 "gemini 4 carbon"）
+    pat = re.compile(r'(\.\./)?model\.html\?id=([^"\'&#<>]+)')
+    # 2) 早期正则按空格截断造成的残缺静态链接：../models/mistral.html small 3.2
+    broken_pat = re.compile(r'(\.\./)?models/([a-z0-9.\-]+)\.html ([^"\'<>]+)')
     changed = 0
     total_links = 0
     art_dir = os.path.join(ROOT, "articles")
@@ -1452,24 +1469,62 @@ def rewrite_article_model_links():
         fp = os.path.join(art_dir, fn)
         with open(fp, encoding="utf-8") as f:
             doc = f.read()
-        if "model.html?id=" not in doc:
+        if "model.html?id=" not in doc and not broken_pat.search(doc):
             continue
 
         def repl(mt):
             nonlocal total_links
-            raw = urllib.parse.unquote(mt.group(2))
-            m = lookup.get(raw) or lookup.get(mt.group(2))
+            m = find_model(mt.group(2))
+            if not m:
+                return mt.group(0)
+            total_links += 1
+            return f"../models/{slug_of(m['id'])}.html"
+
+        def repl_broken(mt):
+            nonlocal total_links
+            # slug 被截断后的剩余部分拼回模型名，如 "mistral.html large 4" -> "mistral large 4"
+            guess = (mt.group(2) + " " + mt.group(3)).strip()
+            m = find_model(guess)
             if not m:
                 return mt.group(0)
             total_links += 1
             return f"../models/{slug_of(m['id'])}.html"
 
         new_doc = pat.sub(repl, doc)
+        new_doc = broken_pat.sub(repl_broken, new_doc)
         if new_doc != doc:
             with open(fp, "w", encoding="utf-8") as f:
                 f.write(new_doc)
             changed += 1
     print(f"[ok] 文章内链改写：{total_links} 处模型链接指向静态页（改动 {changed} 个文件）")
+
+
+def prerender_about():
+    """about.html 里数据相关数字是 JS 动态填充的，静态 HTML 还留着旧值（444/23/2026年7月），
+    爬虫和首屏会看到过时内容；这里按当前数据把静态文本一起刷新（JS 加载后仍会再覆盖一遍）。"""
+    path = os.path.join(ROOT, "about.html")
+    with open(path, encoding="utf-8") as f:
+        doc = f.read()
+    cov = price_coverage()
+    updated = META.get("updated", "")
+    price_date = ((META.get("fieldInfo") or {}).get("price") or {}).get("date") or price_date_text()
+    values = {
+        "dataDate": updated,
+        "modelCount": str(len(MODELS)),
+        "priceCoverage": f"{cov['priced']} / {cov['total']} 款",
+        "footDate": updated,
+        "aboutTotal": str(cov["total"]),
+        "aboutPriced": str(cov["priced"]),
+        "aboutPriceDate": price_date,
+    }
+    for k, v in values.items():
+        if f'id="{k}"' not in doc:
+            raise RuntimeError(f"about.html 找不到 #{k}")
+        doc = re.sub(rf'(<span id="{k}">).*?(</span>)',
+                     lambda mt, _v=esc(v): mt.group(1) + _v + mt.group(2), doc, count=1, flags=re.S)
+    with open(path, "w", encoding="utf-8") as f:
+        f.write(doc)
+    print(f"[ok] about.html 预渲染：{values['modelCount']} 模型 / 有价 {values['aboutPriced']} 款 / 价格日 {price_date}")
 
 
 def main():
@@ -1481,6 +1536,7 @@ def main():
     prerender_rank()
     prerender_pricing()
     prerender_articles()
+    prerender_about()
     gen_model_pages()
     cleanup_weekly_articles()
     rewrite_article_model_links()

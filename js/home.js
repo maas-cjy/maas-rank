@@ -138,10 +138,10 @@
         /* 单周涨跌超过 100 分基本不是能力变化，而是 LMArena 调整评测样本池、
            或同一家族的不同版本被归并后取了最高分。加 † 提示，避免被当成真进步。 */
         var jump = d != null && Math.abs(d) >= 100;
-        var dStr = d == null ? ''
+        var dStr = kind === 'new' ? '+新'
+          : d == null ? ''
           : (kind === 'up'   ? '+' + d
             : kind === 'down' ? d
-            : kind === 'new'  ? '+新'
             : '');
         return '<li>'
           + '<span class="wk-name"><a href="' + R.modelUrl(m) + '">' + R.esc(m.name) + '</a>'

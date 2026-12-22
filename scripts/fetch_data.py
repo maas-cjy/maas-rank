@@ -1025,7 +1025,13 @@ def main() -> int:
         elif sc_scores:
             sources_note.append(f"中文能力沿用上期（SuperCLUE {used_date} 换口径未合并）")
         if sc_prices and price_date:
-            sources_note.append(f"价格核验于 {price_date}")
+            n_off = sum(1 for m in data["models"] if m.get("priceSource") == "官网")
+            if n_off and official_date:
+                sources_note.append(
+                    f"API 价格 {n_off} 款官网直采/核录（核验于 {official_date}），"
+                    f"其余沿用 SuperCLUE {price_date} 价格表")
+            else:
+                sources_note.append(f"价格核验于 {price_date}")
         if sources_note:
             meta["note"] = "榜单数据自动更新：" + "；".join(sources_note) + "；未抓取到的字段保留上次快照。"
 

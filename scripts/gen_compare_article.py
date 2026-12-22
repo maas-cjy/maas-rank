@@ -504,7 +504,7 @@ def main():
     fname = f"compare-{month}.html"
     names = " vs ".join(LABELS[t] for t in TARGETS)
     title = f"{month} 旗舰模型实测：{names} 五维对比"
-    summary = (f"基于 SuperCLUE {used_period} 口径的子维度评分与 LMArena Elo，对 {names} 做"
+    summary = (f"{month} 更新：基于 SuperCLUE {used_period} 口径的子维度评分与 LMArena Elo，对 {names} 做"
                f"维度雷达、Elo 趋势、价格与性价比的横向对比，给出分场景选型结论，随数据自动更新。")
     tags = ["模型对比", "维度评测", "大模型选型"]
 
