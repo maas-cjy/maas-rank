@@ -755,7 +755,7 @@ def _scene_cheapest():
                   f'<span class="chip">最低输出价 <b>{price_text(top, "priceOut", False)}</b></span>',
                   f'<span class="chip">排序口径 <b>折合¥（$1≈¥{G.USD_CNY:g}）</b></span>',
                   f'<span class="chip">价格核验 <b>{esc(G.price_date_text())}</b></span>'],
-        "intro": f"按每百万输出 tokens 的<b>折合人民币价格</b>从低到高排序（海外美元报价按 $1≈¥{G.USD_CNY:g} 折算），汇总 {len(ms)} 款有官方公开定价的大模型 API；"
+        "intro": f"按每百万输出 tokens 的「折合人民币价格」从低到高排序（海外美元报价按 $1≈¥{G.USD_CNY:g} 折算），汇总 {len(ms)} 款有官方公开定价的大模型 API；"
                  f"表中同时展示官方原币种价格（¥ / $）与折合人民币价格，避免不同币种直接比较造成误读。价格为 {G.price_date_text()} 核验口径。"
                  f"同一模型的多个量化/精度部署版本（名称带 Nvfp4、Bf16 等后缀）分别列出，能力相近但计费可能不同。",
         "columns": cols, "rows": rows, "faq": faq,
