@@ -53,7 +53,7 @@ var _hmt = _hmt || [];
 # ----------------------------------------------------------------------------
 
 def p_disp(m, field):
-    """表格里的官方币种价格：免费 / $x.xx / ¥x.xx / 未收录。"""
+    """表格价格：统一折合人民币展示，海外报价在括号内保留美元原价；免费/未收录原样标注。"""
     v = m.get(field)
     if v is None:
         return '<span class="price-missing" title="未收录官方定价：可能未公开报价或需按量询价，不代表免费">未收录</span>'
@@ -61,7 +61,8 @@ def p_disp(m, field):
         return '<span class="price-free">限时免费</span>'
     if m.get("priceCurrency") == "CNY":
         return f"¥{float(v):.2f}"
-    return f"${float(v):.2f}"
+    cny = float(v) * G.USD_CNY
+    return f'¥{cny:.2f}<span class="price-orig"> (${float(v):.2f})</span>'
 
 
 def price_text(m, field, with_unit=True):
@@ -272,7 +273,7 @@ def build_provider_page(prov, all_providers, all_pairs):
             f'<td>{G.badge_open(m)}</td>',
         ])
     cols = [("#", True), ("模型", False), ("竞技场 Elo", True), ("SuperCLUE", True),
-            ("输入价/M", True), ("输出价/M", True), ("上下文", True), ("开源", False)]
+            ("输入价/M（折合¥）", True), ("输出价/M（折合¥）", True), ("上下文", True), ("开源", False)]
     table = table_html(cols, rows)
 
     # ---- FAQ ----
@@ -721,13 +722,11 @@ def _scene_cheapest():
             f'<td class="num">{i + 1}</td>', model_cell(m),
             f'<td class="num">{p_disp(m, "priceIn")}</td>',
             f'<td class="num">{p_disp(m, "priceOut")}</td>',
-            f'<td class="num">{G.fmt_price(m, "priceOut")}</td>',
             f'<td class="num">{fmt_num(m.get("elo"))}</td>',
             f'<td class="num">{fmt_num(m.get("superclue")) if m.get("superclue") is not None else "—"}</td>',
             f'<td>{G.badge_open(m)}</td>',
         ])
-    cols = [("#", True), ("模型", False), ("输入价/M", True), ("输出价/M", True),
-            ("输出价（折合¥）", True),
+    cols = [("#", True), ("模型", False), ("输入价/M（折合¥）", True), ("输出价/M（折合¥）", True),
             ("Elo", True), ("SuperCLUE", True), ("开源", False)]
     free = [m for m in ms if m.get("priceIn") == 0 or m.get("priceOut") == 0]
     cheapest_paid = next((m for m in ms if (G.price_to_cny(m, "priceOut") or 0) > 0), None)
@@ -749,14 +748,14 @@ def _scene_cheapest():
     return {
         "slug": "cheapest",
         "title": f"最便宜的大模型 API 排行榜（{G.ym_text()}）：{len(ms)} 款低价模型输入输出价格对比 | MaaS Rank",
-        "desc": f"按统一折算人民币后的输出价（$1≈¥{G.USD_CNY:g}）从低到高盘点 {len(ms)} 款有公开定价的大模型 API：原币种价格、折合价、Elo 与中文能力一表对比，附最低价与性价比解读。",
+        "desc": f"按统一折算人民币后的输出价（$1≈¥{G.USD_CNY:g}）从低到高盘点 {len(ms)} 款有公开定价的大模型 API：折合人民币价格、括号内官方原币种报价、Elo 与中文能力一表对比，附最低价与性价比解读。",
         "h1": "最便宜的大模型 API 排行",
         "chips": [f'<span class="chip">有公开定价 <b>{len(ms)} 款</b></span>',
                   f'<span class="chip">最低输出价 <b>{price_text(top, "priceOut", False)}</b></span>',
                   f'<span class="chip">排序口径 <b>折合¥（$1≈¥{G.USD_CNY:g}）</b></span>',
                   f'<span class="chip">价格核验 <b>{esc(G.price_date_text())}</b></span>'],
         "intro": f"按每百万输出 tokens 的「折合人民币价格」从低到高排序（海外美元报价按 $1≈¥{G.USD_CNY:g} 折算），汇总 {len(ms)} 款有官方公开定价的大模型 API；"
-                 f"表中同时展示官方原币种价格（¥ / $）与折合人民币价格，避免不同币种直接比较造成误读。价格为 {G.price_date_text()} 核验口径。"
+                 f"表中价格统一以折合人民币（¥/百万 tokens）展示，括号内为官方原币种报价（海外为美元原价），避免不同币种直接比较造成误读。价格为 {G.price_date_text()} 核验口径。"
                  f"同一模型的量化/精度部署版本（如 Nvfp4、Bf16）若评测与计费一致，已合并到基础型号避免重复计数，原地址自动跳转；评测分数不同的精度版本仍单独列出。",
         "columns": cols, "rows": rows, "faq": faq,
         "picks": [f"最低价：{top['name']}（{price_text(top, 'priceOut')}）",
@@ -778,7 +777,7 @@ def _scene_chinese():
             f'<td>{G.badge_open(m)}</td>',
         ])
     cols = [("#", True), ("模型", False), ("SuperCLUE", True), ("Elo", True),
-            ("输入价/M", True), ("输出价/M", True), ("开源", False)]
+            ("输入价/M（折合¥）", True), ("输出价/M（折合¥）", True), ("开源", False)]
     top = ms[0]
     faq = [
         (f"中文能力最强的大模型是哪个？",
@@ -821,7 +820,7 @@ def _scene_coding():
             f'<td class="num">{p_disp(m, "priceOut")}</td>',
         ])
     cols = [("#", True), ("模型", False), ("智能体编程", True), ("SuperCLUE 总分", True),
-            ("指令遵循", True), ("Elo", True), ("输出价/M", True)]
+            ("指令遵循", True), ("Elo", True), ("输出价/M（折合¥）", True)]
     top = ms[0]
     faq = [
         ("编程能力最强的大模型是哪个？",
@@ -861,7 +860,7 @@ def _scene_long_context():
             f'<td>{G.badge_open(m)}</td>',
         ])
     cols = [("#", True), ("模型", False), ("上下文窗口", True), ("Elo", True),
-            ("输入价/M", True), ("输出价/M", True), ("开源", False)]
+            ("输入价/M（折合¥）", True), ("输出价/M（折合¥）", True), ("开源", False)]
     top = ms[0]
     million = [m for m in ms if (m.get("context") or 0) >= 1000000]
     faq = [
@@ -901,7 +900,7 @@ def _scene_open_source():
             f'<td class="num">{fmt_ctx(m.get("context"))}</td>',
             f'<td class="num">{p_disp(m, "priceOut")}</td>',
         ])
-    cols = [("#", True), ("模型", False), ("Elo", True), ("上下文", True), ("输出价/M", True)]
+    cols = [("#", True), ("模型", False), ("Elo", True), ("上下文", True), ("输出价/M（折合¥）", True)]
     top = ms[0]
     faq = [
         ("最强的开源大模型是哪个？",
@@ -941,7 +940,7 @@ def _scene_domestic():
             f'<td>{G.badge_open(m)}</td>',
         ])
     cols = [("#", True), ("模型", False), ("Elo", True), ("SuperCLUE", True),
-            ("输入价/M", True), ("输出价/M", True), ("开源", False)]
+            ("输入价/M（折合¥）", True), ("输出价/M（折合¥）", True), ("开源", False)]
     top = ms[0]
     faq = [
         ("最强的国产大模型是哪个？",
