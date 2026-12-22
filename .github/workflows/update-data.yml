@@ -113,6 +113,10 @@ jobs:
       - name: 重新生成 sitemap 与 robots
         run: python scripts/gen_sitemap.py
 
+      - name: 站点与 sitemap 自检（离线）
+        # 校验 sitemap URL 可映射、canonical/title/description、重复模型、站内断链
+        run: python scripts/validate_site.py
+
       - name: 检查常青文章生成结果
         if: always()
         run: |
@@ -154,7 +158,7 @@ jobs:
               git add "$d/"
             fi
           done
-          git add index.html rank.html pricing.html articles.html
+          git add index.html rank.html pricing.html articles.html about.html report.html
           git add sitemap.xml robots.txt
           if git diff --cached --quiet; then
             echo "changed=false" >> "$GITHUB_OUTPUT"
@@ -208,3 +212,7 @@ jobs:
 
       - name: 数据源连续异常则标记任务失败
         run: python scripts/check_health.py --strict --check-only
+
+      - name: 线上 sitemap 有效性巡检
+        # 部署完成后逐个检查 sitemap URL 是否 200，避免坏链/重复页被批量提交
+        run: python scripts/validate_site.py --online
