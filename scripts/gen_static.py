@@ -564,7 +564,7 @@ def prerender_index():
         f'<div class="top3-elo">{m.get("elo") or "–"}<small>Elo</small></div></a>'
         for i, m in enumerate(top3))
 
-    # 本周变化（对比 prev.json）
+    # 最新变化（对比 prev.json 上一期快照）
     cur_map = {m["id"]: m for m in models}
     prev_models = (PREV or {}).get("models") or []
     prev_date = (PREV or {}).get("date") or ""
@@ -605,13 +605,17 @@ def prerender_index():
                 d_str = f'<span class="wk-delta">{label}</span>' if label else ""
             lis.append(f'<li><span class="wk-name"><a href="{model_href(m)}">{esc(m["name"])}</a>'
                        f'<small>{esc(m.get("provider", ""))}</small></span>{d_str}</li>')
+        if kind == "new" and len(items) < 5:
+            lis.append(f'<li class="weekly-empty" style="border:none;padding:8px 0">本期仅 {len(items)} 款新进模型</li>')
         return "".join(lis)
 
     total_changes = len(up) + len(down) + len(new) + len(out)
+    up_title, new_title, down_title = "涨幅 Top 5", "新进模型 Top 5", "跌幅 Top 5"
     if prev_models and prev_date:
         weekly_range = f"{prev_date} → {updated}"
         if total_changes == 0:
-            weekly_sub = "与上周快照相比，本期榜单保持稳定"
+            weekly_sub = "与上期快照相比，本期榜单保持稳定"
+            up_title, new_title, down_title = "竞技场 Top 5", "综合能力 Top 5", "低价 Top 5"
             # 稳定期用 Top 列表兜底（保持页面有内容、对爬虫也友好）
             top_elo = sorted(models, key=lambda m: -(m.get("elo") or 0))[:5]
             top_bench = sorted([m for m in models if m.get("bench") is not None], key=lambda m: -m["bench"])[:5]
@@ -625,9 +629,10 @@ def prerender_index():
             weekly_up = wk_list(up, "up")
             weekly_new = wk_list(new, "new")
             weekly_down = wk_list(down, "down") if down else wk_list(out, "out")
+            down_title = "跌幅 Top 5" if down else ("退出模型 Top 5" if out else "跌幅 Top 5")
     else:
         weekly_range = "暂无对比数据"
-        weekly_sub = "周对比依赖上一期快照，本期暂无上期数据。"
+        weekly_sub = "对比依赖上一期快照，本期暂无上期数据。"
         weekly_up = weekly_new = weekly_down = '<li class="weekly-empty">暂无</li>'
 
     # KPI 卡片
@@ -694,6 +699,9 @@ def prerender_index():
         "top3Grid": top3_html,
         "weeklyRange": esc(weekly_range),
         "weeklySub": esc(weekly_sub),
+        "weeklyUpTitle": esc(up_title),
+        "weeklyNewTitle": esc(new_title),
+        "weeklyDownTitle": esc(down_title),
         "weeklyUp": weekly_up,
         "weeklyNew": weekly_new,
         "weeklyDown": weekly_down,
@@ -707,7 +715,7 @@ def prerender_index():
     doc = inject_ids(doc, mapping)
     with open(path, "w", encoding="utf-8") as f:
         f.write(doc)
-    print(f"[ok] index.html 预渲染：Top3 / 周变化 / KPI / 最新解读（{total} 个模型）")
+    print(f"[ok] index.html 预渲染：Top3 / 最新变化 / KPI / 最新解读（{total} 个模型）")
 
 
 def prerender_rank():

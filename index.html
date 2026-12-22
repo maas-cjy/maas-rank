@@ -68,35 +68,35 @@
       <span class="chip">价格：国产为<b>官方人民币报价</b> · 海外按 $1≈¥7.2 折算</span>
     </div>
     <div class="hero-links">
-      <a href="report.html">本周榜单变化 →</a>
+      <a href="report.html">最新榜单变化 →</a>
     </div>
     <!-- 快照日与各指标数据日分开显示：快照更新 ≠ 每项数据都更新 -->
     <p class="data-freshness" id="dataFreshness" hidden><span class="df-label">数据时效</span><span class="df-item">快照 <b>2026-12-22</b></span><span class="df-sep" aria-hidden="true"> · </span><span class="df-item">Elo 数据期 <b>2026-12-20</b></span><span class="df-sep" aria-hidden="true"> · </span><span class="df-item">中文测评 <b>2026年11月</b></span><span class="df-sep" aria-hidden="true"> · </span><span class="df-item" title="155 款官网直采（当日核验），其余沿用 SuperCLUE 2026年7月 价格表">价格数据截至 <b>2026年12月22日</b><span class="df-age">约 0 个月前</span></span></p>
     <noscript><p class="dim-note">本页的榜单、周对比与价格日期由 JavaScript 读取本地数据文件后渲染，请启用 JavaScript 并刷新。</p></noscript>
   </section>
 
-  <!-- 1) 本周竞技场 Top 3（大卡片高视觉重量） -->
+  <!-- 1) 最新竞技场 Top 3（大卡片高视觉重量） -->
   <section class="card top3-card" id="top3Section">
-    <h2>本周竞技场 Top 3</h2>
+    <h2>最新竞技场 Top 3</h2>
     <p class="sub">LMArena 人类偏好分数最高 · <span id="top3Meta">快照 2026-12-22</span> · <a href="rank.html">查看完整榜单 →</a></p>
     <div class="top3-grid" id="top3Grid"><a class="top3-item r1" href="models/gpt-6.3-astra.html"><div class="top3-medal">1</div><div class="top3-info"><div class="top3-rank">NO.1</div><div class="top3-name">GPT 6.3 Astra</div><div class="top3-meta">OpenAI · 海外</div></div><div class="top3-elo">1547<small>Elo</small></div></a><a class="top3-item r2" href="models/gemini-4-carbon.html"><div class="top3-medal">2</div><div class="top3-info"><div class="top3-rank">NO.2</div><div class="top3-name">Gemini 4 carbon</div><div class="top3-meta">Google · 海外</div></div><div class="top3-elo">1539<small>Elo</small></div></a><a class="top3-item r3" href="models/gemini-4-argon.html"><div class="top3-medal">3</div><div class="top3-info"><div class="top3-rank">NO.3</div><div class="top3-name">Gemini 4 Argon</div><div class="top3-meta">Google · 海外</div></div><div class="top3-elo">1531<small>Elo</small></div></a></div>
   </section>
 
-  <!-- 2) 本周榜单变化摘要 -->
+  <!-- 2) 最新榜单变化摘要 -->
   <section class="card weekly-card" id="weeklySection">
-    <h2>本周榜单变化 <span class="dim" id="weeklyRange">2026-12-21 → 2026-12-22</span></h2>
+    <h2>最新榜单变化 <span class="dim" id="weeklyRange">2026-12-21 → 2026-12-22</span></h2>
     <p class="sub" id="weeklySub">对比 2026-12-21 快照：20 涨 / 34 跌 / 2 新进 / 0 退出。</p>
     <div class="weekly-grid" id="weeklyGrid">
       <div class="weekly-cell">
-        <h3>涨幅 Top 5</h3>
+        <h3 id="weeklyUpTitle">涨幅 Top 5</h3>
         <ol class="weekly-list weekly-up-list" id="weeklyUp"><li><span class="wk-name"><a href="models/gpt-6.3-astra.html">GPT 6.3 Astra</a><small>OpenAI</small></span><span class="wk-delta">+2 Elo</span></li><li><span class="wk-name"><a href="models/gemini-4-carbon.html">Gemini 4 carbon</a><small>Google</small></span><span class="wk-delta">+2 Elo</span></li><li><span class="wk-name"><a href="models/gemini-4-hydrogen.html">Gemini 4 Hydrogen</a><small>Google</small></span><span class="wk-delta">+1 Elo</span></li><li><span class="wk-name"><a href="models/gemini-helium.html">Gemini Helium</a><small>Google</small></span><span class="wk-delta">+1 Elo</span></li><li><span class="wk-name"><a href="models/gemini-3.8-flash.html">Gemini 3.8 Flash</a><small>Google</small></span><span class="wk-delta">+1 Elo</span></li></ol>
       </div>
       <div class="weekly-cell">
-        <h3>新进模型 Top 5</h3>
-        <ol class="weekly-list weekly-new-list" id="weeklyNew"><li><span class="wk-name"><a href="models/mistral-5-flash.html">Mistral 5 Flash</a><small>Mistral AI</small></span><span class="wk-delta">+新</span></li><li><span class="wk-name"><a href="models/mistral-5-nano.html">Mistral 5 Nano</a><small>Mistral AI</small></span><span class="wk-delta">+新</span></li></ol>
+        <h3 id="weeklyNewTitle">新进模型 Top 5</h3>
+        <ol class="weekly-list weekly-new-list" id="weeklyNew"><li><span class="wk-name"><a href="models/mistral-5-flash.html">Mistral 5 Flash</a><small>Mistral AI</small></span><span class="wk-delta">+新</span></li><li><span class="wk-name"><a href="models/mistral-5-nano.html">Mistral 5 Nano</a><small>Mistral AI</small></span><span class="wk-delta">+新</span></li><li class="weekly-empty" style="border:none;padding:8px 0">本期仅 2 款新进模型</li></ol>
       </div>
       <div class="weekly-cell">
-        <h3>退出模型 Top 5</h3>
+        <h3 id="weeklyDownTitle">跌幅 Top 5</h3>
         <ol class="weekly-list weekly-down-list" id="weeklyDown"><li><span class="wk-name"><a href="models/gpt-6.2-astra.html">GPT 6.2 Astra</a><small>OpenAI</small></span><span class="wk-delta">-2 Elo</span></li><li><span class="wk-name"><a href="models/claude-opus-5.5.html">Claude Opus 5.5</a><small>Anthropic</small></span><span class="wk-delta">-1 Elo</span></li><li><span class="wk-name"><a href="models/claude-opus-4.6.html">Claude opus 4.6</a><small>Anthropic</small></span><span class="wk-delta">-1 Elo</span></li><li><span class="wk-name"><a href="models/muse-spark-1.2.html">Muse Spark 1.2</a><small>Meta</small></span><span class="wk-delta">-1 Elo</span></li><li><span class="wk-name"><a href="models/claude-fable-5.2.html">Claude Fable 5.2</a><small>Anthropic</small></span><span class="wk-delta">-1 Elo</span></li></ol>
       </div>
     </div>

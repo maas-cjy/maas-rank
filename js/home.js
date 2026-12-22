@@ -1,10 +1,10 @@
-/* 首页（总览）逻辑：Top 3 / 本周变化 / 关键冠军卡片 */
+/* 首页（总览）逻辑：Top 3 / 最新变化 / 关键冠军卡片 */
   /* eslint-disable no-var */
 (function () {
   'use strict';
   var R = window.MRank;
 
-  /* 本周竞技场 Top 3 大卡片 */
+  /* 最新竞技场 Top 3 大卡片 */
   function renderTop3() {
     var list = R.getModels().slice()
       .sort(function (a, b) { return (b.elo || 0) - (a.elo || 0); })
@@ -88,16 +88,16 @@
     });
   }
 
-  /* 本周榜单变化摘要（对比 data/prev.json 快照） */
+  /* 最新榜单变化摘要（对比 data/prev.json 上一期快照） */
   function renderWeekly(prev) {
     var grid = document.getElementById('weeklyGrid');
     var subEl = document.getElementById('weeklySub');
     var rangeEl = document.getElementById('weeklyRange');
     if (!prev || !prev.models || !prev.date) {
       if (rangeEl) rangeEl.textContent = '暂无对比数据';
-      grid.innerHTML = '<div class="weekly-empty" style="grid-column: 1 / -1;">本次未能读取上期快照（data/prev.json），暂时无法计算周变化。'
+      grid.innerHTML = '<div class="weekly-empty" style="grid-column: 1 / -1;">本次未能读取上期快照（data/prev.json），暂时无法计算榜单变化。'
         + '这通常是数据尚未加载完成或网络请求被拦截，<b>刷新页面</b>即可重试。</div>';
-      if (subEl) subEl.textContent = '周对比依赖上一期快照；加载失败时不会用「无变化」代替，以免误导。';
+      if (subEl) subEl.textContent = '对比依赖上一期快照；加载失败时不会用「无变化」代替，以免误导。';
       return;
     }
     var cur = R.getModels();
@@ -132,7 +132,7 @@
         ul.innerHTML = '<li class="weekly-empty" style="border:none;padding:8px 0">暂无</li>';
         return;
       }
-      ul.innerHTML = items.slice(0, 5).map(function (it) {
+      var html = items.slice(0, 5).map(function (it) {
         var m = it.m || it;
         var d = it.d != null ? it.d : null;
         /* 单周涨跌超过 100 分基本不是能力变化，而是 LMArena 调整评测样本池、
@@ -149,16 +149,25 @@
           + (dStr ? '<span class="wk-delta">' + dStr + (kind === 'new' || kind === 'out' ? '' : ' Elo') + (jump ? '†' : '') + '</span>' : '')
           + '</li>';
       }).join('');
+      if (kind === 'new' && items.length < 5) {
+        html += '<li class="weekly-empty" style="border:none;padding:8px 0">本期仅 ' + items.length + ' 款新进模型</li>';
+      }
+      ul.innerHTML = html;
+    };
+
+    var setTitle = function (id, text) {
+      var el = document.getElementById(id);
+      if (el) el.textContent = text;
     };
 
     var bigJumps = upList.concat(downList).some(function (it) { return Math.abs(it.d) >= 100; });
+    var totalChanges = upList.length + downList.length + newList.length + outList.length;
 
     if (subEl) {
-      var totalChanges = upList.length + downList.length + newList.length + outList.length;
       subEl.textContent = totalChanges === 0
-        ? '与上周快照相比，本期榜单保持稳定'
+        ? '与上期快照相比，本期榜单保持稳定'
         : '对比 ' + prev.date + ' 快照：' + upList.length + ' 涨 / ' + downList.length + ' 跌 / ' + newList.length + ' 新进 / ' + outList.length + ' 退出。'
-          + (bigJumps ? ' † 单周变动超过 100 分，多为评测样本调整或同家族版本归并所致，不代表模型能力突变。' : '');
+          + (bigJumps ? ' † 单期变动超过 100 分，多为评测样本调整或同家族版本归并所致，不代表模型能力突变。' : '');
     }
 
     if (totalChanges === 0) {
@@ -166,13 +175,14 @@
       return;
     }
 
+    /* 标题按实际内容标注：第三栏平时是跌幅榜，仅当没有跌幅、只有下架模型时才叫「退出模型」 */
+    setTitle('weeklyUpTitle', '涨幅 Top 5');
+    setTitle('weeklyNewTitle', '新进模型 Top 5');
+    setTitle('weeklyDownTitle', downList.length ? '跌幅 Top 5' : (outList.length ? '退出模型 Top 5' : '跌幅 Top 5'));
+
     renderList('weeklyUp', upList, 'up');
     renderList('weeklyNew', newList, 'new');
     renderList('weeklyDown', downList.length ? downList : outList, downList.length ? 'down' : 'out');
-    /* 退出模型用同一卡片展示：当 downList 为空但有 outList，标题改为「退出模型」 */
-    if (downList.length === 0 && outList.length) {
-      document.querySelector('#weeklySection .weekly-cell:nth-child(3) h3').textContent = '退出模型 Top 5';
-    }
   }
 
   /* 周对比无变化时：用静态 Top 3 榜单兜底，避免大面积「暂无」 */
@@ -211,7 +221,7 @@
         }) === i;
       });
     grid.innerHTML = '<div class="weekly-stable-note">'
-      + '<b>本期榜单保持稳定</b> · 与上周快照相比，竞技场 Elo、综合能力分与 API 价格均无变化。'
+      + '<b>本期榜单保持稳定</b> · 与上期快照相比，竞技场 Elo、综合能力分与 API 价格均无变化。'
       + 'LMArena 官方数据更新较慢时，这种情况会偶尔出现。'
       + '<a href="report.html">查看完整周报 →</a></div>'
       + '<div class="weekly-cell"><h3>Elo Top 3</h3><ol class="weekly-list weekly-up-list">' + miniList(topElo, 'elo', 'Elo', 'elo') + '</ol></div>'

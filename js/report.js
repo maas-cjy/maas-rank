@@ -130,7 +130,7 @@
     var nUp = eloChanges.filter(function (x) { return x.dv > 0; }).length;
     var nDown = eloChanges.length - nUp;
     var nPrice = priceChanges.length;
-    var summary = '本周 ' + curDate + ' 快照与 ' + prevDate + ' 相比：'
+    var summary = '本期 ' + curDate + ' 快照与 ' + prevDate + ' 相比：'
       + eloChanges.length + ' 个模型竞技场 Elo 变化（' + nUp + ' 升 ' + nDown + ' 降），'
       + cnChanges.length + ' 个模型中文能力变化，' + nPrice + ' 个模型调整 API 价格'
       + (added.length ? '，新增收录 ' + added.length + ' 个模型' : '')
