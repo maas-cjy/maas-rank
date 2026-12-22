@@ -528,6 +528,25 @@ def set_head(doc, title=None, desc=None):
     return doc
 
 
+def prev_index(prev_models):
+    """上一期快照按当前 aliases 归一：旧 ID 映射到合并后的规范 ID，避免误判退出/新增。"""
+    alias = {}
+    for m in MODELS:
+        for a in (m.get("aliases") or []):
+            alias[a] = m["id"]
+    out = {}
+    for p in prev_models or []:
+        cid = alias.get(p["id"], p["id"])
+        old = out.get(cid)
+        if old is None:
+            out[cid] = p
+        elif p["id"] == cid:
+            out[cid] = p
+        elif old.get("id") != cid and (p.get("elo") or 0) > (old.get("elo") or 0):
+            out[cid] = p
+    return out
+
+
 def ym_text():
     upd = META.get("updated") or date.today().isoformat()
     hit = re.match(r"(\d{4})-(\d{2})", upd)
@@ -575,7 +594,7 @@ def prerender_index():
     prev_date = (PREV or {}).get("date") or ""
     up, down, new, out = [], [], [], []
     if prev_models and prev_date:
-        prev_map = {m["id"]: m for m in prev_models}
+        prev_map = prev_index(prev_models)
         for m in models:
             pm = prev_map.get(m["id"])
             if not pm:
@@ -630,7 +649,12 @@ def prerender_index():
             weekly_new = wk_list(top_bench, "plain")
             weekly_down = wk_list(low_price, "plain")
         else:
-            weekly_sub = (f"对比 {prev_date} 快照：{len(up)} 涨 / {len(down)} 跌 / {len(new)} 新进 / {len(out)} 退出。")
+            _parts = [f"{len(up)} 涨", f"{len(down)} 跌"]
+            if new:
+                _parts.append(f"{len(new)} 新进")
+            if out:
+                _parts.append(f"{len(out)} 退出")
+            weekly_sub = f"对比 {prev_date} 快照：" + " / ".join(_parts) + "。"
             weekly_up = wk_list(up, "up")
             weekly_new = wk_list(new, "new")
             weekly_down = wk_list(down, "down") if down else wk_list(out, "out")
@@ -1095,9 +1119,13 @@ def build_model_page(m):
                         if basis.get("field") == "superclue" else "") + "</p>")
 
     # ---- 参数表 ----
-    price_src = (f'<span class="src-official">官网直采</span> {esc(price_date_text(m))} 核验 · {esc(m.get("priceNote") or "高峰时段刊例价")}'
-                 if m.get("priceSource") == "官网"
-                 else f'SuperCLUE 价格库 {esc(price_date_text(m))}（国产为官方人民币报价）')
+    if m.get("priceIn") is None and m.get("priceOut") is None:
+        price_src = "未收录公开定价（可能未公开报价或需按量询价，不代表免费）"
+    elif m.get("priceSource") == "官网":
+        price_src = (f'<span class="src-official">官网直采</span> {esc(price_date_text(m))} 核验 · '
+                     f'{esc(m.get("priceNote") or "高峰时段刊例价")}')
+    else:
+        price_src = f'SuperCLUE 价格库 {esc(price_date_text(m))}（官方人民币报价）'
     params = [
         ("模型 ID", f"<code>{esc(mid)}</code>"),
         ("厂商", prov_param),
@@ -1627,7 +1655,7 @@ def prerender_report():
             "rBody": body,
         }
     else:
-        prev_map = {m["id"]: m for m in prev_models}
+        prev_map = prev_index(prev_models)
         cur_map = {m["id"]: m for m in cur}
         elo_changes, cn_changes, price_changes, added, removed = [], [], [], [], []
         for m in cur:
@@ -1642,8 +1670,8 @@ def prerender_report():
             if ((p.get("priceIn") is not None and m.get("priceIn") != p.get("priceIn")) or
                     (p.get("priceOut") is not None and m.get("priceOut") != p.get("priceOut"))):
                 price_changes.append((m, p))
-        for p in prev_models:
-            if p["id"] not in cur_map:
+        for pid, p in prev_map.items():
+            if pid not in cur_map:
                 removed.append(p)
         elo_changes.sort(key=lambda x: -abs(x[2]))
         cn_changes.sort(key=lambda x: -abs(x[2]))

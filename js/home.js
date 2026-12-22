@@ -102,7 +102,7 @@
     }
     var cur = R.getModels();
     var curMap = {}; cur.forEach(function (m) { curMap[m.id] = m; });
-    var prevMap = {}; prev.models.forEach(function (m) { prevMap[m.id] = m; });
+    var prevMap = R.prevIndex(cur, prev.models);
 
     var upList = [], newList = [], downList = [], outList = [];
     cur.forEach(function (m) {
@@ -164,9 +164,12 @@
     var totalChanges = upList.length + downList.length + newList.length + outList.length;
 
     if (subEl) {
+      var parts = [upList.length + ' 涨', downList.length + ' 跌'];
+      if (newList.length) parts.push(newList.length + ' 新进');
+      if (outList.length) parts.push(outList.length + ' 退出');
       subEl.textContent = totalChanges === 0
         ? '与上期快照相比，本期榜单保持稳定'
-        : '对比 ' + prev.date + ' 快照：' + upList.length + ' 涨 / ' + downList.length + ' 跌 / ' + newList.length + ' 新进 / ' + outList.length + ' 退出。'
+        : '对比 ' + prev.date + ' 快照：' + parts.join(' / ') + '。'
           + (bigJumps ? ' † 单期变动超过 100 分，多为评测样本调整或同家族版本归并所致，不代表模型能力突变。' : '');
     }
 

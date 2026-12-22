@@ -255,6 +255,23 @@
     };
   }
 
+  /* 把上一期快照的模型按当前模型的 aliases 归一到规范 ID：
+     避免合并重复实体后，旧 ID 被误判为「退出」或「新增」。 */
+  function prevIndex(models, prevModels) {
+    var alias = {};
+    (models || []).forEach(function (m) {
+      (m.aliases || []).forEach(function (a) { alias[a] = m.id; });
+    });
+    var map = {};
+    (prevModels || []).forEach(function (p) {
+      var cid = alias[p.id] || p.id;
+      if (!map[cid]) { map[cid] = p; return; }
+      if (p.id === cid) { map[cid] = p; return; }          // 原 ID 精确匹配优先
+      if (map[cid].id !== cid && (p.elo || 0) > (map[cid].elo || 0)) map[cid] = p;
+    });
+    return map;
+  }
+
   function qs(name) {
     return new URLSearchParams(window.location.search).get(name);
   }
@@ -293,7 +310,8 @@
     badgeRegion: badgeRegion,
     regionName: regionName,
     dims: dims,
-    qs: qs
+    qs: qs,
+    prevIndex: prevIndex
   };
 
   /* 数据源异常提示条：

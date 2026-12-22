@@ -91,8 +91,12 @@
 
   function renderReport(prev, hist) {
     var cur = R.getModels();
-    var prevMap = {};
-    prev.models.forEach(function (p) { prevMap[p.id] = p; });
+    var prevMap = R.prevIndex(cur, prev.models);
+    var prevNorm = Object.keys(prevMap).map(function (k) {
+      var p = Object.assign({}, prevMap[k]);
+      p.id = k;
+      return p;
+    });
 
     var prevDate = prev.date || '上期';
     var curDate = R.getMeta().updated;
@@ -114,13 +118,13 @@
         priceChanges.push({ m: m, p: p });
       }
     });
-    prev.models.forEach(function (p) {
-      if (!cur.some(function (m) { return m.id === p.id; })) removed.push(p);
+    prevNorm.forEach(function (p) {
+      if (!cur.some(function (m) { return m.id === p.id; })) removed.push(prevMap[p.id]);
     });
 
-    var prevEloRank = rankMap(prev.models, 'elo');
+    var prevEloRank = rankMap(prevNorm, 'elo');
     var curEloRank = rankMap(cur, 'elo');
-    var prevCnRank = rankMap(prev.models, 'superclue');
+    var prevCnRank = rankMap(prevNorm, 'superclue');
     var curCnRank = rankMap(cur, 'superclue');
 
     eloChanges.sort(function (a, b) { return Math.abs(b.dv) - Math.abs(a.dv); });

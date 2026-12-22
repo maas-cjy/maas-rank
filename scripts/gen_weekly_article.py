@@ -70,7 +70,16 @@ def top_n(seq, key, n=5, reverse=True):
 def analyze(models, prev, hist):
     """从数据中提炼文章要点。"""
     prev_models = (prev or {}).get("models", [])
-    prev_by_id = {m["id"]: m for m in prev_models}
+    alias = {}
+    for m in models:
+        for a in (m.get("aliases") or []):
+            alias[a] = m["id"]
+    prev_by_id = {}
+    for pm in prev_models:
+        cid = alias.get(pm["id"], pm["id"])
+        old = prev_by_id.get(cid)
+        if old is None or pm["id"] == cid or (old.get("id") != cid and (pm.get("elo") or 0) > (old.get("elo") or 0)):
+            prev_by_id[cid] = pm
     prev_date = (prev or {}).get("date", "上期")
 
     elo_top = top_n(models, "elo", 10)
