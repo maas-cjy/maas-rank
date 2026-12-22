@@ -88,6 +88,15 @@ def main() -> int:
     except Exception as e:
         print(f"[warn] 生成模型页 sitemap 失败: {e}", file=sys.stderr)
 
+    # P1 页面矩阵：厂商专题页 / A vs B 对比页 / 场景榜单页（gen_matrix.py 生成）
+    for sub in ("providers", "compare", "best"):
+        d = os.path.join(ROOT, sub)
+        if not os.path.isdir(d):
+            continue
+        for fn in sorted(os.listdir(d)):
+            if fn.endswith(".html"):
+                entries.append((f"{SITE_URL}/{sub}/{fn}", updated, "weekly", "0.7"))
+
     urls = "\n".join(
         f"  <url>\n    <loc>{loc}</loc>\n    <lastmod>{lm}</lastmod>\n"
         f"    <changefreq>{freq}</changefreq>\n    <priority>{prio}</priority>\n  </url>"

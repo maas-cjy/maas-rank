@@ -743,3 +743,19 @@ a.price-missing:hover, a.price-missing:focus-visible { color: #4C1D95; }
 .faq-item summary { cursor: pointer; font-weight: 600; color: var(--ink); line-height: 1.5; }
 .faq-item p { margin: 8px 0 0; color: var(--muted); font-size: 14px; line-height: 1.75; }
 .faq-item a { color: var(--brand); }
+
+
+/* ---------- P1 页面矩阵：热门专题 / 厂商页 / 对比页 / 场景榜 ---------- */
+.topic-groups { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px 22px; }
+@media (max-width: 960px) { .topic-groups { grid-template-columns: 1fr; } }
+.topic-groups h3 { font-size: 13px; color: var(--ink); margin-bottom: 8px; font-weight: 600; }
+.topic-links { display: flex; flex-wrap: wrap; gap: 6px 8px; }
+.topic-links a {
+  font-size: 12.5px; padding: 4px 10px; border: 1px solid var(--line); border-radius: 999px;
+  color: var(--muted); background: var(--bg); line-height: 1.5;
+}
+.topic-links a:hover { color: var(--brand-ink); border-color: #c9cbf5; background: var(--brand-weak); text-decoration: none; }
+a.chip { text-decoration: none; }
+a.chip:hover { border-color: #c9cbf5; color: var(--brand-ink); }
+.note-list { padding-left: 18px; }
+.note-list li { margin: 4px 0; }

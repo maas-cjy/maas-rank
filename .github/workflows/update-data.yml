@@ -16,6 +16,9 @@ on:
       - 'pricing.html'
       - 'cost.html'
       - 'models/**' # 静态模型详情页（gen_static.py 生成）
+      - 'providers/**' # 厂商专题页（gen_matrix.py 生成）
+      - 'compare/**' # A vs B 对比页（gen_matrix.py 生成）
+      - 'best/**' # 场景榜单页（gen_matrix.py 生成）
       - 'compare.html'
       - 'model.html'
       - 'report.html'
@@ -103,6 +106,10 @@ jobs:
         # 并为每个模型生成独立可收录的 /models/<slug>.html
         run: python scripts/gen_static.py
 
+      - name: 生成 P1 页面矩阵（厂商页 / A vs B 对比页 / 场景榜单）
+        # 依赖 gen_static.py 产物与 data/models.json；幂等，重复执行结果一致
+        run: python scripts/gen_matrix.py
+
       - name: 重新生成 sitemap 与 robots
         run: python scripts/gen_sitemap.py
 
@@ -141,6 +148,12 @@ jobs:
           if [ -d models ]; then
             git add models/
           fi
+          # 页面矩阵：厂商专题 / 对比页 / 场景榜
+          for d in providers compare best; do
+            if [ -d "$d" ]; then
+              git add "$d/"
+            fi
+          done
           git add index.html rank.html pricing.html articles.html
           git add sitemap.xml robots.txt
           if git diff --cached --quiet; then

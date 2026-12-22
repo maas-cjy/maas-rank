@@ -23,6 +23,9 @@ from collections import defaultdict
 from datetime import date, datetime
 from html.parser import HTMLParser
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import matrix_defs as MX  # noqa: E402
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://maasrank.com"
 USD_CNY = 7.2
@@ -890,7 +893,10 @@ def build_model_page(m):
     slug = slug_of(mid)
     url = f"{SITE}/models/{slug}.html"
     name = m["name"]
-    provider = m.get("provider") or "未知厂商"
+    provider = MX.canon_provider(m.get("provider") or "未知厂商")
+    prov_page = MX.provider_page_map(MODELS).get(provider)
+    prov_url_rel = f"../providers/{prov_page['slug']}.html" if prov_page else None
+    prov_param = (f'<a href="{prov_url_rel}">{esc(provider)}</a>' if prov_url_rel else esc(provider))
     updated = META.get("updated", "")
     ym = ym_text()
     p_in_short = None if m.get("priceIn") is None else official_price_str(m, "priceIn")
@@ -987,7 +993,7 @@ def build_model_page(m):
                  else f'SuperCLUE 价格库 {esc(price_date_text(m))}（国产为官方人民币报价）')
     params = [
         ("模型 ID", f"<code>{esc(mid)}</code>"),
-        ("厂商", esc(provider)),
+        ("厂商", prov_param),
         ("开源 / 闭源", badge_open(m)),
         ("属地", badge_region(m)),
         ("发布时间", esc(m.get("release") or "—")),
@@ -1038,7 +1044,7 @@ def build_model_page(m):
         for i, (q, a) in enumerate(faq))
 
     # ---- 同厂商 / 相关模型内链 ----
-    same = sorted([x for x in MODELS if x.get("provider") == provider and x["id"] != mid],
+    same = sorted([x for x in MODELS if MX.canon_provider(x.get("provider")) == provider and x["id"] != mid],
                   key=lambda x: -(x.get("elo") or 0))[:12]
     if same:
         same_html = "".join(
@@ -1055,6 +1061,46 @@ def build_model_page(m):
     peers_html = "".join(
         f'<a class="link-item" href="{slug_of(x["id"])}.html">{esc(x["name"])}'
         f'<span>Elo {fmt_num(x.get("elo"))} · {esc(x.get("provider", ""))}</span></a>' for x in peers)
+
+    # ---- 相关对比与专题（P1 页面矩阵内链）----
+    related_links = []
+    if prov_page:
+        related_links.append(
+            f'<a class="link-item" href="{prov_url_rel}">{esc(provider)} 全部 {len(prov_page["models"])} 款模型'
+            f'<span>厂商专题</span></a>')
+    _pairs = MX.flagship_pairs(MODELS)
+    for _p in MX.pairs_for_model(_pairs, mid, limit=4):
+        related_links.append(
+            f'<a class="link-item" href="../compare/{_p["slug"]}.html">{esc(_p["label"])}'
+            f'<span>对比</span></a>')
+    if not any(p["a"]["id"] == mid or p["b"]["id"] == mid for p in _pairs):
+        related_links.append(
+            '<a class="link-item" href="../compare.html?m=' + esc(mid) + '">与其他模型两两对比'
+            '<span>对比工具</span></a>')
+    _rel_scenes = []
+    if m.get("priceIn") is not None or m.get("priceOut") is not None:
+        _rel_scenes.append("cheapest")
+    if m.get("region") == "china":
+        _rel_scenes.append("domestic")
+    if m.get("open"):
+        _rel_scenes.append("open-source")
+    if m.get("superclue") is not None:
+        _rel_scenes.append("chinese")
+    if (m.get("dims") or {}).get("coding") is not None:
+        _rel_scenes.append("coding")
+    if m.get("context") is not None:
+        _rel_scenes.append("long-context")
+    for _s in MX.SCENES:
+        if len(_rel_scenes) >= 4:
+            break
+        if _s["slug"] not in _rel_scenes:
+            _rel_scenes.append(_s["slug"])
+    _scene_map = {s["slug"]: s for s in MX.SCENES}
+    for _slug in _rel_scenes[:4]:
+        related_links.append(
+            f'<a class="link-item" href="../best/{_slug}.html">{esc(_scene_map[_slug]["name"])}'
+            f'<span>场景榜</span></a>')
+    related_html = "".join(related_links)
 
     # ---- JSON-LD ----
     ld_app = {
@@ -1079,7 +1125,7 @@ def build_model_page(m):
         {"@type": "ListItem", "position": 1, "name": "首页", "item": f"{SITE}/"},
         {"@type": "ListItem", "position": 2, "name": "大模型排行榜", "item": f"{SITE}/rank.html"},
         {"@type": "ListItem", "position": 3, "name": provider,
-         "item": f"{SITE}/rank.html?key=elo"},
+         "item": (f"{SITE}/providers/{prov_page['slug']}.html" if prov_page else f"{SITE}/rank.html?key=elo")},
         {"@type": "ListItem", "position": 4, "name": name, "item": url},
     ]
     ld_faq = {
@@ -1094,7 +1140,12 @@ def build_model_page(m):
     ld_all = [ld_app, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": crumbs}, ld_faq]
 
     # 顶部标签
-    chips = [f'<span class="chip">厂商 <b>{esc(provider)}</b></span>',
+    prov_chip = (f'<a class="chip" href="{prov_url_rel}">厂商 <b>{esc(provider)}</b></a>'
+                 if prov_url_rel else f'<span class="chip">厂商 <b>{esc(provider)}</b></span>')
+    prov_more = (f' · <a href="{prov_url_rel}">查看厂商专题 →</a>' if prov_url_rel else "")
+    prov_crumb_nav = (f'<a href="{prov_url_rel}">{esc(provider)}</a>'
+                      if prov_url_rel else f'<span>{esc(provider)}</span>')
+    chips = [prov_chip,
              f'<span class="chip">发布时间 <b>{esc(m.get("release") or "—")}</b></span>']
     if m.get("priceIn") is not None or m.get("priceOut") is not None:
         chips.append(f'<span class="chip">价格核验 <b>{esc(price_date_text(m))}</b></span>')
@@ -1150,7 +1201,7 @@ var _hmt = _hmt || [];
   <nav class="crumbs" aria-label="面包屑">
     <a href="../index.html">首页</a><span>›</span>
     <a href="../rank.html">大模型排行榜</a><span>›</span>
-    <span>{esc(provider)}</span><span>›</span>
+    {prov_crumb_nav}<span>›</span>
     <span class="crumb-current">{esc(name)}</span>
   </nav>
 
@@ -1192,7 +1243,7 @@ var _hmt = _hmt || [];
   <section class="grid2">
     <div class="card">
       <h2>同厂商模型</h2>
-      <p class="sub">{esc(provider)} 旗下已收录的其他模型</p>
+      <p class="sub">{esc(provider)} 旗下已收录的其他模型{prov_more}</p>
       <div class="link-list">{same_html}</div>
     </div>
     <div class="card">
@@ -1200,6 +1251,12 @@ var _hmt = _hmt || [];
       <p class="sub">同属地 Elo 最接近的模型 · 便于横向比较</p>
       <div class="link-list">{peers_html}</div>
     </div>
+  </section>
+
+  <section class="card">
+    <h2>相关对比与专题</h2>
+    <p class="sub">同厂商专题页、热门 A vs B 对比与场景榜单</p>
+    <div class="link-list">{related_html}</div>
   </section>
 
   <section class="card">
