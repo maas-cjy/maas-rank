@@ -50,7 +50,7 @@
   /* ---------- SEO：动态 title / description / canonical / JSON-LD ---------- */
 
   function setSeo(m) {
-    var url = SITE + 'model.html?id=' + encodeURIComponent(m.id);
+    var url = SITE + R.modelUrl(m);
     var pIn = m.priceIn == null ? '未收录' : (m.priceIn === 0 ? '限时免费' : R.fmtPrice(m, 'priceIn'));
     var pOut = m.priceOut == null ? '未收录' : (m.priceOut === 0 ? '限时免费' : R.fmtPrice(m, 'priceOut'));
     var title = m.name + '（' + m.provider + '）价格、Elo 排名、上下文长度 | MaaS Rank 大模型排行榜';
@@ -404,7 +404,7 @@
       ? m.provider + ' 旗下其他已收录模型'
       : '暂无 ' + m.provider + ' 的其他已收录模型';
     document.getElementById('providerLinks').innerHTML = others.map(function (x) {
-      return '<a class="link-item" href="model.html?id=' + encodeURIComponent(x.id) + '">'
+      return '<a class="link-item" href="' + R.modelUrl(x) + '">'
         + R.esc(x.name) + '<span>' + R.fmtNum(x.elo) + ' Elo</span></a>';
     }).join('') || '<p class="dim-note">可在 <a href="compare.html">模型对比</a> 页查看其他厂商模型。</p>';
   }
@@ -417,6 +417,13 @@
     var id = R.qs('id');
     var m = id ? R.getModel(id) : null;
     if (!m) { showNotFound(); return; }
+
+    /* 旧链接 model.html?id=xxx 统一 301 式跳到静态详情页（canonical 也已指向静态页），
+       避免动态 URL 与静态页重复收录。 */
+    if (id && /model\.html$/.test(window.location.pathname)) {
+      window.location.replace(R.modelUrl(m) + window.location.hash);
+      return;
+    }
 
     showDetail();
     setSeo(m);

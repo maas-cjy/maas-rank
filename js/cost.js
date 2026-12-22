@@ -104,7 +104,7 @@
         var pin = R.priceCell(m, 'priceIn');
         var pout = R.priceCell(m, 'priceOut');
         return '<tr' + (i === 0 && rows.length > 1 ? ' class="row-top3"' : '') + '>'
-          + '<td><a href="model.html?id=' + encodeURIComponent(m.id) + '">' + R.esc(m.name) + '</a>'
+          + '<td><a href="' + R.modelUrl(m) + '">' + R.esc(m.name) + '</a>'
           + '<div class="mprov">' + R.esc(m.provider) + '</div></td>'
           + '<td class="num">' + pin + R.estMark(m, 'priceIn') + '</td>'
           + '<td class="num">' + pout + R.estMark(m, 'priceOut') + '</td>'

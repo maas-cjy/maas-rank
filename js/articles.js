@@ -21,7 +21,7 @@
   }
 
   function render(arts) {
-    var list = (arts || []).filter(function (a) { return !a.draft; });
+    var list = (arts || []).filter(function (a) { return !a.draft && !a.noindex; });
     var box = document.getElementById('artList');
     var countEl = document.getElementById('artCount');
     var latestEl = document.getElementById('artLatest');

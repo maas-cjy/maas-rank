@@ -14,7 +14,7 @@
     var grid = document.getElementById('top3Grid');
     grid.innerHTML = list.map(function (m, i) {
       var rank = i + 1, rcls = 'r' + rank;
-      return '<a class="top3-item ' + rcls + '" href="model.html?id=' + R.esc(m.id) + '">'
+      return '<a class="top3-item ' + rcls + '" href="' + R.modelUrl(m) + '">'
         + '<div class="top3-medal">' + rank + '</div>'
         + '<div class="top3-info">'
         +   '<div class="top3-rank">NO.' + rank + '</div>'
@@ -61,7 +61,7 @@
       if (!c.pick) return '';
       var m = c.pick, v = c.val(m);
       return '<div class="card kpi-card kpi" data-tab="' + c.tab + '">'
-        + '<a href="model.html?id=' + R.esc(m.id) + '">'
+        + '<a href="' + R.modelUrl(m) + '">'
         + '<div class="kpi-label">' + c.label + '</div>'
         + '<div class="kpi-num">' + (typeof v === 'number' ? v : R.esc(String(v))) + '<span class="kpi-unit"> ' + c.unit + '</span></div>'
         + '<div class="kpi-name">' + R.esc(m.name) + '</div>'
@@ -144,7 +144,7 @@
             : kind === 'new'  ? '+新'
             : '');
         return '<li>'
-          + '<span class="wk-name"><a href="model.html?id=' + R.esc(m.id) + '">' + R.esc(m.name) + '</a>'
+          + '<span class="wk-name"><a href="' + R.modelUrl(m) + '">' + R.esc(m.name) + '</a>'
           + '<small>' + R.esc(m.provider || '') + '</small></span>'
           + (dStr ? '<span class="wk-delta">' + dStr + (kind === 'new' || kind === 'out' ? '' : ' Elo') + (jump ? '†' : '') + '</span>' : '')
           + '</li>';
@@ -189,7 +189,7 @@
           : R.fmtNum(m[key]);
         return '<li>'
           + '<span class="wk-name"><span class="wk-rank">' + (i + 1) + '</span>'
-          + '<a href="model.html?id=' + R.esc(m.id) + '">' + R.esc(m.name) + '</a>'
+          + '<a href="' + R.modelUrl(m) + '">' + R.esc(m.name) + '</a>'
           + '<small>' + R.esc(m.provider || '') + '</small></span>'
           + '<span class="wk-delta">' + v + (unit ? ' ' + unit : '') + '</span>'
           + '</li>';
@@ -226,7 +226,7 @@
     fetch('data/articles.json')
       .then(function (r) { return r.ok ? r.json() : []; })
       .then(function (arts) {
-        var list = (arts || []).filter(function (a) { return !a.draft; }).slice(0, 3);
+        var list = (arts || []).filter(function (a) { return !a.draft && !a.noindex; }).slice(0, 3);
         var dateEl = document.getElementById('latestDate');
         if (!list.length) {
           if (dateEl) dateEl.textContent = '暂无已发布内容';

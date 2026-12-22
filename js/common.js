@@ -6,6 +6,7 @@
 
   let MODELS = [];
   let META = null;
+  let SLUGS = {};
 
   async function loadData() {
     const res = await fetch('data/models.json', { cache: 'no-store' });
@@ -13,7 +14,34 @@
     const d = await res.json();
     META = d.meta;
     MODELS = d.models;
+    buildSlugMap();
     return d;
+  }
+
+  /* 模型静态页 slug（与 scripts/gen_static.py 的 base_slug 规则严格一致）：
+     小写 → 空格转 '-' → 非 [a-z0-9.-] 合并为 '-'；同名冲突按 id 字典序追加 -2/-3 */
+  function baseSlug(id) {
+    var s = String(id == null ? '' : id).trim().toLowerCase().replace(/ /g, '-');
+    s = s.replace(/[^a-z0-9.\-]+/g, '-').replace(/-+/g, '-').replace(/^-+|-+$/g, '');
+    return s || 'model';
+  }
+  function buildSlugMap() {
+    SLUGS = {};
+    var groups = {};
+    MODELS.forEach(function (m) {
+      var b = baseSlug(m.id);
+      (groups[b] = groups[b] || []).push(m.id);
+    });
+    Object.keys(groups).forEach(function (b) {
+      groups[b].slice().sort().forEach(function (id, i) {
+        SLUGS[id] = i === 0 ? b : b + '-' + (i + 1);
+      });
+    });
+  }
+  function modelSlug(id) { return SLUGS[id] || baseSlug(id); }
+  function modelUrl(mOrId) {
+    var id = typeof mOrId === 'string' ? mOrId : (mOrId && mOrId.id);
+    return 'models/' + modelSlug(id) + '.html';
   }
 
   function getModels() { return MODELS; }
@@ -237,6 +265,8 @@
     getModels: getModels,
     getMeta: getMeta,
     getModel: getModel,
+    modelSlug: modelSlug,
+    modelUrl: modelUrl,
     esc: esc,
     fmtNum: fmtNum,
     fmtUsd: fmtUsd,

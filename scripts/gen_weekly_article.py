@@ -15,6 +15,7 @@ import argparse
 import json
 import os
 import sys
+from datetime import datetime
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = "https://maasrank.com/"
@@ -464,6 +465,21 @@ def main():
     d = analyze(models, prev, hist)
     articles = load("data/articles.json", [])
     fname = f"weekly-{date}.html"
+    # 周报按周更新：距上一篇周报不足 6 天直接跳过（工作流每天跑，避免日更制造 98% 相似的重复页）
+    if not args.force:
+        latest = ""
+        for a in articles:
+            if a.get("file", "").startswith("weekly-") and not a.get("draft"):
+                if (a.get("date") or "") > latest:
+                    latest = a.get("date") or ""
+        if latest and date:
+            try:
+                days = (datetime.strptime(date, "%Y-%m-%d") - datetime.strptime(latest, "%Y-%m-%d")).days
+                if days < 6:
+                    print(f"[skip] 距上期周报（{latest}）仅 {days} 天，周报按周更新（≥6 天才生成）")
+                    return 0
+            except ValueError:
+                pass
     out_path = os.path.join(ROOT, "articles", fname)
     if os.path.exists(out_path) and not args.force:
         print(f"[skip] articles/{fname} 已存在，跳过（如需重生成加 --force）")

@@ -87,7 +87,7 @@
         ? R.priceCell(m, 'priceCacheHit')
         : '<span class="price-missing" title="未收录缓存命中价：仅官网直采模型有该字段">—</span>';
       return '<tr>'
-        + '<td><a href="model.html?id=' + encodeURIComponent(m.id) + '">' + R.esc(m.name) + '</a>'
+        + '<td><a href="' + R.modelUrl(m) + '">' + R.esc(m.name) + '</a>'
         + '<div class="mprov">' + R.esc(m.provider) + '</div>' + note + eloLink + '</td>'
         + '<td class="num">' + R.fmtCtx(m.context) + '</td>'
         + '<td class="num">' + cellPrice(m, 'priceIn') + '</td>'

@@ -39,7 +39,7 @@
   }
 
   function modelCell(m) {
-    return '<a class="r-model" href="model.html?id=' + encodeURIComponent(m.id) + '">' + R.esc(m.name) + '</a>'
+    return '<a class="r-model" href="' + R.modelUrl(m) + '">' + R.esc(m.name) + '</a>'
       + '<span class="r-vendor">' + R.esc(m.provider || '') + '</span>';
   }
 

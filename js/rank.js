@@ -129,11 +129,11 @@
       var rowCls = i < 3 ? ' class="row-top3"' : '';
       html += '<tr' + rowCls + '>'
         + '<td>' + (rank || '<span class="muted num">' + (i + 1) + '</span>') + '</td>'
-        + '<td><div class="mname"><a href="model.html?id=' + encodeURIComponent(m.id) + '">' + R.esc(m.name) + '</a></div>'
+        + '<td><div class="mname"><a href="' + R.modelUrl(m) + '">' + R.esc(m.name) + '</a></div>'
         + '<div class="mprov">' + R.esc(m.provider) + ' · ' + R.regionName(m.region) + '</div></td>'
         + '<td class="num">' + t.fmt(m) + '</td>'
-        + '<td class="num">' + R.fmtNum(m.superclue) + R.estMark(m, 'superclue') + '</td>'
         + '<td class="num">' + R.fmtBench(m.bench) + R.estMark(m, 'bench') + '</td>'
+        + '<td class="num">' + R.fmtNum(m.superclue) + R.estMark(m, 'superclue') + '</td>'
         + '<td class="num">' + rankPriceCell(m, 'priceIn') + R.estMark(m, 'priceIn') + '</td>'
         + '<td class="num">' + rankPriceCell(m, 'priceOut') + R.estMark(m, 'priceOut') + '</td>'
         + '<td class="num">' + R.fmtCtx(m.context) + '</td>'
@@ -264,7 +264,7 @@
     if (!bar.querySelector('.filter-meta')) {
       var meta = document.createElement('span');
       meta.className = 'filter-meta';
-      meta.innerHTML = '<span id="filterMetaText">已显示全部 332 个</span>'
+      meta.innerHTML = '<span id="filterMetaText">已显示全部 ' + models.length + ' 个</span>'
         + '<button id="clearFilters" type="button" hidden>清除筛选</button>';
       bar.appendChild(meta);
     }

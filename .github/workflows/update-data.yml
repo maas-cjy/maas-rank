@@ -13,6 +13,9 @@ on:
     paths:
       - 'index.html'
       - 'rank.html'
+      - 'pricing.html'
+      - 'cost.html'
+      - 'models/**' # 静态模型详情页（gen_static.py 生成）
       - 'compare.html'
       - 'model.html'
       - 'report.html'
@@ -95,6 +98,11 @@ jobs:
         continue-on-error: true
         run: python scripts/gen_compare_article.py
 
+      - name: 生成静态页面（核心页预渲染 + 模型详情页）
+        # 把榜单/价格/首页内容直接写进 HTML（爬虫不执行 JS 也能读到），
+        # 并为每个模型生成独立可收录的 /models/<slug>.html
+        run: python scripts/gen_static.py
+
       - name: 重新生成 sitemap 与 robots
         run: python scripts/gen_sitemap.py
 
@@ -129,6 +137,11 @@ jobs:
           if [ -d articles ]; then
             git add articles/
           fi
+          # 静态化产物：模型页、预渲染后的核心页面
+          if [ -d models ]; then
+            git add models/
+          fi
+          git add index.html rank.html pricing.html articles.html
           git add sitemap.xml robots.txt
           if git diff --cached --quiet; then
             echo "changed=false" >> "$GITHUB_OUTPUT"

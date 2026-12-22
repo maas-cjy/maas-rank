@@ -731,3 +731,15 @@ a.price-missing {
   text-decoration: underline dotted; text-underline-offset: 2px;
 }
 a.price-missing:hover, a.price-missing:focus-visible { color: #4C1D95; }
+
+
+/* ---------- 静态模型详情页（scripts/gen_static.py 生成） ---------- */
+.crumbs { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-size: 13px; color: var(--muted); margin: 4px 0 14px; }
+.crumbs a { color: var(--muted); }
+.crumbs a:hover { color: var(--brand); }
+.crumbs .crumb-current { color: var(--ink); font-weight: 600; }
+.faq-list { display: flex; flex-direction: column; gap: 10px; }
+.faq-item { border: 1px solid var(--line); border-radius: 10px; padding: 12px 16px; background: #fff; }
+.faq-item summary { cursor: pointer; font-weight: 600; color: var(--ink); line-height: 1.5; }
+.faq-item p { margin: 8px 0 0; color: var(--muted); font-size: 14px; line-height: 1.75; }
+.faq-item a { color: var(--brand); }

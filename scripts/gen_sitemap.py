@@ -29,7 +29,6 @@ MAIN_PAGES = [
     ("articles.html", "weekly", "0.8"),
     ("compare.html", "weekly", "0.8"),
     ("cost.html",    "monthly", "0.6"),
-    ("model.html",  "weekly",  "0.7"),
     ("report.html", "weekly",  "0.7"),
     ("about.html",  "monthly", "0.6"),
 ]
@@ -60,11 +59,34 @@ def main() -> int:
             with open(arts_path, encoding="utf-8") as f:
                 arts = json.load(f)
             for a in arts:
-                if a.get("draft"):
-                    continue  # 草稿不进 sitemap
+                if a.get("draft") or a.get("noindex"):
+                    continue  # 草稿与已去重的旧日更不进 sitemap
                 entries.append((f"{SITE_URL}/articles/{a['file']}", a.get("date", updated), "monthly", "0.6"))
         except Exception as e:
             print(f"[warn] 读取 articles.json 失败: {e}", file=sys.stderr)
+
+    # 模型静态详情页（models/<slug>.html，slug 规则与 gen_static.py / js/common.js 一致）
+    import re
+    from collections import defaultdict
+
+    def base_slug(mid):
+        s = str(mid).strip().lower().replace(" ", "-")
+        s = re.sub(r"[^a-z0-9.\-]+", "-", s)
+        s = re.sub(r"-+", "-", s).strip("-")
+        return s or "model"
+
+    try:
+        with open(os.path.join(ROOT, "data", "models.json"), encoding="utf-8") as f:
+            models = json.load(f).get("models", [])
+        groups = defaultdict(list)
+        for m in models:
+            groups[base_slug(m["id"])].append(m["id"])
+        for base, ids in groups.items():
+            for i, mid in enumerate(sorted(ids)):
+                slug = base if i == 0 else f"{base}-{i + 1}"
+                entries.append((f"{SITE_URL}/models/{slug}.html", updated, "weekly", "0.7"))
+    except Exception as e:
+        print(f"[warn] 生成模型页 sitemap 失败: {e}", file=sys.stderr)
 
     urls = "\n".join(
         f"  <url>\n    <loc>{loc}</loc>\n    <lastmod>{lm}</lastmod>\n"
