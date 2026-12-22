@@ -235,6 +235,11 @@ def build_sections(models, meta=None):
           "NVIDIA Nemotron 3 Ultra 与 Gemma 4 31b 则是海外开源的代表，适合英文为主的场景。</p>"
     )
 
+    fi = (meta or {}).get("fieldInfo") or {}
+    asof = (meta or {}).get("updated") or ""
+    elo_date = (fi.get("elo") or {}).get("date") or asof
+    sc_date = (fi.get("superclue") or {}).get("date") or "最近一期"
+    price_date = (fi.get("price") or {}).get("date") or asof
     sec_close = (
         "<h2>八、怎么用这份指南</h2>"
         "<ul>"
@@ -243,7 +248,8 @@ def build_sections(models, meta=None):
         "<li><b>数据在更新</b>：排名与测评随榜单每周刷新；价格库更新较慢，具体核验日见价格旁的「xx月」角标；</li>"
         "<li><b>上线前实测</b>：正式项目请用自己的业务数据做小规模 A/B 测试。</li>"
         "</ul>"
-        "<blockquote>数据口径：Elo 来自 LMArena 竞技场，六维评分与 SuperCLUE 来自 SuperCLUE 测评；"
+        f"<blockquote>数据口径：当前快照 {asof}（Elo 数据期 {elo_date}，SuperCLUE {sc_date}，价格核验于 {price_date}）。"
+        "Elo 来自 LMArena 竞技场，六维评分与 SuperCLUE 来自 SuperCLUE 测评；"
         "价格为公开 API 报价：国产模型为官方人民币报价，海外按 $1≈¥7.2 换算；"
         + price_caveat(meta)
         + "榜单实时快照见<a href=\"../rank.html\">排行榜</a>。</blockquote>"

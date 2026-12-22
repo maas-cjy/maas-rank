@@ -254,6 +254,9 @@ def build_provider_page(prov, all_providers, all_pairs):
     else:
         intro_bits.append(f"目前 {pname} 旗下模型均未收录官方公开定价，需以官网询价为准。")
     intro = "".join(intro_bits)
+    if any(re.search(r"(?i)\b(nvfp4|bf16|fp8|fp4|int4|int8|awq|gptq)\b", m.get("name", "")) for m in ms):
+        intro += ("<br><br><strong>关于量化版本</strong>：名称带 Nvfp4、Bf16、Fp8 等后缀的条目是同一模型的"
+                  "不同量化/精度部署版本，分别列出；它们是独立计费项，不等同于别名重复。")
 
     # ---- 全部模型表 ----
     rows = []

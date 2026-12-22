@@ -25,6 +25,13 @@ FIELDS = ("elo", "superclue", "priceIn", "priceOut", "context", "speed",
 # 同一实体、不同命名的显式合并（别名 id -> 规范 id）
 MERGE_ALIASES = {
     "hy3": "hunyuan-hy3",
+    # LMArena 名称风格遗留：空格/词序/前缀不同但同厂商同模型
+    "llama 3.3 nemotron super 49b v1.5": "nvidia-llama-3.3-nemotron-super-49b-v1.5",
+    "llama 3.3 nemotron super 49b v1": "llama-3.3-nemotron-49b-super-v1",
+    # 稳定版与 preview 版同分同价，归并到正式版本
+    "gemini 3.1 pro preview": "gemini-3.1-pro",
+    # 无版本号的旧条目归并到 1.3
+    "muse-spark": "muse-spark-1.3",
 }
 
 

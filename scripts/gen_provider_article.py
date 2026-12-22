@@ -124,7 +124,7 @@ def commentary(st, rank_by_count, rank_by_avg, total):
     return "；".join(parts) + "。"
 
 
-def build_sections(models, stats):
+def build_sections(models, stats, meta=None):
     """厂商盘点正文，返回 HTML 段落列表。"""
     total = len(models)
     provider_total = len(stats)
@@ -212,7 +212,11 @@ def build_sections(models, stats):
         "<li><b>私有化部署</b>：优先看开源占比高的厂商（DeepSeek、智谱、Meta、Mistral），部署成本可控；</li>"
         "<li><b>数据在更新</b>：本盘点随榜单数据每周自动刷新，厂商发布新模型后格局会同步变化。</li>"
         "</ul>"
-        "<blockquote>数据口径：Elo 来自 LMArena 竞技场；「平均 Elo」为厂商所有已评模型 Elo 的算术平均，"
+        "<blockquote>"
+        f"数据口径：当前快照 {(meta or {}).get('updated', '')}"
+        f"（Elo 数据期 {((meta or {}).get('fieldInfo') or {}).get('elo', {}).get('date', '')}，"
+        f"价格核验于 {((meta or {}).get('fieldInfo') or {}).get('price', {}).get('date', '')}）。"
+        "Elo 来自 LMArena 竞技场；「平均 Elo」为厂商所有已评模型 Elo 的算术平均，"
         "仅作整体实力参考。榜单实时快照见<a href=\"../rank.html\">排行榜</a>。</blockquote>"
     )
 
@@ -342,7 +346,7 @@ def main():
     tags = ["厂商盘点", "模型生态", "大模型厂商"]
 
     stats = provider_stats(models)
-    body_html = "\n".join(build_sections(models, stats))
+    body_html = "\n".join(build_sections(models, stats, data.get("meta")))
 
     articles = load("data/articles.json", [])
     os.makedirs(os.path.join(ROOT, "articles"), exist_ok=True)

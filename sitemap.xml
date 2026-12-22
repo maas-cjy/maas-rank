@@ -49,7 +49,7 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://maasrank.com/articles/compare-2026-12.html</loc>
+    <loc>https://maasrank.com/articles/weekly-2026-12-22.html</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -67,7 +67,7 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://maasrank.com/articles/weekly-2026-12-22.html</loc>
+    <loc>https://maasrank.com/articles/compare-2026-12.html</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -301,12 +301,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://maasrank.com/models/muse-spark.html</loc>
-    <lastmod>2026-12-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://maasrank.com/models/mimo-v2.6-pro.html</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
@@ -368,12 +362,6 @@
   </url>
   <url>
     <loc>https://maasrank.com/models/gemini-3.1-pro.html</loc>
-    <lastmod>2026-12-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://maasrank.com/models/gemini-3.1-pro-preview.html</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -1609,12 +1597,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://maasrank.com/models/llama-3.3-nemotron-super-49b-v1.5.html</loc>
-    <lastmod>2026-12-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://maasrank.com/models/mistral-small.html</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
@@ -1784,12 +1766,6 @@
   </url>
   <url>
     <loc>https://maasrank.com/models/olmo-3.1-32b-instruct.html</loc>
-    <lastmod>2026-12-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://maasrank.com/models/llama-3.3-nemotron-super-49b-v1.html</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>

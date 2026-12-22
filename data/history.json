@@ -12291,15 +12291,6 @@
           "priceOut": null
         },
         {
-          "id": "muse-spark",
-          "name": "Muse Spark",
-          "elo": 1481,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null
-        },
-        {
           "id": "gemini-3.1-pro",
           "name": "Gemini 3.1 Pro",
           "elo": 1480,
@@ -12307,15 +12298,6 @@
           "bench": null,
           "priceIn": 2.0,
           "priceOut": 12.0
-        },
-        {
-          "id": "gemini-3.1-pro-preview",
-          "name": "Gemini 3.1 pro preview",
-          "elo": 1480,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null
         },
         {
           "id": "gemini-2.5-pro",
@@ -14037,15 +14019,6 @@
           "priceOut": null
         },
         {
-          "id": "llama-3.3-nemotron-super-49b-v1.5",
-          "name": "Llama 3.3 nemotron super 49b v1.5",
-          "elo": 1338,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null
-        },
-        {
           "id": "step-1o-turbo",
           "name": "Step 1o turbo",
           "elo": 1336,
@@ -14283,15 +14256,6 @@
           "id": "olmo-3-32b-think",
           "name": "Olmo 3 32b Think",
           "elo": 1309,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null
-        },
-        {
-          "id": "llama-3.3-nemotron-super-49b-v1",
-          "name": "Llama 3.3 nemotron super 49b v1",
-          "elo": 1308,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -16121,15 +16085,6 @@
           "priceOut": null
         },
         {
-          "id": "muse-spark",
-          "name": "Muse Spark",
-          "elo": 1481,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null
-        },
-        {
           "id": "qwen3.8-max",
           "name": "Qwen3.8-Max",
           "elo": 1480,
@@ -16146,15 +16101,6 @@
           "bench": null,
           "priceIn": 2.0,
           "priceOut": 12.0
-        },
-        {
-          "id": "gemini-3.1-pro-preview",
-          "name": "Gemini 3.1 pro preview",
-          "elo": 1480,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null
         },
         {
           "id": "gemini-2.5-pro",
@@ -17876,15 +17822,6 @@
           "priceOut": null
         },
         {
-          "id": "llama-3.3-nemotron-super-49b-v1.5",
-          "name": "Llama 3.3 nemotron super 49b v1.5",
-          "elo": 1338,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null
-        },
-        {
           "id": "step-1o-turbo",
           "name": "Step 1o turbo",
           "elo": 1336,
@@ -18122,15 +18059,6 @@
           "id": "olmo-3-32b-think",
           "name": "Olmo 3 32b Think",
           "elo": 1309,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null
-        },
-        {
-          "id": "llama-3.3-nemotron-super-49b-v1",
-          "name": "Llama 3.3 nemotron super 49b v1",
-          "elo": 1308,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -19969,15 +19897,6 @@
           "priceOut": null
         },
         {
-          "id": "muse-spark",
-          "name": "Muse Spark",
-          "elo": 1481,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null
-        },
-        {
           "id": "gemini-3.1-pro",
           "name": "Gemini 3.1 Pro",
           "elo": 1480,
@@ -19985,15 +19904,6 @@
           "bench": null,
           "priceIn": 2.0,
           "priceOut": 12.0
-        },
-        {
-          "id": "gemini-3.1-pro-preview",
-          "name": "Gemini 3.1 pro preview",
-          "elo": 1480,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null
         },
         {
           "id": "gemini-2.5-pro",
@@ -21715,15 +21625,6 @@
           "priceOut": null
         },
         {
-          "id": "llama-3.3-nemotron-super-49b-v1.5",
-          "name": "Llama 3.3 nemotron super 49b v1.5",
-          "elo": 1338,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null
-        },
-        {
           "id": "step-1o-turbo",
           "name": "Step 1o turbo",
           "elo": 1336,
@@ -21961,15 +21862,6 @@
           "id": "olmo-3-32b-think",
           "name": "Olmo 3 32b Think",
           "elo": 1309,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null
-        },
-        {
-          "id": "llama-3.3-nemotron-super-49b-v1",
-          "name": "Llama 3.3 nemotron super 49b v1",
-          "elo": 1308,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -23808,15 +23700,6 @@
           "priceOut": null
         },
         {
-          "id": "muse-spark",
-          "name": "Muse Spark",
-          "elo": 1481,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null
-        },
-        {
           "id": "gemini-3.1-pro",
           "name": "Gemini 3.1 Pro",
           "elo": 1481,
@@ -23824,15 +23707,6 @@
           "bench": null,
           "priceIn": 2.0,
           "priceOut": 12.0
-        },
-        {
-          "id": "gemini-3.1-pro-preview",
-          "name": "Gemini 3.1 pro preview",
-          "elo": 1480,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null
         },
         {
           "id": "gemini-2.5-pro",
@@ -25554,15 +25428,6 @@
           "priceOut": null
         },
         {
-          "id": "llama-3.3-nemotron-super-49b-v1.5",
-          "name": "Llama 3.3 nemotron super 49b v1.5",
-          "elo": 1338,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null
-        },
-        {
           "id": "step-1o-turbo",
           "name": "Step 1o turbo",
           "elo": 1336,
@@ -25800,15 +25665,6 @@
           "id": "olmo-3-32b-think",
           "name": "Olmo 3 32b Think",
           "elo": 1309,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null
-        },
-        {
-          "id": "llama-3.3-nemotron-super-49b-v1",
-          "name": "Llama 3.3 nemotron super 49b v1",
-          "elo": 1308,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -27647,15 +27503,6 @@
           "priceOut": null
         },
         {
-          "id": "muse-spark",
-          "name": "Muse Spark",
-          "elo": 1481,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null
-        },
-        {
           "id": "gemini-3.1-pro",
           "name": "Gemini 3.1 Pro",
           "elo": 1480,
@@ -27663,15 +27510,6 @@
           "bench": null,
           "priceIn": 2.0,
           "priceOut": 12.0
-        },
-        {
-          "id": "gemini-3.1-pro-preview",
-          "name": "Gemini 3.1 pro preview",
-          "elo": 1480,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null
         },
         {
           "id": "gemini-2.5-pro",
@@ -29393,15 +29231,6 @@
           "priceOut": null
         },
         {
-          "id": "llama-3.3-nemotron-super-49b-v1.5",
-          "name": "Llama 3.3 nemotron super 49b v1.5",
-          "elo": 1338,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null
-        },
-        {
           "id": "step-1o-turbo",
           "name": "Step 1o turbo",
           "elo": 1336,
@@ -29639,15 +29468,6 @@
           "id": "olmo-3-32b-think",
           "name": "Olmo 3 32b Think",
           "elo": 1309,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null
-        },
-        {
-          "id": "llama-3.3-nemotron-super-49b-v1",
-          "name": "Llama 3.3 nemotron super 49b v1",
-          "elo": 1308,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -31486,15 +31306,6 @@
           "priceOut": null
         },
         {
-          "id": "muse-spark",
-          "name": "Muse Spark",
-          "elo": 1481,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null
-        },
-        {
           "id": "gemini-3.1-pro",
           "name": "Gemini 3.1 Pro",
           "elo": 1480,
@@ -31502,15 +31313,6 @@
           "bench": null,
           "priceIn": 2.0,
           "priceOut": 12.0
-        },
-        {
-          "id": "gemini-3.1-pro-preview",
-          "name": "Gemini 3.1 pro preview",
-          "elo": 1480,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null
         },
         {
           "id": "gemini-2.5-pro",
@@ -33232,15 +33034,6 @@
           "priceOut": null
         },
         {
-          "id": "llama-3.3-nemotron-super-49b-v1.5",
-          "name": "Llama 3.3 nemotron super 49b v1.5",
-          "elo": 1338,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null
-        },
-        {
           "id": "step-1o-turbo",
           "name": "Step 1o turbo",
           "elo": 1336,
@@ -33478,15 +33271,6 @@
           "id": "olmo-3-32b-think",
           "name": "Olmo 3 32b Think",
           "elo": 1309,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null
-        },
-        {
-          "id": "llama-3.3-nemotron-super-49b-v1",
-          "name": "Llama 3.3 nemotron super 49b v1",
-          "elo": 1308,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -35325,15 +35109,6 @@
           "priceOut": null
         },
         {
-          "id": "muse-spark",
-          "name": "Muse Spark",
-          "elo": 1481,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null
-        },
-        {
           "id": "gemini-3.1-pro",
           "name": "Gemini 3.1 Pro",
           "elo": 1480,
@@ -35341,15 +35116,6 @@
           "bench": null,
           "priceIn": 2.0,
           "priceOut": 12.0
-        },
-        {
-          "id": "gemini-3.1-pro-preview",
-          "name": "Gemini 3.1 pro preview",
-          "elo": 1480,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null
         },
         {
           "id": "gemini-2.5-pro",
@@ -37062,15 +36828,6 @@
           "priceOut": null
         },
         {
-          "id": "llama-3.3-nemotron-super-49b-v1.5",
-          "name": "Llama 3.3 nemotron super 49b v1.5",
-          "elo": 1338,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null
-        },
-        {
           "id": "o3-mini",
           "name": "O3 Mini",
           "elo": 1337,
@@ -37308,15 +37065,6 @@
           "id": "olmo-3-32b-think",
           "name": "Olmo 3 32b Think",
           "elo": 1309,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null
-        },
-        {
-          "id": "llama-3.3-nemotron-super-49b-v1",
-          "name": "Llama 3.3 nemotron super 49b v1",
-          "elo": 1308,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -39164,15 +38912,6 @@
           "priceOut": null
         },
         {
-          "id": "muse-spark",
-          "name": "Muse Spark",
-          "elo": 1481,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null
-        },
-        {
           "id": "gemini-3.1-pro",
           "name": "Gemini 3.1 Pro",
           "elo": 1480,
@@ -39180,15 +38919,6 @@
           "bench": null,
           "priceIn": 2.0,
           "priceOut": 12.0
-        },
-        {
-          "id": "gemini 3.1 pro preview",
-          "name": "Gemini 3.1 pro preview",
-          "elo": 1480,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null
         },
         {
           "id": "gemini-2.5-pro",
@@ -40919,15 +40649,6 @@
           "priceOut": null
         },
         {
-          "id": "llama 3.3 nemotron super 49b v1.5",
-          "name": "Llama 3.3 nemotron super 49b v1.5",
-          "elo": 1338,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null
-        },
-        {
           "id": "o3-mini",
           "name": "O3 Mini",
           "elo": 1337,
@@ -41165,15 +40886,6 @@
           "id": "olmo-3-32b-think",
           "name": "Olmo 3 32b Think",
           "elo": 1309,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null
-        },
-        {
-          "id": "llama 3.3 nemotron super 49b v1",
-          "name": "Llama 3.3 nemotron super 49b v1",
-          "elo": 1308,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -42958,15 +42670,6 @@
           "priceOut": null
         },
         {
-          "id": "muse-spark",
-          "name": "Muse Spark",
-          "elo": 1492,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null
-        },
-        {
           "id": "claude-opus-4-7",
           "name": "Claude Opus 4.7",
           "elo": 1490,
@@ -43037,15 +42740,6 @@
           "bench": null,
           "priceIn": 2.0,
           "priceOut": 12.0
-        },
-        {
-          "id": "gemini 3.1 pro preview",
-          "name": "Gemini 3.1 pro preview",
-          "elo": 1480,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null
         },
         {
           "id": "muse-spark-1.1",
@@ -44839,15 +44533,6 @@
           "priceOut": null
         },
         {
-          "id": "llama 3.3 nemotron super 49b v1.5",
-          "name": "Llama 3.3 nemotron super 49b v1.5",
-          "elo": 1338,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null
-        },
-        {
           "id": "o3",
           "name": "O3",
           "elo": 1337,
@@ -45085,15 +44770,6 @@
           "id": "olmo-3.1-32b-instruct",
           "name": "Olmo 3.1 32b Instruct",
           "elo": 1311,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null
-        },
-        {
-          "id": "llama 3.3 nemotron super 49b v1",
-          "name": "Llama 3.3 nemotron super 49b v1",
-          "elo": 1308,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -46869,18 +46545,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "muse-spark",
-          "name": "Muse Spark",
-          "elo": 1492,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "claude-opus-4-7",
           "name": "Claude Opus 4.7",
           "elo": 1490,
@@ -46972,18 +46636,6 @@
           "bench": null,
           "priceIn": 2.0,
           "priceOut": 12.0,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "gemini 3.1 pro preview",
-          "name": "Gemini 3.1 pro preview",
-          "elo": 1480,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
           "priceCurrency": null,
           "priceSource": null,
           "priceCacheHit": null
@@ -49377,18 +49029,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "llama 3.3 nemotron super 49b v1.5",
-          "name": "Llama 3.3 nemotron super 49b v1.5",
-          "elo": 1338,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "o3",
           "name": "O3",
           "elo": 1337,
@@ -49704,18 +49344,6 @@
           "id": "olmo-3.1-32b-instruct",
           "name": "Olmo 3.1 32b Instruct",
           "elo": 1311,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "llama 3.3 nemotron super 49b v1",
-          "name": "Llama 3.3 nemotron super 49b v1",
-          "elo": 1308,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -52034,18 +51662,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "muse-spark",
-          "name": "Muse Spark",
-          "elo": 1492,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "claude-opus-4-7",
           "name": "Claude Opus 4.7",
           "elo": 1490,
@@ -52137,18 +51753,6 @@
           "bench": null,
           "priceIn": 2.0,
           "priceOut": 12.0,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "gemini 3.1 pro preview",
-          "name": "Gemini 3.1 pro preview",
-          "elo": 1480,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
           "priceCurrency": null,
           "priceSource": null,
           "priceCacheHit": null
@@ -54542,18 +54146,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "llama 3.3 nemotron super 49b v1.5",
-          "name": "Llama 3.3 nemotron super 49b v1.5",
-          "elo": 1338,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "o3",
           "name": "O3",
           "elo": 1337,
@@ -54869,18 +54461,6 @@
           "id": "olmo-3.1-32b-instruct",
           "name": "Olmo 3.1 32b Instruct",
           "elo": 1311,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "llama 3.3 nemotron super 49b v1",
-          "name": "Llama 3.3 nemotron super 49b v1",
-          "elo": 1308,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -57187,18 +56767,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "muse-spark",
-          "name": "Muse Spark",
-          "elo": 1493,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "claude-fable-5",
           "name": "Claude Fable 5",
           "elo": 1492,
@@ -57314,18 +56882,6 @@
           "bench": null,
           "priceIn": 2.0,
           "priceOut": 12.0,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "gemini 3.1 pro preview",
-          "name": "Gemini 3.1 pro preview",
-          "elo": 1480,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
           "priceCurrency": null,
           "priceSource": null,
           "priceCacheHit": null
@@ -59719,18 +59275,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "llama 3.3 nemotron super 49b v1.5",
-          "name": "Llama 3.3 nemotron super 49b v1.5",
-          "elo": 1338,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "o3",
           "name": "O3",
           "elo": 1337,
@@ -60046,18 +59590,6 @@
           "id": "olmo-3.1-32b-instruct",
           "name": "Olmo 3.1 32b Instruct",
           "elo": 1311,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "llama 3.3 nemotron super 49b v1",
-          "name": "Llama 3.3 nemotron super 49b v1",
-          "elo": 1308,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -62364,18 +61896,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "muse-spark",
-          "name": "Muse Spark",
-          "elo": 1494,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "mimo-v2.6-pro",
           "name": "MiMo V2.6 Pro",
           "elo": 1493,
@@ -62491,18 +62011,6 @@
           "bench": null,
           "priceIn": 2.0,
           "priceOut": 12.0,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "gemini 3.1 pro preview",
-          "name": "Gemini 3.1 pro preview",
-          "elo": 1480,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
           "priceCurrency": null,
           "priceSource": null,
           "priceCacheHit": null
@@ -64944,18 +64452,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "llama 3.3 nemotron super 49b v1.5",
-          "name": "Llama 3.3 nemotron super 49b v1.5",
-          "elo": 1338,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "o3",
           "name": "O3",
           "elo": 1337,
@@ -65271,18 +64767,6 @@
           "id": "olmo-3.1-32b-instruct",
           "name": "Olmo 3.1 32b Instruct",
           "elo": 1311,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "llama 3.3 nemotron super 49b v1",
-          "name": "Llama 3.3 nemotron super 49b v1",
-          "elo": 1308,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -67589,18 +67073,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "muse-spark",
-          "name": "Muse Spark",
-          "elo": 1494,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "mimo-v2.6-pro",
           "name": "MiMo V2.6 Pro",
           "elo": 1493,
@@ -67716,18 +67188,6 @@
           "bench": null,
           "priceIn": 2.0,
           "priceOut": 12.0,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "gemini 3.1 pro preview",
-          "name": "Gemini 3.1 pro preview",
-          "elo": 1480,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
           "priceCurrency": null,
           "priceSource": null,
           "priceCacheHit": null
@@ -70169,18 +69629,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "llama 3.3 nemotron super 49b v1.5",
-          "name": "Llama 3.3 nemotron super 49b v1.5",
-          "elo": 1338,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "o3",
           "name": "O3",
           "elo": 1337,
@@ -70496,18 +69944,6 @@
           "id": "olmo-3.1-32b-instruct",
           "name": "Olmo 3.1 32b Instruct",
           "elo": 1311,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "llama 3.3 nemotron super 49b v1",
-          "name": "Llama 3.3 nemotron super 49b v1",
-          "elo": 1308,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -72814,18 +72250,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "muse-spark",
-          "name": "Muse Spark",
-          "elo": 1494,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "mimo-v2.6-pro",
           "name": "MiMo V2.6 Pro",
           "elo": 1493,
@@ -72941,18 +72365,6 @@
           "bench": null,
           "priceIn": 2.0,
           "priceOut": 12.0,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "gemini 3.1 pro preview",
-          "name": "Gemini 3.1 pro preview",
-          "elo": 1480,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
           "priceCurrency": null,
           "priceSource": null,
           "priceCacheHit": null
@@ -75394,18 +74806,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "llama 3.3 nemotron super 49b v1.5",
-          "name": "Llama 3.3 nemotron super 49b v1.5",
-          "elo": 1338,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "o3",
           "name": "O3",
           "elo": 1337,
@@ -75721,18 +75121,6 @@
           "id": "olmo-3.1-32b-instruct",
           "name": "Olmo 3.1 32b Instruct",
           "elo": 1311,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "llama 3.3 nemotron super 49b v1",
-          "name": "Llama 3.3 nemotron super 49b v1",
-          "elo": 1308,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -78039,18 +77427,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "muse-spark",
-          "name": "Muse Spark",
-          "elo": 1493,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "mimo-v2.6-pro",
           "name": "MiMo V2.6 Pro",
           "elo": 1493,
@@ -78166,18 +77542,6 @@
           "bench": null,
           "priceIn": 2.0,
           "priceOut": 12.0,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "gemini 3.1 pro preview",
-          "name": "Gemini 3.1 pro preview",
-          "elo": 1480,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
           "priceCurrency": null,
           "priceSource": null,
           "priceCacheHit": null
@@ -80631,18 +79995,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "llama 3.3 nemotron super 49b v1.5",
-          "name": "Llama 3.3 nemotron super 49b v1.5",
-          "elo": 1338,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "o3",
           "name": "O3",
           "elo": 1337,
@@ -80958,18 +80310,6 @@
           "id": "olmo-3.1-32b-instruct",
           "name": "Olmo 3.1 32b Instruct",
           "elo": 1311,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "llama 3.3 nemotron super 49b v1",
-          "name": "Llama 3.3 nemotron super 49b v1",
-          "elo": 1308,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -83276,18 +82616,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "muse-spark",
-          "name": "Muse Spark",
-          "elo": 1493,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "mimo-v2.6-pro",
           "name": "MiMo V2.6 Pro",
           "elo": 1493,
@@ -83403,18 +82731,6 @@
           "bench": null,
           "priceIn": 2.0,
           "priceOut": 12.0,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "gemini 3.1 pro preview",
-          "name": "Gemini 3.1 pro preview",
-          "elo": 1480,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
           "priceCurrency": null,
           "priceSource": null,
           "priceCacheHit": null
@@ -85868,18 +85184,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "llama 3.3 nemotron super 49b v1.5",
-          "name": "Llama 3.3 nemotron super 49b v1.5",
-          "elo": 1338,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "o3",
           "name": "O3",
           "elo": 1337,
@@ -86195,18 +85499,6 @@
           "id": "olmo-3.1-32b-instruct",
           "name": "Olmo 3.1 32b Instruct",
           "elo": 1311,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "llama 3.3 nemotron super 49b v1",
-          "name": "Llama 3.3 nemotron super 49b v1",
-          "elo": 1308,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -88513,18 +87805,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "muse-spark",
-          "name": "Muse Spark",
-          "elo": 1493,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "mimo-v2.6-pro",
           "name": "MiMo V2.6 Pro",
           "elo": 1493,
@@ -88640,18 +87920,6 @@
           "bench": null,
           "priceIn": 2.0,
           "priceOut": 12.0,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "gemini 3.1 pro preview",
-          "name": "Gemini 3.1 pro preview",
-          "elo": 1480,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
           "priceCurrency": null,
           "priceSource": null,
           "priceCacheHit": null
@@ -91105,18 +90373,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "llama 3.3 nemotron super 49b v1.5",
-          "name": "Llama 3.3 nemotron super 49b v1.5",
-          "elo": 1338,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "o3",
           "name": "O3",
           "elo": 1337,
@@ -91432,18 +90688,6 @@
           "id": "olmo-3.1-32b-instruct",
           "name": "Olmo 3.1 32b Instruct",
           "elo": 1311,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "llama 3.3 nemotron super 49b v1",
-          "name": "Llama 3.3 nemotron super 49b v1",
-          "elo": 1308,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -93750,18 +92994,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "muse-spark",
-          "name": "Muse Spark",
-          "elo": 1493,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "mimo-v2.6-pro",
           "name": "MiMo V2.6 Pro",
           "elo": 1493,
@@ -93877,18 +93109,6 @@
           "bench": null,
           "priceIn": 2.0,
           "priceOut": 12.0,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "gemini 3.1 pro preview",
-          "name": "Gemini 3.1 pro preview",
-          "elo": 1480,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
           "priceCurrency": null,
           "priceSource": null,
           "priceCacheHit": null
@@ -96342,18 +95562,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "llama 3.3 nemotron super 49b v1.5",
-          "name": "Llama 3.3 nemotron super 49b v1.5",
-          "elo": 1338,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "o3",
           "name": "O3",
           "elo": 1337,
@@ -96669,18 +95877,6 @@
           "id": "olmo-3.1-32b-instruct",
           "name": "Olmo 3.1 32b Instruct",
           "elo": 1311,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "llama 3.3 nemotron super 49b v1",
-          "name": "Llama 3.3 nemotron super 49b v1",
-          "elo": 1308,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -98987,18 +98183,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "muse-spark",
-          "name": "Muse Spark",
-          "elo": 1493,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "mimo-v2.6-pro",
           "name": "MiMo V2.6 Pro",
           "elo": 1493,
@@ -99114,18 +98298,6 @@
           "bench": null,
           "priceIn": 2.0,
           "priceOut": 12.0,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "gemini 3.1 pro preview",
-          "name": "Gemini 3.1 pro preview",
-          "elo": 1480,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
           "priceCurrency": null,
           "priceSource": null,
           "priceCacheHit": null
@@ -101579,18 +100751,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "llama 3.3 nemotron super 49b v1.5",
-          "name": "Llama 3.3 nemotron super 49b v1.5",
-          "elo": 1338,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "o3",
           "name": "O3",
           "elo": 1337,
@@ -101906,18 +101066,6 @@
           "id": "olmo-3.1-32b-instruct",
           "name": "Olmo 3.1 32b Instruct",
           "elo": 1311,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "llama 3.3 nemotron super 49b v1",
-          "name": "Llama 3.3 nemotron super 49b v1",
-          "elo": 1308,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -104224,18 +103372,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "muse-spark",
-          "name": "Muse Spark",
-          "elo": 1493,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "mimo-v2.6-pro",
           "name": "MiMo V2.6 Pro",
           "elo": 1493,
@@ -104351,18 +103487,6 @@
           "bench": null,
           "priceIn": 2.0,
           "priceOut": 12.0,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "gemini 3.1 pro preview",
-          "name": "Gemini 3.1 pro preview",
-          "elo": 1480,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
           "priceCurrency": null,
           "priceSource": null,
           "priceCacheHit": null
@@ -106816,18 +105940,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "llama 3.3 nemotron super 49b v1.5",
-          "name": "Llama 3.3 nemotron super 49b v1.5",
-          "elo": 1338,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "o3",
           "name": "O3",
           "elo": 1337,
@@ -107143,18 +106255,6 @@
           "id": "olmo-3.1-32b-instruct",
           "name": "Olmo 3.1 32b Instruct",
           "elo": 1311,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "llama 3.3 nemotron super 49b v1",
-          "name": "Llama 3.3 nemotron super 49b v1",
-          "elo": 1308,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -109461,18 +108561,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "muse-spark",
-          "name": "Muse Spark",
-          "elo": 1493,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "mimo-v2.6-pro",
           "name": "MiMo V2.6 Pro",
           "elo": 1493,
@@ -109588,18 +108676,6 @@
           "bench": null,
           "priceIn": 2.0,
           "priceOut": 12.0,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "gemini 3.1 pro preview",
-          "name": "Gemini 3.1 pro preview",
-          "elo": 1480,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
           "priceCurrency": null,
           "priceSource": null,
           "priceCacheHit": null
@@ -112053,18 +111129,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "llama 3.3 nemotron super 49b v1.5",
-          "name": "Llama 3.3 nemotron super 49b v1.5",
-          "elo": 1338,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "o3",
           "name": "O3",
           "elo": 1337,
@@ -112380,18 +111444,6 @@
           "id": "olmo-3.1-32b-instruct",
           "name": "Olmo 3.1 32b Instruct",
           "elo": 1311,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "llama 3.3 nemotron super 49b v1",
-          "name": "Llama 3.3 nemotron super 49b v1",
-          "elo": 1308,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -114698,18 +113750,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "muse-spark",
-          "name": "Muse Spark",
-          "elo": 1493,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "mimo-v2.6-pro",
           "name": "MiMo V2.6 Pro",
           "elo": 1493,
@@ -114825,18 +113865,6 @@
           "bench": null,
           "priceIn": 2.0,
           "priceOut": 12.0,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "gemini 3.1 pro preview",
-          "name": "Gemini 3.1 pro preview",
-          "elo": 1480,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
           "priceCurrency": null,
           "priceSource": null,
           "priceCacheHit": null
@@ -117290,18 +116318,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "llama 3.3 nemotron super 49b v1.5",
-          "name": "Llama 3.3 nemotron super 49b v1.5",
-          "elo": 1338,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "o3",
           "name": "O3",
           "elo": 1337,
@@ -117617,18 +116633,6 @@
           "id": "olmo-3.1-32b-instruct",
           "name": "Olmo 3.1 32b Instruct",
           "elo": 1311,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "llama 3.3 nemotron super 49b v1",
-          "name": "Llama 3.3 nemotron super 49b v1",
-          "elo": 1308,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -119935,18 +118939,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "muse-spark",
-          "name": "Muse Spark",
-          "elo": 1493,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "mimo-v2.6-pro",
           "name": "MiMo V2.6 Pro",
           "elo": 1493,
@@ -120062,18 +119054,6 @@
           "bench": null,
           "priceIn": 2.0,
           "priceOut": 12.0,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "gemini 3.1 pro preview",
-          "name": "Gemini 3.1 pro preview",
-          "elo": 1480,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
           "priceCurrency": null,
           "priceSource": null,
           "priceCacheHit": null
@@ -122527,18 +121507,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "llama 3.3 nemotron super 49b v1.5",
-          "name": "Llama 3.3 nemotron super 49b v1.5",
-          "elo": 1338,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "o3",
           "name": "O3",
           "elo": 1337,
@@ -122854,18 +121822,6 @@
           "id": "olmo-3.1-32b-instruct",
           "name": "Olmo 3.1 32b Instruct",
           "elo": 1311,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "llama 3.3 nemotron super 49b v1",
-          "name": "Llama 3.3 nemotron super 49b v1",
-          "elo": 1308,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -125172,18 +124128,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "muse-spark",
-          "name": "Muse Spark",
-          "elo": 1493,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "mimo-v2.6-pro",
           "name": "MiMo V2.6 Pro",
           "elo": 1493,
@@ -125299,18 +124243,6 @@
           "bench": null,
           "priceIn": 2.0,
           "priceOut": 12.0,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "gemini 3.1 pro preview",
-          "name": "Gemini 3.1 pro preview",
-          "elo": 1480,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
           "priceCurrency": null,
           "priceSource": null,
           "priceCacheHit": null
@@ -127764,18 +126696,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "llama 3.3 nemotron super 49b v1.5",
-          "name": "Llama 3.3 nemotron super 49b v1.5",
-          "elo": 1338,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "o3",
           "name": "O3",
           "elo": 1337,
@@ -128091,18 +127011,6 @@
           "id": "olmo-3.1-32b-instruct",
           "name": "Olmo 3.1 32b Instruct",
           "elo": 1311,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "llama 3.3 nemotron super 49b v1",
-          "name": "Llama 3.3 nemotron super 49b v1",
-          "elo": 1308,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -130409,18 +129317,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "muse-spark",
-          "name": "Muse Spark",
-          "elo": 1493,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "mimo-v2.6-pro",
           "name": "MiMo V2.6 Pro",
           "elo": 1493,
@@ -130536,18 +129432,6 @@
           "bench": null,
           "priceIn": 2.0,
           "priceOut": 12.0,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "gemini 3.1 pro preview",
-          "name": "Gemini 3.1 pro preview",
-          "elo": 1480,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
           "priceCurrency": null,
           "priceSource": null,
           "priceCacheHit": null
@@ -133001,18 +131885,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "llama 3.3 nemotron super 49b v1.5",
-          "name": "Llama 3.3 nemotron super 49b v1.5",
-          "elo": 1338,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "o3",
           "name": "O3",
           "elo": 1337,
@@ -133328,18 +132200,6 @@
           "id": "olmo-3.1-32b-instruct",
           "name": "Olmo 3.1 32b Instruct",
           "elo": 1311,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "llama 3.3 nemotron super 49b v1",
-          "name": "Llama 3.3 nemotron super 49b v1",
-          "elo": 1308,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -135646,18 +134506,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "muse-spark",
-          "name": "Muse Spark",
-          "elo": 1493,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "mimo-v2.6-pro",
           "name": "MiMo V2.6 Pro",
           "elo": 1493,
@@ -135773,18 +134621,6 @@
           "bench": null,
           "priceIn": 2.0,
           "priceOut": 12.0,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "gemini 3.1 pro preview",
-          "name": "Gemini 3.1 pro preview",
-          "elo": 1480,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
           "priceCurrency": null,
           "priceSource": null,
           "priceCacheHit": null
@@ -138238,18 +137074,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "llama 3.3 nemotron super 49b v1.5",
-          "name": "Llama 3.3 nemotron super 49b v1.5",
-          "elo": 1338,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "o3",
           "name": "O3",
           "elo": 1337,
@@ -138565,18 +137389,6 @@
           "id": "olmo-3.1-32b-instruct",
           "name": "Olmo 3.1 32b Instruct",
           "elo": 1311,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "llama 3.3 nemotron super 49b v1",
-          "name": "Llama 3.3 nemotron super 49b v1",
-          "elo": 1308,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -140883,18 +139695,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "muse-spark",
-          "name": "Muse Spark",
-          "elo": 1493,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "mimo-v2.6-pro",
           "name": "MiMo V2.6 Pro",
           "elo": 1493,
@@ -141010,18 +139810,6 @@
           "bench": null,
           "priceIn": 2.0,
           "priceOut": 12.0,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "gemini 3.1 pro preview",
-          "name": "Gemini 3.1 pro preview",
-          "elo": 1480,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
           "priceCurrency": null,
           "priceSource": null,
           "priceCacheHit": null
@@ -143475,18 +142263,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "llama 3.3 nemotron super 49b v1.5",
-          "name": "Llama 3.3 nemotron super 49b v1.5",
-          "elo": 1338,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "o3",
           "name": "O3",
           "elo": 1337,
@@ -143802,18 +142578,6 @@
           "id": "olmo-3.1-32b-instruct",
           "name": "Olmo 3.1 32b Instruct",
           "elo": 1311,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "llama 3.3 nemotron super 49b v1",
-          "name": "Llama 3.3 nemotron super 49b v1",
-          "elo": 1308,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -146120,18 +144884,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "muse-spark",
-          "name": "Muse Spark",
-          "elo": 1493,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "mimo-v2.6-pro",
           "name": "MiMo V2.6 Pro",
           "elo": 1493,
@@ -146247,18 +144999,6 @@
           "bench": null,
           "priceIn": 2.0,
           "priceOut": 12.0,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "gemini 3.1 pro preview",
-          "name": "Gemini 3.1 pro preview",
-          "elo": 1480,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
           "priceCurrency": null,
           "priceSource": null,
           "priceCacheHit": null
@@ -148712,18 +147452,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "llama 3.3 nemotron super 49b v1.5",
-          "name": "Llama 3.3 nemotron super 49b v1.5",
-          "elo": 1338,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "o3",
           "name": "O3",
           "elo": 1337,
@@ -149039,18 +147767,6 @@
           "id": "olmo-3.1-32b-instruct",
           "name": "Olmo 3.1 32b Instruct",
           "elo": 1311,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "llama 3.3 nemotron super 49b v1",
-          "name": "Llama 3.3 nemotron super 49b v1",
-          "elo": 1308,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -151357,18 +150073,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "muse-spark",
-          "name": "Muse Spark",
-          "elo": 1493,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "mimo-v2.6-pro",
           "name": "MiMo V2.6 Pro",
           "elo": 1493,
@@ -151484,18 +150188,6 @@
           "bench": null,
           "priceIn": 2.0,
           "priceOut": 12.0,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "gemini 3.1 pro preview",
-          "name": "Gemini 3.1 pro preview",
-          "elo": 1480,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
           "priceCurrency": null,
           "priceSource": null,
           "priceCacheHit": null
@@ -153949,18 +152641,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "llama 3.3 nemotron super 49b v1.5",
-          "name": "Llama 3.3 nemotron super 49b v1.5",
-          "elo": 1338,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "o3",
           "name": "O3",
           "elo": 1337,
@@ -154276,18 +152956,6 @@
           "id": "olmo-3.1-32b-instruct",
           "name": "Olmo 3.1 32b Instruct",
           "elo": 1311,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "llama 3.3 nemotron super 49b v1",
-          "name": "Llama 3.3 nemotron super 49b v1",
-          "elo": 1308,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -156594,18 +155262,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "muse-spark",
-          "name": "Muse Spark",
-          "elo": 1493,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "mimo-v2.6-pro",
           "name": "MiMo V2.6 Pro",
           "elo": 1493,
@@ -156721,18 +155377,6 @@
           "bench": null,
           "priceIn": 2.0,
           "priceOut": 12.0,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "gemini 3.1 pro preview",
-          "name": "Gemini 3.1 pro preview",
-          "elo": 1480,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
           "priceCurrency": null,
           "priceSource": null,
           "priceCacheHit": null
@@ -159186,18 +157830,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "llama 3.3 nemotron super 49b v1.5",
-          "name": "Llama 3.3 nemotron super 49b v1.5",
-          "elo": 1338,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "o3",
           "name": "O3",
           "elo": 1337,
@@ -159513,18 +158145,6 @@
           "id": "olmo-3.1-32b-instruct",
           "name": "Olmo 3.1 32b Instruct",
           "elo": 1311,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "llama 3.3 nemotron super 49b v1",
-          "name": "Llama 3.3 nemotron super 49b v1",
-          "elo": 1308,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -161831,18 +160451,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "muse-spark",
-          "name": "Muse Spark",
-          "elo": 1493,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "mimo-v2.6-pro",
           "name": "MiMo V2.6 Pro",
           "elo": 1493,
@@ -161958,18 +160566,6 @@
           "bench": null,
           "priceIn": 2.0,
           "priceOut": 12.0,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "gemini 3.1 pro preview",
-          "name": "Gemini 3.1 pro preview",
-          "elo": 1480,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
           "priceCurrency": null,
           "priceSource": null,
           "priceCacheHit": null
@@ -164423,18 +163019,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "llama 3.3 nemotron super 49b v1.5",
-          "name": "Llama 3.3 nemotron super 49b v1.5",
-          "elo": 1338,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "o3",
           "name": "O3",
           "elo": 1337,
@@ -164750,18 +163334,6 @@
           "id": "olmo-3.1-32b-instruct",
           "name": "Olmo 3.1 32b Instruct",
           "elo": 1311,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "llama 3.3 nemotron super 49b v1",
-          "name": "Llama 3.3 nemotron super 49b v1",
-          "elo": 1308,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -167068,18 +165640,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "muse-spark",
-          "name": "Muse Spark",
-          "elo": 1493,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "mimo-v2.6-pro",
           "name": "MiMo V2.6 Pro",
           "elo": 1493,
@@ -167195,18 +165755,6 @@
           "bench": null,
           "priceIn": 2.0,
           "priceOut": 12.0,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "gemini 3.1 pro preview",
-          "name": "Gemini 3.1 pro preview",
-          "elo": 1480,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
           "priceCurrency": null,
           "priceSource": null,
           "priceCacheHit": null
@@ -169660,18 +168208,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "llama 3.3 nemotron super 49b v1.5",
-          "name": "Llama 3.3 nemotron super 49b v1.5",
-          "elo": 1338,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "o3",
           "name": "O3",
           "elo": 1337,
@@ -169987,18 +168523,6 @@
           "id": "olmo-3.1-32b-instruct",
           "name": "Olmo 3.1 32b Instruct",
           "elo": 1311,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "llama 3.3 nemotron super 49b v1",
-          "name": "Llama 3.3 nemotron super 49b v1",
-          "elo": 1308,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -172305,18 +170829,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "muse-spark",
-          "name": "Muse Spark",
-          "elo": 1493,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "mimo-v2.6-pro",
           "name": "MiMo V2.6 Pro",
           "elo": 1493,
@@ -172432,18 +170944,6 @@
           "bench": null,
           "priceIn": 2.0,
           "priceOut": 12.0,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "gemini 3.1 pro preview",
-          "name": "Gemini 3.1 pro preview",
-          "elo": 1480,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
           "priceCurrency": null,
           "priceSource": null,
           "priceCacheHit": null
@@ -174897,18 +173397,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "llama 3.3 nemotron super 49b v1.5",
-          "name": "Llama 3.3 nemotron super 49b v1.5",
-          "elo": 1338,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "o3",
           "name": "O3",
           "elo": 1337,
@@ -175224,18 +173712,6 @@
           "id": "olmo-3.1-32b-instruct",
           "name": "Olmo 3.1 32b Instruct",
           "elo": 1311,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "llama 3.3 nemotron super 49b v1",
-          "name": "Llama 3.3 nemotron super 49b v1",
-          "elo": 1308,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -177542,18 +176018,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "muse-spark",
-          "name": "Muse Spark",
-          "elo": 1493,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "mimo-v2.6-pro",
           "name": "MiMo V2.6 Pro",
           "elo": 1493,
@@ -177669,18 +176133,6 @@
           "bench": null,
           "priceIn": 2.0,
           "priceOut": 12.0,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "gemini 3.1 pro preview",
-          "name": "Gemini 3.1 pro preview",
-          "elo": 1480,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
           "priceCurrency": null,
           "priceSource": null,
           "priceCacheHit": null
@@ -180134,18 +178586,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "llama 3.3 nemotron super 49b v1.5",
-          "name": "Llama 3.3 nemotron super 49b v1.5",
-          "elo": 1338,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "o3",
           "name": "O3",
           "elo": 1337,
@@ -180461,18 +178901,6 @@
           "id": "olmo-3.1-32b-instruct",
           "name": "Olmo 3.1 32b Instruct",
           "elo": 1311,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "llama 3.3 nemotron super 49b v1",
-          "name": "Llama 3.3 nemotron super 49b v1",
-          "elo": 1308,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -182779,18 +181207,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "muse-spark",
-          "name": "Muse Spark",
-          "elo": 1493,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "mimo-v2.6-pro",
           "name": "MiMo V2.6 Pro",
           "elo": 1493,
@@ -182906,18 +181322,6 @@
           "bench": null,
           "priceIn": 2.0,
           "priceOut": 12.0,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "gemini 3.1 pro preview",
-          "name": "Gemini 3.1 pro preview",
-          "elo": 1480,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
           "priceCurrency": null,
           "priceSource": null,
           "priceCacheHit": null
@@ -185371,18 +183775,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "llama 3.3 nemotron super 49b v1.5",
-          "name": "Llama 3.3 nemotron super 49b v1.5",
-          "elo": 1338,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "o3",
           "name": "O3",
           "elo": 1337,
@@ -185698,18 +184090,6 @@
           "id": "olmo-3.1-32b-instruct",
           "name": "Olmo 3.1 32b Instruct",
           "elo": 1311,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "llama 3.3 nemotron super 49b v1",
-          "name": "Llama 3.3 nemotron super 49b v1",
-          "elo": 1308,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -188016,18 +186396,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "muse-spark",
-          "name": "Muse Spark",
-          "elo": 1493,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "mimo-v2.6-pro",
           "name": "MiMo V2.6 Pro",
           "elo": 1493,
@@ -188143,18 +186511,6 @@
           "bench": null,
           "priceIn": 2.0,
           "priceOut": 12.0,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "gemini 3.1 pro preview",
-          "name": "Gemini 3.1 pro preview",
-          "elo": 1480,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
           "priceCurrency": null,
           "priceSource": null,
           "priceCacheHit": null
@@ -190608,18 +188964,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "llama 3.3 nemotron super 49b v1.5",
-          "name": "Llama 3.3 nemotron super 49b v1.5",
-          "elo": 1338,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "o3",
           "name": "O3",
           "elo": 1337,
@@ -190935,18 +189279,6 @@
           "id": "olmo-3.1-32b-instruct",
           "name": "Olmo 3.1 32b Instruct",
           "elo": 1311,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "llama 3.3 nemotron super 49b v1",
-          "name": "Llama 3.3 nemotron super 49b v1",
-          "elo": 1308,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -193265,18 +191597,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "muse-spark",
-          "name": "Muse Spark",
-          "elo": 1492,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "mimo-v2.6-pro",
           "name": "MiMo V2.6 Pro",
           "elo": 1492,
@@ -193404,18 +191724,6 @@
           "bench": null,
           "priceIn": 2.0,
           "priceOut": 12.0,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "gemini 3.1 pro preview",
-          "name": "Gemini 3.1 pro preview",
-          "elo": 1480,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
           "priceCurrency": null,
           "priceSource": null,
           "priceCacheHit": null
@@ -195869,18 +194177,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "llama 3.3 nemotron super 49b v1.5",
-          "name": "Llama 3.3 nemotron super 49b v1.5",
-          "elo": 1339,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "mistral small 3.2",
           "name": "Mistral small 3.2",
           "elo": 1338,
@@ -196208,18 +194504,6 @@
           "id": "olmo-3.1-32b-instruct",
           "name": "Olmo 3.1 32b Instruct",
           "elo": 1311,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "llama 3.3 nemotron super 49b v1",
-          "name": "Llama 3.3 nemotron super 49b v1",
-          "elo": 1308,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -198538,18 +196822,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "muse-spark",
-          "name": "Muse Spark",
-          "elo": 1492,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "mimo-v2.6-pro",
           "name": "MiMo V2.6 Pro",
           "elo": 1492,
@@ -198677,18 +196949,6 @@
           "bench": null,
           "priceIn": 2.0,
           "priceOut": 12.0,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "gemini 3.1 pro preview",
-          "name": "Gemini 3.1 pro preview",
-          "elo": 1480,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
           "priceCurrency": null,
           "priceSource": null,
           "priceCacheHit": null
@@ -201142,18 +199402,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "llama 3.3 nemotron super 49b v1.5",
-          "name": "Llama 3.3 nemotron super 49b v1.5",
-          "elo": 1339,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "mistral small 3.2",
           "name": "Mistral small 3.2",
           "elo": 1338,
@@ -201481,18 +199729,6 @@
           "id": "olmo-3.1-32b-instruct",
           "name": "Olmo 3.1 32b Instruct",
           "elo": 1311,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "llama 3.3 nemotron super 49b v1",
-          "name": "Llama 3.3 nemotron super 49b v1",
-          "elo": 1308,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -203811,18 +202047,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "muse-spark",
-          "name": "Muse Spark",
-          "elo": 1492,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "mimo-v2.6-pro",
           "name": "MiMo V2.6 Pro",
           "elo": 1492,
@@ -203950,18 +202174,6 @@
           "bench": null,
           "priceIn": 2.0,
           "priceOut": 12.0,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "gemini 3.1 pro preview",
-          "name": "Gemini 3.1 pro preview",
-          "elo": 1480,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
           "priceCurrency": null,
           "priceSource": null,
           "priceCacheHit": null
@@ -206415,18 +204627,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "llama 3.3 nemotron super 49b v1.5",
-          "name": "Llama 3.3 nemotron super 49b v1.5",
-          "elo": 1339,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "mistral small 3.2",
           "name": "Mistral small 3.2",
           "elo": 1338,
@@ -206754,18 +204954,6 @@
           "id": "olmo-3.1-32b-instruct",
           "name": "Olmo 3.1 32b Instruct",
           "elo": 1311,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "llama 3.3 nemotron super 49b v1",
-          "name": "Llama 3.3 nemotron super 49b v1",
-          "elo": 1308,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -209096,18 +207284,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "muse-spark",
-          "name": "Muse Spark",
-          "elo": 1492,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "mimo-v2.6-pro",
           "name": "MiMo V2.6 Pro",
           "elo": 1492,
@@ -209235,18 +207411,6 @@
           "bench": null,
           "priceIn": 2.0,
           "priceOut": 12.0,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "gemini 3.1 pro preview",
-          "name": "Gemini 3.1 pro preview",
-          "elo": 1480,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
           "priceCurrency": null,
           "priceSource": null,
           "priceCacheHit": null
@@ -211688,18 +209852,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "llama 3.3 nemotron super 49b v1.5",
-          "name": "Llama 3.3 nemotron super 49b v1.5",
-          "elo": 1339,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "mistral-small",
           "name": "Mistral Small",
           "elo": 1338,
@@ -212039,18 +210191,6 @@
           "id": "olmo-3.1-32b-instruct",
           "name": "Olmo 3.1 32b Instruct",
           "elo": 1311,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "llama 3.3 nemotron super 49b v1",
-          "name": "Llama 3.3 nemotron super 49b v1",
-          "elo": 1308,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -214381,18 +212521,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "muse-spark",
-          "name": "Muse Spark",
-          "elo": 1492,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "mimo-v2.6-pro",
           "name": "MiMo V2.6 Pro",
           "elo": 1492,
@@ -214520,18 +212648,6 @@
           "bench": null,
           "priceIn": 2.0,
           "priceOut": 12.0,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "gemini 3.1 pro preview",
-          "name": "Gemini 3.1 pro preview",
-          "elo": 1480,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
           "priceCurrency": null,
           "priceSource": null,
           "priceCacheHit": null
@@ -216973,18 +215089,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "llama 3.3 nemotron super 49b v1.5",
-          "name": "Llama 3.3 nemotron super 49b v1.5",
-          "elo": 1339,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "mistral-small",
           "name": "Mistral Small",
           "elo": 1338,
@@ -217324,18 +215428,6 @@
           "id": "olmo-3.1-32b-instruct",
           "name": "Olmo 3.1 32b Instruct",
           "elo": 1311,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "llama 3.3 nemotron super 49b v1",
-          "name": "Llama 3.3 nemotron super 49b v1",
-          "elo": 1308,
           "superclue": null,
           "bench": null,
           "priceIn": null,
@@ -219666,18 +217758,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "muse-spark",
-          "name": "Muse Spark",
-          "elo": 1492,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "mimo-v2.6-pro",
           "name": "MiMo V2.6 Pro",
           "elo": 1492,
@@ -219805,18 +217885,6 @@
           "bench": null,
           "priceIn": 2.0,
           "priceOut": 12.0,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "gemini 3.1 pro preview",
-          "name": "Gemini 3.1 pro preview",
-          "elo": 1480,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
           "priceCurrency": null,
           "priceSource": null,
           "priceCacheHit": null
@@ -222258,18 +220326,6 @@
           "priceCacheHit": null
         },
         {
-          "id": "llama 3.3 nemotron super 49b v1.5",
-          "name": "Llama 3.3 nemotron super 49b v1.5",
-          "elo": 1339,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
           "id": "mistral-small",
           "name": "Mistral Small",
           "elo": 1338,
@@ -222609,18 +220665,6 @@
           "id": "olmo-3.1-32b-instruct",
           "name": "Olmo 3.1 32b Instruct",
           "elo": 1311,
-          "superclue": null,
-          "bench": null,
-          "priceIn": null,
-          "priceOut": null,
-          "priceCurrency": null,
-          "priceSource": null,
-          "priceCacheHit": null
-        },
-        {
-          "id": "llama 3.3 nemotron super 49b v1",
-          "name": "Llama 3.3 nemotron super 49b v1",
-          "elo": 1308,
           "superclue": null,
           "bench": null,
           "priceIn": null,

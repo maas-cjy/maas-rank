@@ -171,7 +171,11 @@ def elo_trend_svg(series):
 
 
 # ---------------------------------------------------------------- 正文
-def build_sections(models, by_id, history, used_period="最近一期"):
+def build_sections(models, by_id, history, used_period="最近一期", meta=None):
+    fi = (meta or {}).get("fieldInfo") or {}
+    asof = (meta or {}).get("updated") or ""
+    elo_date = (fi.get("elo") or {}).get("date") or asof
+    price_date = (fi.get("price") or {}).get("date") or asof
     groups = []
     missing_dims = []
     for tid in TARGETS:
@@ -292,7 +296,9 @@ def build_sections(models, by_id, history, used_period="最近一期"):
                   if trend_bits else "（历史快照积累中，趋势解读稍后自动补充。）")
     sec_elo = (
         "<h2>三、Elo 综合排名与历史趋势</h2>"
-        "<p>Elo 来自 LMArena 竞技场，反映真实用户盲测的胜率偏好，是「综合体验」的参考指标。</p>"
+        "<p>Elo 来自 LMArena 竞技场，反映真实用户盲测的胜率偏好，是「综合体验」的参考指标。"
+        f"当前表为 {asof} 快照（Elo 数据期 {elo_date}、SuperCLUE {used_period}、价格核验于 {price_date}）；"
+        "下文走势横轴为本站快照日。</p>"
         "<table><thead><tr><th>模型</th><th>当前 Elo</th><th>开源</th><th>上下文</th><th>SuperCLUE</th></tr></thead>"
         f"<tbody>{cur_rows}</tbody></table>"
         + (elo_trend_svg(series) if len(series) >= 2 else "<p>（历史快照不足，趋势图暂缺）</p>")
@@ -367,9 +373,10 @@ def build_sections(models, by_id, history, used_period="最近一期"):
         + price_li
         + "<li><b>强约束输出</b>：无论选哪家，结构化输出都建议在应用层加 Schema 校验。</li>"
         "</ul>"
-        "<blockquote>数据口径：子维度评分来自 SuperCLUE "
+        f"<blockquote>数据口径：当前表为 {asof} 快照；子维度评分来自 SuperCLUE "
         + esc(used_period) + " 口径测评（2026-11 起为新口径，与此前各期不可直接对比）；"
-        "Elo 来自 LMArena；价格为公开 API 报价。完整榜单见<a href=\"../rank.html\">排行榜</a>，"
+        f"Elo 来自 LMArena（数据期 {elo_date}）；价格核验于 {price_date}，为公开 API 报价。"
+        "完整榜单见<a href=\"../rank.html\">排行榜</a>，"
         "更多对比可用<a href=\"../compare.html\">模型对比工具</a>。</blockquote>"
     )
 
@@ -499,6 +506,11 @@ def main():
     history = load("data/history.json", {})
     meta = data.get("meta", {})
     date = meta.get("updated", "2026-09")
+    # 历史快照默认只到上一期；把当前快照补进走势，避免「当前 Elo」与「近两期走势」差一天
+    snaps = list(history.get("snapshots", []))
+    if date and not any(s.get("date") == date for s in snaps):
+        snaps.append({"date": date, "models": [{"id": m["id"], "elo": m.get("elo")} for m in models]})
+    history = {"meta": history.get("meta", {}), "snapshots": snaps}
     used_period = ((meta.get("fieldInfo") or {}).get("superclue") or {}).get("date", "最近一期")
     month = date[:7]
     fname = f"compare-{month}.html"
@@ -508,7 +520,7 @@ def main():
                f"维度雷达、Elo 趋势、价格与性价比的横向对比，给出分场景选型结论，随数据自动更新。")
     tags = ["模型对比", "维度评测", "大模型选型"]
 
-    body_html = "\n".join(build_sections(models, by_id, history, used_period))
+    body_html = "\n".join(build_sections(models, by_id, history, used_period, meta))
 
     articles = load("data/articles.json", [])
     os.makedirs(os.path.join(ROOT, "articles"), exist_ok=True)

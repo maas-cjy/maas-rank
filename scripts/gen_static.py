@@ -821,7 +821,7 @@ def prerender_pricing():
     updated = META.get("updated", "")
     title = f"大模型 API 价格表（{ym}）：{len(priced)} 款模型输入/输出/缓存价格对比 | MaaS Rank"
     desc = (f"大模型 API 价格表：统一规格横向比较 {len(priced)} 款模型的输入单价、输出单价与缓存命中价"
-            f"（元/百万 tokens），标注价格核验日期与来源，{ym}更新。")
+            f"（统一按人民币折算，单位：元/百万 tokens；同时保留官方原币种报价），标注价格核验日期与来源，{ym}更新。")
     doc = set_head(doc, title, desc)
     official = sum(1 for m in priced if m.get("priceSource") == "官网")
     rows = "".join(pricing_row(m) for m in sorted(
@@ -849,7 +849,7 @@ def prerender_pricing():
          "dateModified": updated,
          "temporalCoverage": ym,
          "license": "https://creativecommons.org/licenses/by/4.0/",
-         "variableMeasured": ["输入价格（元/百万 tokens）", "输出价格（元/百万 tokens）", "缓存命中价格（元/百万 tokens）"]},
+         "variableMeasured": ["输入价格（折合人民币，元/百万 tokens）", "输出价格（折合人民币，元/百万 tokens）", "缓存命中价格（折合人民币，元/百万 tokens）"]},
         {"@context": "https://schema.org", "@type": "BreadcrumbList",
          "itemListElement": [
              {"@type": "ListItem", "position": 1, "name": "首页", "item": f"{SITE}/"},
@@ -968,6 +968,23 @@ def model_price_summary(m):
     return "，".join(parts) + note
 
 
+def faq_price_text(m):
+    """FAQ 用分项报价：美元原价 + 人民币参考折算 / 人民币官方报价，缓存命中价单列。"""
+    is_cny = m.get("priceCurrency") == "CNY"
+    bits = []
+    for label, field in (("输入", "priceIn"), ("输出", "priceOut"), ("缓存命中", "priceCacheHit")):
+        v = m.get(field)
+        if v is None:
+            continue
+        if v == 0:
+            bits.append(f"{label}限时免费")
+        elif is_cny:
+            bits.append(f"{label} ¥{float(v):.2f}")
+        else:
+            bits.append(f"{label} ${float(v):.2f}（≈¥{float(v) * USD_CNY:.2f}）")
+    return "、".join(bits)
+
+
 def build_model_page(m):
     mid = m["id"]
     slug = slug_of(mid)
@@ -1018,6 +1035,14 @@ def build_model_page(m):
                         + "。")
     else:
         visible_desc = model_desc
+    quant_m = re.search(r"(?i)\b(nvfp4|bf16|fp8|fp4|int4|int8|awq|gptq)\b", name)
+    variant_note_html = ""
+    if quant_m:
+        tag = quant_m.group(1).upper()
+        variant_note_html = (
+            f'<p class="m-desc" id="mVariantNote">该条目为 {tag} 量化/精度部署版本：'
+            "与同系列非量化版本分别收录，能力评测相同或相近，计费按该部署版本的官方刊例价。</p>"
+        )
 
     # ---- KPI 卡片 ----
     kpis = []
@@ -1094,12 +1119,15 @@ def build_model_page(m):
     # ---- FAQ ----
     faq = []
     if price_txt:
-        faq.append((f"{name} 的 API 价格是多少？",
-                    f"截至 {price_date_text(m)}，{name} 的官方 API 报价为：{price_txt}"
-                    + (f"价格来源：{m.get('priceNote')}。" if m.get("priceNote") else "。")
-                    + ("缓存命中价为每百万 tokens " + official_price_str(m, "priceCacheHit") + "。"
-                       if m.get("priceCacheHit") is not None else "")
-                    + "具体价格以厂商官网现价为准。"))
+        faq_price = faq_price_text(m)
+        cur_note = ("均为人民币官方报价" if m.get("priceCurrency") == "CNY"
+                    else "其中美元为官方原价，人民币按 $1≈¥7.2 折算参考")
+        price_answer = (f"截至 {price_date_text(m)}，{name} 的官方 API 报价（每百万 tokens）为："
+                        f"{faq_price}。{cur_note}。")
+        if m.get("priceNote"):
+            price_answer += f"价格来源：{m.get('priceNote')}。"
+        price_answer += "具体价格以厂商官网现价为准。"
+        faq.append((f"{name} 的 API 价格是多少？", price_answer))
     else:
         faq.append((f"{name} 的 API 价格是多少？",
                     f"本站目前未收录 {name} 的官方 API 定价，不代表免费——可能是厂商未公开报价、需要按量询价，或本期尚未完成核验。"
@@ -1290,6 +1318,7 @@ var _hmt = _hmt || [];
     <h1>{esc(name)}</h1>
     <div class="hero-meta">{''.join(chips)}</div>
     <p id="mDesc" class="m-desc">{esc(visible_desc)}</p>
+    {variant_note_html}
     <div class="hero-actions">
       <a class="act-btn act-btn-lg" href="../compare.html?m={esc(mid)}">加入模型对比</a>
       <a class="act-btn act-btn-lg" href="../rank.html">查看完整榜单</a>
@@ -1539,6 +1568,8 @@ def prerender_about():
     cov = price_coverage()
     updated = META.get("updated", "")
     price_date = ((META.get("fieldInfo") or {}).get("price") or {}).get("date") or price_date_text()
+    n_official = sum(1 for m in priced_models() if m.get("priceSource") == "官网")
+    n_legacy = cov["priced"] - n_official
     values = {
         "dataDate": updated,
         "modelCount": str(len(MODELS)),
@@ -1546,6 +1577,10 @@ def prerender_about():
         "footDate": updated,
         "aboutTotal": str(cov["total"]),
         "aboutPriced": str(cov["priced"]),
+        "aboutOfficial": str(n_official),
+        "aboutLegacy": str(n_legacy),
+        "aboutOfficial2": str(n_official),
+        "aboutLegacy2": str(n_legacy),
         "aboutPriceDate": price_date,
     }
     for k, v in values.items():

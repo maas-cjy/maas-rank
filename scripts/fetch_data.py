@@ -1014,6 +1014,12 @@ def main() -> int:
             log(f"  ✓ 去重合并 {len(merged_pairs)} 组重复模型，当前共 {len(data['models'])} 个")
     except Exception as e:  # noqa: BLE001
         log(f"  ⚠ 去重步骤失败（不影响本次更新）：{e}")
+    # 自动生成的简介里可能还留着上一期的 Elo 数字，随本次数据一起刷新
+    for m in data["models"]:
+        d = m.get("desc") or ""
+        if re.match(r"^来自.+的模型，竞技场 Elo", d) and m.get("elo") is not None and "竞技场 Elo" in d:
+            elo_txt = str(int(m["elo"])) if float(m["elo"]).is_integer() else str(m["elo"])
+            m["desc"] = re.sub(r"竞技场 Elo [0-9.]+ 分", f"竞技场 Elo {elo_txt} 分", d, count=1)
     # 按 Elo 降序重排（前端自行排序不受影响，仅便于人工审阅与快照对比）
     data["models"].sort(
         key=lambda m: m.get("elo") if m.get("elo") is not None else -1, reverse=True)
@@ -1040,11 +1046,14 @@ def main() -> int:
         elif sc_scores:
             sources_note.append(f"中文能力沿用上期（SuperCLUE {used_date} 换口径未合并）")
         if sc_prices and price_date:
+            priced_n = sum(1 for m in data["models"]
+                           if m.get("priceIn") is not None or m.get("priceOut") is not None)
             n_off = sum(1 for m in data["models"] if m.get("priceSource") == "官网")
+            n_legacy = max(priced_n - n_off, 0)
             if n_off and official_date:
                 sources_note.append(
-                    f"API 价格 {n_off} 款官网直采/核录（核验于 {official_date}），"
-                    f"其余沿用 SuperCLUE {price_date} 价格表")
+                    f"API 价格 {priced_n} 款有公开定价（其中 {n_off} 款官网直采/核录，核验于 {official_date}；"
+                    f"{n_legacy} 款沿用 SuperCLUE {price_date} 价格表）")
             else:
                 sources_note.append(f"价格核验于 {price_date}")
         if sources_note:
@@ -1087,6 +1096,9 @@ def main() -> int:
     # 价格表 2026-08 起停更，若跟着智能指数标成当期，属于错误标注。
     # 官网直采的模型以当天页面为准，其余仍按 SuperCLUE 表月份标注。
     n_official = sum(1 for m in data["models"] if m.get("priceSource") == "官网")
+    n_priced = sum(1 for m in data["models"]
+                   if m.get("priceIn") is not None or m.get("priceOut") is not None)
+    n_legacy = max(n_priced - n_official, 0)
     if sc_prices and price_date:
         fi["price"] = {"label": "API 价格",
                        "source": "国产模型：SuperCLUE 价格库（元/百万tokens，官方人民币报价）；"
@@ -1095,23 +1107,18 @@ def main() -> int:
         if n_official and official_date:
             fi["price"]["date"] = official_date
             fi["price"]["source"] = (
-                f"{n_official} 款官网直采（当日核验，取官方刊例价，口径见各模型价格说明）；"
-                "其余国产：SuperCLUE 价格库（元/百万tokens，官方人民币报价）；"
-                "海外模型：厂商官方美元定价，按 $1≈¥7.2 折算展示")
+                f"{n_priced} 款有公开定价：{n_official} 款官网直采（当日核验，取官方刊例价，口径见各模型价格说明）；"
+                f"{n_legacy} 款沿用 SuperCLUE 价格库（元/百万tokens，官方人民币报价）；"
+                "海外模型为厂商官方美元定价，按 $1≈¥7.2 折算展示")
             fi["price"]["note"] = (
-                f"{n_official} 款官网直采（当日核验），其余沿用 SuperCLUE {price_date} 价格表")
+                f"{n_priced} 款有公开定价：{n_official} 款官网直采（当日核验）+ "
+                f"{n_legacy} 款沿用 SuperCLUE {price_date} 价格表")
             fi["price"]["stale"] = False
         elif used_date and price_date != used_date:
             fi["price"]["note"] = f"价格表自 {price_date} 后未再发布，沿用该月数据"
             fi["price"]["stale"] = True
         fi["price"]["coverage"] = {
-            "priced": sum(1 for m in data["models"]
-                          if m.get("priceIn") is not None or m.get("priceOut") is not None),
-            "total": len(data["models"]),
-        }
-        fi["price"]["coverage"] = {
-            "priced": sum(1 for m in data["models"]
-                          if m.get("priceIn") is not None or m.get("priceOut") is not None),
+            "priced": n_priced,
             "total": len(data["models"]),
         }
     else:

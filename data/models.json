@@ -2,7 +2,7 @@
   "meta": {
     "name": "MaaS Rank · 数据快照",
     "updated": "2026-12-22",
-    "note": "榜单数据自动更新：Elo 来自 LMArena（数据期 2026-12-20）；中文能力来自 SuperCLUE（2026年11月）；API 价格 146 款官网直采/核录（核验于 2026年12月22日），其余沿用 SuperCLUE 2026年7月 价格表；未抓取到的字段保留上次快照。",
+    "note": "榜单数据自动更新：Elo 来自 LMArena（数据期 2026-12-20）；中文能力来自 SuperCLUE（2026年11月）；API 价格 151 款有公开定价（其中 144 款官网直采/核录，核验于 2026年12月22日；7 款沿用 SuperCLUE 2026年7月 价格表）；未抓取到的字段保留上次快照。",
     "exchangeRate": 7.2,
     "sources": [
       {
@@ -55,14 +55,14 @@
       },
       "price": {
         "label": "API 价格",
-        "source": "146 款官网直采（当日核验，取官方刊例价，口径见各模型价格说明）；其余国产：SuperCLUE 价格库（元/百万tokens，官方人民币报价）；海外模型：厂商官方美元定价，按 $1≈¥7.2 折算展示",
+        "source": "151 款有公开定价：144 款官网直采（当日核验，取官方刊例价，口径见各模型价格说明）；7 款沿用 SuperCLUE 价格库（元/百万tokens，官方人民币报价）；海外模型为厂商官方美元定价，按 $1≈¥7.2 折算展示",
         "date": "2026年12月22日",
         "kind": "官方",
-        "note": "146 款官网直采（当日核验），其余沿用 SuperCLUE 2026年7月 价格表",
+        "note": "151 款有公开定价：144 款官网直采（当日核验）+ 7 款沿用 SuperCLUE 2026年7月 价格表",
         "stale": false,
         "coverage": {
-          "priced": 153,
-          "total": 442
+          "priced": 151,
+          "total": 438
         }
       }
     },
@@ -82,7 +82,7 @@
       "region": "overseas",
       "open": false,
       "elo": 1547,
-      "desc": "来自 OpenAI 的模型，竞技场 Elo 1546 分。数据每周自动更新。",
+      "desc": "来自 OpenAI 的模型，竞技场 Elo 1547 分。数据每周自动更新。",
       "priceIn": 8,
       "priceOut": 40,
       "priceCacheHit": 0.4,
@@ -98,7 +98,7 @@
       "region": "overseas",
       "open": false,
       "elo": 1539,
-      "desc": "来自 Google 的模型，竞技场 Elo 1540 分。数据每周自动更新。",
+      "desc": "来自 Google 的模型，竞技场 Elo 1539 分。数据每周自动更新。",
       "priceIn": 4,
       "priceOut": 20,
       "priceCacheHit": 0.2,
@@ -114,7 +114,7 @@
       "region": "overseas",
       "open": false,
       "elo": 1531,
-      "desc": "来自 Google 的模型，竞技场 Elo 1533 分。数据每周自动更新。",
+      "desc": "来自 Google 的模型，竞技场 Elo 1531 分。数据每周自动更新。",
       "aliases": [
         "gemini 4 argon",
         "Gemini 4 argon"
@@ -143,7 +143,7 @@
       "region": "overseas",
       "open": false,
       "elo": 1524,
-      "desc": "来自 Google 的模型，竞技场 Elo 1530 分。数据每周自动更新。",
+      "desc": "来自 Google 的模型，竞技场 Elo 1524 分。数据每周自动更新。",
       "priceIn": 3,
       "priceOut": 15,
       "priceCacheHit": 0.15,
@@ -159,7 +159,7 @@
       "region": "overseas",
       "open": false,
       "elo": 1511,
-      "desc": "来自 Anthropic 的模型，竞技场 Elo 1514 分。数据每周自动更新。",
+      "desc": "来自 Anthropic 的模型，竞技场 Elo 1511 分。数据每周自动更新。",
       "aliases": [
         "claude fable 5.1",
         "Claude fable 5.1"
@@ -179,7 +179,7 @@
       "region": "overseas",
       "open": false,
       "elo": 1510,
-      "desc": "来自 Anthropic 的模型，竞技场 Elo 1518 分。数据每周自动更新。",
+      "desc": "来自 Anthropic 的模型，竞技场 Elo 1510 分。数据每周自动更新。",
       "aliases": [
         "claude opus 5.5",
         "Claude opus 5.5"
@@ -198,7 +198,7 @@
       "region": "overseas",
       "open": false,
       "elo": 1507,
-      "desc": "来自 Google 的模型，竞技场 Elo 1502 分。数据每周自动更新。",
+      "desc": "来自 Google 的模型，竞技场 Elo 1507 分。数据每周自动更新。",
       "priceIn": 1.5,
       "priceOut": 7.5,
       "priceCacheHit": 0.075,
@@ -233,7 +233,7 @@
       "region": "overseas",
       "open": false,
       "elo": 1505,
-      "desc": "来自 Meta 的模型，竞技场 Elo 1504 分。数据每周自动更新。",
+      "desc": "来自 Meta 的模型，竞技场 Elo 1505 分。数据每周自动更新。",
       "aliases": [
         "muse wonder",
         "Muse wonder"
@@ -253,7 +253,7 @@
       "region": "overseas",
       "open": false,
       "elo": 1504,
-      "desc": "来自 Google 的模型，竞技场 Elo 1503 分。数据每周自动更新。",
+      "desc": "来自 Google 的模型，竞技场 Elo 1504 分。数据每周自动更新。",
       "priceIn": 1.5,
       "priceOut": 7.5,
       "priceCacheHit": 0.075,
@@ -269,7 +269,7 @@
       "region": "overseas",
       "open": false,
       "elo": 1501,
-      "desc": "来自 Anthropic 的模型，竞技场 Elo 1503 分。数据每周自动更新。",
+      "desc": "来自 Anthropic 的模型，竞技场 Elo 1501 分。数据每周自动更新。",
       "priceIn": 5,
       "priceOut": 25,
       "priceCacheHit": 0.5,
@@ -289,7 +289,7 @@
       "region": "overseas",
       "open": false,
       "elo": 1500,
-      "desc": "来自 Google 的模型，竞技场 Elo 1495 分。数据每周自动更新。",
+      "desc": "来自 Google 的模型，竞技场 Elo 1500 分。数据每周自动更新。",
       "aliases": [
         "gemini 3.8 flash",
         "Gemini 3.8 flash"
@@ -309,30 +309,12 @@
       "region": "overseas",
       "open": false,
       "elo": 1493,
-      "desc": "来自 Meta 的模型，竞技场 Elo 1490 分。数据每周自动更新。",
+      "desc": "来自 Meta 的模型，竞技场 Elo 1493 分。数据每周自动更新。",
       "aliases": [
         "muse spark 1.3",
-        "Muse spark 1.3"
-      ],
-      "priceIn": 1.25,
-      "priceOut": 4.25,
-      "priceCacheHit": 0.15,
-      "priceCurrency": "USD",
-      "priceSource": "官网",
-      "priceDate": "2026年12月22日",
-      "priceNote": "官方美元定价（$/百万 tokens，标准档）"
-    },
-    {
-      "id": "muse-spark",
-      "name": "Muse Spark",
-      "provider": "Meta",
-      "region": "overseas",
-      "open": false,
-      "elo": 1493,
-      "desc": "来自 Meta 的模型，竞技场 Elo 1473 分。数据每周自动更新。",
-      "aliases": [
-        "muse spark",
-        "Muse spark"
+        "Muse spark 1.3",
+        "muse-spark",
+        "Muse Spark"
       ],
       "priceIn": 1.25,
       "priceOut": 4.25,
@@ -349,7 +331,7 @@
       "region": "china",
       "open": true,
       "elo": 1492,
-      "desc": "来自 小米 的模型，竞技场 Elo 1491 分。数据每周自动更新。",
+      "desc": "来自 小米 的模型，竞技场 Elo 1492 分。数据每周自动更新。",
       "superclue": 34.57,
       "dims": {
         "math": 50.0,
@@ -374,7 +356,7 @@
       "region": "overseas",
       "open": false,
       "elo": 1492,
-      "desc": "来自 Anthropic 的模型，竞技场 Elo 1493 分。数据每周自动更新。",
+      "desc": "来自 Anthropic 的模型，竞技场 Elo 1492 分。数据每周自动更新。",
       "aliases": [
         "claude fable 5",
         "Claude fable 5"
@@ -413,7 +395,7 @@
       "region": "overseas",
       "open": false,
       "elo": 1490,
-      "desc": "来自 Google 的模型，竞技场 Elo 1491 分。数据每周自动更新。",
+      "desc": "来自 Google 的模型，竞技场 Elo 1490 分。数据每周自动更新。",
       "aliases": [
         "gemini 3.7 flash",
         "Gemini 3.7 flash"
@@ -456,7 +438,7 @@
       "region": "china",
       "open": true,
       "elo": 1486,
-      "desc": "来自 阿里云 的模型，竞技场 Elo 1282 分。数据每周自动更新。",
+      "desc": "来自 阿里云 的模型，竞技场 Elo 1486 分。数据每周自动更新。",
       "priceIn": 12.0,
       "priceOut": 36.0,
       "superclue": 61.61,
@@ -478,7 +460,7 @@
       "region": "overseas",
       "open": false,
       "elo": 1484,
-      "desc": "来自 Meta 的模型，竞技场 Elo 1488 分。数据每周自动更新。",
+      "desc": "来自 Meta 的模型，竞技场 Elo 1484 分。数据每周自动更新。",
       "aliases": [
         "muse spark 1.2",
         "Muse spark 1.2"
@@ -524,7 +506,7 @@
       "region": "overseas",
       "open": false,
       "elo": 1480,
-      "desc": "来自 Anthropic 的模型，竞技场 Elo 1478 分。数据每周自动更新。",
+      "desc": "来自 Anthropic 的模型，竞技场 Elo 1480 分。数据每周自动更新。",
       "priceIn": 8,
       "priceOut": 40,
       "priceCacheHit": 0.2,
@@ -540,7 +522,7 @@
       "region": "overseas",
       "open": false,
       "elo": 1480,
-      "desc": "来自 Google 的模型，竞技场 Elo 1479 分。数据每周自动更新。",
+      "desc": "来自 Google 的模型，竞技场 Elo 1480 分。数据每周自动更新。",
       "aliases": [
         "gemini 3 pro",
         "Gemini 3 pro"
@@ -573,23 +555,11 @@
       "priceCacheHit": 0.2,
       "priceCurrency": "USD",
       "priceSource": "官网",
-      "priceNote": "官方美元定价（$/百万 tokens，标准档）"
-    },
-    {
-      "id": "gemini 3.1 pro preview",
-      "name": "Gemini 3.1 pro preview",
-      "provider": "Google",
-      "region": "overseas",
-      "open": false,
-      "elo": 1480,
-      "desc": "来自 Google 的模型，竞技场 Elo 1480 分。数据每周自动更新。",
-      "priceIn": 2,
-      "priceOut": 12,
-      "priceCacheHit": 0.2,
-      "priceCurrency": "USD",
-      "priceSource": "官网",
-      "priceDate": "2026年12月22日",
-      "priceNote": "官方美元定价（$/百万 tokens，标准档）"
+      "priceNote": "官方美元定价（$/百万 tokens，标准档）",
+      "aliases": [
+        "gemini 3.1 pro preview",
+        "Gemini 3.1 pro preview"
+      ]
     },
     {
       "id": "gemini-3.6-flash",
@@ -598,7 +568,7 @@
       "region": "overseas",
       "open": false,
       "elo": 1479,
-      "desc": "来自 Google 的模型，竞技场 Elo 1480 分。数据每周自动更新。",
+      "desc": "来自 Google 的模型，竞技场 Elo 1479 分。数据每周自动更新。",
       "aliases": [
         "gemini 3.6 flash",
         "Gemini 3.6 flash"
@@ -618,7 +588,7 @@
       "region": "overseas",
       "open": false,
       "elo": 1479,
-      "desc": "来自 Meta 的模型，竞技场 Elo 1477 分。数据每周自动更新。",
+      "desc": "来自 Meta 的模型，竞技场 Elo 1479 分。数据每周自动更新。",
       "aliases": [
         "muse spark 1.1",
         "Muse spark 1.1"
@@ -638,7 +608,7 @@
       "region": "china",
       "open": true,
       "elo": 1477,
-      "desc": "来自 智谱 的模型，竞技场 Elo 1474 分。数据每周自动更新。",
+      "desc": "来自 智谱 的模型，竞技场 Elo 1477 分。数据每周自动更新。",
       "superclue": 50.66,
       "dims": {
         "math": 65.79,
@@ -738,7 +708,7 @@
       "region": "overseas",
       "open": false,
       "elo": 1470,
-      "desc": "来自 Anthropic 的模型，竞技场 Elo 1467 分。数据每周自动更新。",
+      "desc": "来自 Anthropic 的模型，竞技场 Elo 1470 分。数据每周自动更新。",
       "aliases": [
         "claude sonnet 5.5",
         "Claude sonnet 5.5"
@@ -757,7 +727,7 @@
       "region": "china",
       "open": true,
       "elo": 1470,
-      "desc": "来自 智谱 的模型，竞技场 Elo 1472 分。数据每周自动更新。",
+      "desc": "来自 智谱 的模型，竞技场 Elo 1470 分。数据每周自动更新。",
       "superclue": 47.18,
       "dims": {
         "math": 57.89,
@@ -870,7 +840,7 @@
       "region": "overseas",
       "open": false,
       "elo": 1465,
-      "desc": "来自 Meta 的模型，竞技场 Elo 1466 分。数据每周自动更新。",
+      "desc": "来自 Meta 的模型，竞技场 Elo 1465 分。数据每周自动更新。",
       "priceIn": 0.1,
       "priceOut": 0.5,
       "priceCacheHit": 0.004,
@@ -908,7 +878,7 @@
       "region": "china",
       "open": true,
       "elo": 1464,
-      "desc": "来自 小米 的模型，竞技场 Elo 1428 分。数据每周自动更新。",
+      "desc": "来自 小米 的模型，竞技场 Elo 1464 分。数据每周自动更新。",
       "priceIn": 0.11,
       "priceOut": 0.22,
       "priceCurrency": "USD",
@@ -924,7 +894,7 @@
       "region": "china",
       "open": true,
       "elo": 1463,
-      "desc": "来自 DeepSeek 的模型，竞技场 Elo 1465 分。数据每周自动更新。",
+      "desc": "来自 DeepSeek 的模型，竞技场 Elo 1463 分。数据每周自动更新。",
       "superclue": 58.95,
       "dims": {
         "math": 71.05,
@@ -965,7 +935,7 @@
       "region": "overseas",
       "open": false,
       "elo": 1462,
-      "desc": "来自 Anthropic 的模型，竞技场 Elo 1461 分。数据每周自动更新。",
+      "desc": "来自 Anthropic 的模型，竞技场 Elo 1462 分。数据每周自动更新。",
       "priceIn": 5,
       "priceOut": 25,
       "priceCacheHit": 0.5,
@@ -987,7 +957,7 @@
       "region": "china",
       "open": true,
       "elo": 1461,
-      "desc": "来自 月之暗面 的模型，竞技场 Elo 1457 分。数据每周自动更新。",
+      "desc": "来自 月之暗面 的模型，竞技场 Elo 1461 分。数据每周自动更新。",
       "superclue": 61.46,
       "dims": {
         "math": 63.16,
@@ -1012,7 +982,7 @@
       "region": "overseas",
       "open": false,
       "elo": 1458,
-      "desc": "来自 Google 的模型，竞技场 Elo 1457 分。数据每周自动更新。",
+      "desc": "来自 Google 的模型，竞技场 Elo 1458 分。数据每周自动更新。",
       "aliases": [
         "gemini 2.5 pro",
         "Gemini 2.5 pro"
@@ -1054,7 +1024,7 @@
       "region": "overseas",
       "open": false,
       "elo": 1457,
-      "desc": "来自 OpenAI 的模型，竞技场 Elo 1453 分。数据每周自动更新。",
+      "desc": "来自 OpenAI 的模型，竞技场 Elo 1457 分。数据每周自动更新。",
       "aliases": [
         "gpt-5.6 sol",
         "GPT 5.6 sol"
@@ -1074,7 +1044,7 @@
       "region": "china",
       "open": true,
       "elo": 1456,
-      "desc": "来自 月之暗面 的模型，竞技场 Elo 1455 分。数据每周自动更新。",
+      "desc": "来自 月之暗面 的模型，竞技场 Elo 1456 分。数据每周自动更新。",
       "aliases": [
         "kimi k2.6",
         "Kimi k2.6"
@@ -1094,7 +1064,7 @@
       "region": "china",
       "open": false,
       "elo": 1454,
-      "desc": "来自 阿里云 的模型，竞技场 Elo 1457 分。数据每周自动更新。",
+      "desc": "来自 阿里云 的模型，竞技场 Elo 1454 分。数据每周自动更新。",
       "priceIn": 4.8,
       "priceOut": 19.2,
       "priceCurrency": "CNY",
@@ -1131,7 +1101,7 @@
       "region": "overseas",
       "open": false,
       "elo": 1452,
-      "desc": "来自 xAI 的模型，竞技场 Elo 1451 分。数据每周自动更新。",
+      "desc": "来自 xAI 的模型，竞技场 Elo 1452 分。数据每周自动更新。",
       "priceIn": 1.25,
       "priceOut": 2.5,
       "priceCacheHit": 0.2,
@@ -1147,7 +1117,7 @@
       "region": "overseas",
       "open": false,
       "elo": 1452,
-      "desc": "来自 xAI 的模型，竞技场 Elo 1451 分。数据每周自动更新。",
+      "desc": "来自 xAI 的模型，竞技场 Elo 1452 分。数据每周自动更新。",
       "priceIn": 1.25,
       "priceOut": 2.5,
       "priceCacheHit": 0.2,
@@ -1163,7 +1133,7 @@
       "region": "overseas",
       "open": false,
       "elo": 1451,
-      "desc": "来自 xAI 的模型，竞技场 Elo 1450 分。数据每周自动更新。",
+      "desc": "来自 xAI 的模型，竞技场 Elo 1451 分。数据每周自动更新。",
       "priceIn": 1.25,
       "priceOut": 2.5,
       "priceCacheHit": 0.2,
@@ -1195,7 +1165,7 @@
       "region": "china",
       "open": true,
       "elo": 1451,
-      "desc": "来自 小米 的模型，竞技场 Elo 1459 分。数据每周自动更新。",
+      "desc": "来自 小米 的模型，竞技场 Elo 1451 分。数据每周自动更新。",
       "superclue": 36.4,
       "dims": {
         "math": 57.89,
@@ -1220,7 +1190,7 @@
       "region": "overseas",
       "open": false,
       "elo": 1449,
-      "desc": "来自 Amazon 的模型，竞技场 Elo 1447 分。数据每周自动更新。"
+      "desc": "来自 Amazon 的模型，竞技场 Elo 1449 分。数据每周自动更新。"
     },
     {
       "id": "gpt-5.6-terra",
@@ -1229,7 +1199,7 @@
       "region": "overseas",
       "open": false,
       "elo": 1449,
-      "desc": "来自 OpenAI 的模型，竞技场 Elo 1446 分。数据每周自动更新。",
+      "desc": "来自 OpenAI 的模型，竞技场 Elo 1449 分。数据每周自动更新。",
       "aliases": [
         "gpt-5.6 terra",
         "GPT 5.6 terra"
@@ -1249,7 +1219,7 @@
       "region": "overseas",
       "open": false,
       "elo": 1449,
-      "desc": "来自 Bytedance 的模型，竞技场 Elo 1471 分。数据每周自动更新。"
+      "desc": "来自 Bytedance 的模型，竞技场 Elo 1449 分。数据每周自动更新。"
     },
     {
       "id": "dola-seed-2.0-pro",
@@ -1258,7 +1228,7 @@
       "region": "china",
       "open": false,
       "elo": 1449,
-      "desc": "来自 字节跳动 的模型，竞技场 Elo 1448 分。数据每周自动更新。",
+      "desc": "来自 字节跳动 的模型，竞技场 Elo 1449 分。数据每周自动更新。",
       "aliases": [
         "dola seed 2.0 pro",
         "Dola seed 2.0 pro"
@@ -1271,7 +1241,7 @@
       "region": "overseas",
       "open": false,
       "elo": 1448,
-      "desc": "来自 Anthropic 的模型，竞技场 Elo 1450 分。数据每周自动更新。",
+      "desc": "来自 Anthropic 的模型，竞技场 Elo 1448 分。数据每周自动更新。",
       "priceIn": 5,
       "priceOut": 25,
       "priceCacheHit": 0.5,
@@ -1354,7 +1324,7 @@
       "region": "china",
       "open": true,
       "elo": 1446,
-      "desc": "来自 智谱 的模型，竞技场 Elo 1445 分。数据每周自动更新。",
+      "desc": "来自 智谱 的模型，竞技场 Elo 1446 分。数据每周自动更新。",
       "priceIn": 6.0,
       "priceOut": 22.0,
       "priceCacheHit": 1.5,
@@ -1370,7 +1340,7 @@
       "region": "overseas",
       "open": true,
       "elo": 1446,
-      "desc": "来自 NVIDIA 的模型，竞技场 Elo 1445 分。数据每周自动更新。",
+      "desc": "来自 NVIDIA 的模型，竞技场 Elo 1446 分。数据每周自动更新。",
       "priceIn": 0.55,
       "priceOut": 2.3,
       "priceCacheHit": 0.12,
@@ -1386,7 +1356,7 @@
       "region": "overseas",
       "open": true,
       "elo": 1446,
-      "desc": "来自 NVIDIA 的模型，竞技场 Elo 1445 分。数据每周自动更新。",
+      "desc": "来自 NVIDIA 的模型，竞技场 Elo 1446 分。数据每周自动更新。",
       "priceIn": 0.55,
       "priceOut": 2.3,
       "priceCacheHit": 0.12,
@@ -1402,7 +1372,7 @@
       "region": "china",
       "open": false,
       "elo": 1445,
-      "desc": "来自 MiniMax 的模型，竞技场 Elo 1446 分。数据每周自动更新。",
+      "desc": "来自 MiniMax 的模型，竞技场 Elo 1445 分。数据每周自动更新。",
       "priceIn": 0.8,
       "priceOut": 3.1,
       "priceCacheHit": 0.05,
@@ -1450,7 +1420,7 @@
       "region": "china",
       "open": true,
       "elo": 1444,
-      "desc": "来自 月之暗面 的模型，竞技场 Elo 1445 分。数据每周自动更新。",
+      "desc": "来自 月之暗面 的模型，竞技场 Elo 1444 分。数据每周自动更新。",
       "aliases": [
         "kimi k2.5",
         "Kimi k2.5"
@@ -1463,7 +1433,7 @@
       "region": "overseas",
       "open": false,
       "elo": 1443,
-      "desc": "来自 OpenAI 的模型，竞技场 Elo 1444 分。数据每周自动更新。",
+      "desc": "来自 OpenAI 的模型，竞技场 Elo 1443 分。数据每周自动更新。",
       "aliases": [
         "gpt-6 astra",
         "GPT 6 astra"
@@ -1483,7 +1453,7 @@
       "region": "china",
       "open": false,
       "elo": 1443,
-      "desc": "来自 阶跃星辰 的模型，竞技场 Elo 1448 分。数据每周自动更新。",
+      "desc": "来自 阶跃星辰 的模型，竞技场 Elo 1443 分。数据每周自动更新。",
       "superclue": 41.23,
       "dims": {
         "math": 57.89,
@@ -1508,7 +1478,7 @@
       "region": "overseas",
       "open": true,
       "elo": 1443,
-      "desc": "来自 Thinky 的模型，竞技场 Elo 1441 分。数据每周自动更新。"
+      "desc": "来自 Thinky 的模型，竞技场 Elo 1443 分。数据每周自动更新。"
     },
     {
       "id": "gemma-4-31b",
@@ -1517,7 +1487,7 @@
       "region": "overseas",
       "open": true,
       "elo": 1443,
-      "desc": "来自 Google 的模型，竞技场 Elo 1442 分。数据每周自动更新。",
+      "desc": "来自 Google 的模型，竞技场 Elo 1443 分。数据每周自动更新。",
       "aliases": [
         "gemma 4 31b"
       ]
@@ -1529,7 +1499,7 @@
       "region": "overseas",
       "open": false,
       "elo": 1442,
-      "desc": "来自 OpenAI 的模型，竞技场 Elo 1441 分。数据每周自动更新。",
+      "desc": "来自 OpenAI 的模型，竞技场 Elo 1442 分。数据每周自动更新。",
       "priceIn": 1.25,
       "priceOut": 10,
       "priceCacheHit": 0.125,
@@ -1545,7 +1515,7 @@
       "region": "china",
       "open": false,
       "elo": 1442,
-      "desc": "来自 百度 的模型，竞技场 Elo 1445 分。数据每周自动更新。",
+      "desc": "来自 百度 的模型，竞技场 Elo 1442 分。数据每周自动更新。",
       "aliases": [
         "ernie 5.0",
         "Ernie 5.0"
@@ -1558,7 +1528,7 @@
       "region": "overseas",
       "open": false,
       "elo": 1442,
-      "desc": "来自 Anthropic 的模型，竞技场 Elo 1443 分。数据每周自动更新。",
+      "desc": "来自 Anthropic 的模型，竞技场 Elo 1442 分。数据每周自动更新。",
       "aliases": [
         "claude sonnet 5",
         "Claude sonnet 5"
@@ -1619,7 +1589,7 @@
       "region": "overseas",
       "open": false,
       "elo": 1438,
-      "desc": "来自 OpenAI 的模型，竞技场 Elo 1439 分。数据每周自动更新。",
+      "desc": "来自 OpenAI 的模型，竞技场 Elo 1438 分。数据每周自动更新。",
       "aliases": [
         "gpt-5.2 chat",
         "GPT 5.2 chat"
@@ -1632,7 +1602,7 @@
       "region": "china",
       "open": false,
       "elo": 1438,
-      "desc": "来自 智谱 的模型，竞技场 Elo 1437 分。数据每周自动更新。"
+      "desc": "来自 智谱 的模型，竞技场 Elo 1438 分。数据每周自动更新。"
     },
     {
       "id": "gpt-5.2",
@@ -1641,7 +1611,7 @@
       "region": "overseas",
       "open": false,
       "elo": 1438,
-      "desc": "来自 OpenAI 的模型，竞技场 Elo 1416 分。数据每周自动更新。",
+      "desc": "来自 OpenAI 的模型，竞技场 Elo 1438 分。数据每周自动更新。",
       "priceIn": 1.75,
       "priceOut": 14,
       "priceCacheHit": 0.175,
@@ -1657,7 +1627,7 @@
       "region": "china",
       "open": true,
       "elo": 1438,
-      "desc": "来自 阿里云 的模型，竞技场 Elo 1441 分。数据每周自动更新。",
+      "desc": "来自 阿里云 的模型，竞技场 Elo 1438 分。数据每周自动更新。",
       "priceIn": 3.0,
       "priceOut": 12.0,
       "priceCurrency": "CNY",
@@ -1672,7 +1642,7 @@
       "region": "china",
       "open": true,
       "elo": 1437,
-      "desc": "来自 阿里云 的模型，竞技场 Elo 1438 分。数据每周自动更新。",
+      "desc": "来自 阿里云 的模型，竞技场 Elo 1437 分。数据每周自动更新。",
       "priceIn": 3.0,
       "priceOut": 18.0,
       "priceCurrency": "CNY",
@@ -1708,7 +1678,7 @@
       "region": "china",
       "open": false,
       "elo": 1436,
-      "desc": "来自 阿里云 的模型，竞技场 Elo 1437 分。数据每周自动更新。",
+      "desc": "来自 阿里云 的模型，竞技场 Elo 1436 分。数据每周自动更新。",
       "priceIn": 8.0,
       "priceOut": 48.0,
       "priceCurrency": "CNY",
@@ -1723,7 +1693,7 @@
       "region": "china",
       "open": true,
       "elo": 1436,
-      "desc": "来自 智谱 的模型，竞技场 Elo 1435 分。数据每周自动更新。",
+      "desc": "来自 智谱 的模型，竞技场 Elo 1436 分。数据每周自动更新。",
       "priceIn": 4.0,
       "priceOut": 16.0,
       "priceCacheHit": 0.8,
@@ -1752,7 +1722,7 @@
       "region": "overseas",
       "open": false,
       "elo": 1434,
-      "desc": "来自 Anthropic 的模型，竞技场 Elo 1438 分。数据每周自动更新。",
+      "desc": "来自 Anthropic 的模型，竞技场 Elo 1434 分。数据每周自动更新。",
       "priceIn": 3,
       "priceOut": 15,
       "priceCacheHit": 0.3,
@@ -1791,7 +1761,7 @@
       "region": "overseas",
       "open": false,
       "elo": 1431,
-      "desc": "来自 OpenAI 的模型，竞技场 Elo 1428 分。数据每周自动更新。",
+      "desc": "来自 OpenAI 的模型，竞技场 Elo 1431 分。数据每周自动更新。",
       "aliases": [
         "gpt-5.6 luna",
         "GPT 5.6 luna"
@@ -1811,7 +1781,7 @@
       "region": "overseas",
       "open": false,
       "elo": 1430,
-      "desc": "来自 xAI 的模型，竞技场 Elo 1446 分。数据每周自动更新。",
+      "desc": "来自 xAI 的模型，竞技场 Elo 1430 分。数据每周自动更新。",
       "aliases": [
         "grok 4.6"
       ],
@@ -1830,7 +1800,7 @@
       "region": "china",
       "open": true,
       "elo": 1430,
-      "desc": "来自 智谱 的模型，竞技场 Elo 1429 分。数据每周自动更新。"
+      "desc": "来自 智谱 的模型，竞技场 Elo 1430 分。数据每周自动更新。"
     },
     {
       "id": "mistral-large-3",
@@ -1859,7 +1829,7 @@
       "region": "overseas",
       "open": false,
       "elo": 1429,
-      "desc": "来自 Mistral AI 的模型，竞技场 Elo 1425 分。数据每周自动更新。"
+      "desc": "来自 Mistral AI 的模型，竞技场 Elo 1429 分。数据每周自动更新。"
     },
     {
       "id": "mistral-large",
@@ -1868,7 +1838,7 @@
       "region": "overseas",
       "open": true,
       "elo": 1429,
-      "desc": "来自 Mistral AI 的模型，竞技场 Elo 1266 分。数据每周自动更新。",
+      "desc": "来自 Mistral AI 的模型，竞技场 Elo 1429 分。数据每周自动更新。",
       "aliases": [
         "mistral large",
         "Mistral large"
@@ -1881,7 +1851,7 @@
       "region": "overseas",
       "open": false,
       "elo": 1428,
-      "desc": "来自 OpenAI 的模型，竞技场 Elo 1429 分。数据每周自动更新。"
+      "desc": "来自 OpenAI 的模型，竞技场 Elo 1428 分。数据每周自动更新。"
     },
     {
       "id": "chatgpt-4o latest",
@@ -1899,7 +1869,7 @@
       "region": "overseas",
       "open": false,
       "elo": 1428,
-      "desc": "来自 OpenAI 的模型，竞技场 Elo 1301 分。数据每周自动更新。",
+      "desc": "来自 OpenAI 的模型，竞技场 Elo 1428 分。数据每周自动更新。",
       "priceIn": 2.5,
       "priceOut": 10,
       "priceCacheHit": 1.25,
@@ -1915,7 +1885,7 @@
       "region": "overseas",
       "open": false,
       "elo": 1428,
-      "desc": "来自 OpenAI 的模型，竞技场 Elo 1264 分。数据每周自动更新。"
+      "desc": "来自 OpenAI 的模型，竞技场 Elo 1428 分。数据每周自动更新。"
     },
     {
       "id": "longcat-flash-chat exp",
@@ -1924,7 +1894,7 @@
       "region": "china",
       "open": false,
       "elo": 1426,
-      "desc": "来自 美团 的模型，竞技场 Elo 1427 分。数据每周自动更新。"
+      "desc": "来自 美团 的模型，竞技场 Elo 1426 分。数据每周自动更新。"
     },
     {
       "id": "longcat-flash-chat",
@@ -1942,7 +1912,7 @@
       "region": "overseas",
       "open": false,
       "elo": 1426,
-      "desc": "来自 xAI 的模型，竞技场 Elo 1425 分。数据每周自动更新。",
+      "desc": "来自 xAI 的模型，竞技场 Elo 1426 分。数据每周自动更新。",
       "priceIn": 3,
       "priceOut": 15,
       "priceCacheHit": null,
@@ -1999,7 +1969,7 @@
       "region": "china",
       "open": true,
       "elo": 1425,
-      "desc": "来自 DeepSeek 的模型，竞技场 Elo 1424 分。数据每周自动更新。"
+      "desc": "来自 DeepSeek 的模型，竞技场 Elo 1425 分。数据每周自动更新。"
     },
     {
       "id": "mistral medium 3.1",
@@ -2008,7 +1978,7 @@
       "region": "overseas",
       "open": false,
       "elo": 1425,
-      "desc": "来自 Mistral AI 的模型，竞技场 Elo 1424 分。数据每周自动更新。"
+      "desc": "来自 Mistral AI 的模型，竞技场 Elo 1425 分。数据每周自动更新。"
     },
     {
       "id": "mistral medium",
@@ -2017,7 +1987,7 @@
       "region": "overseas",
       "open": false,
       "elo": 1425,
-      "desc": "来自 Mistral AI 的模型，竞技场 Elo 1165 分。数据每周自动更新。"
+      "desc": "来自 Mistral AI 的模型，竞技场 Elo 1425 分。数据每周自动更新。"
     },
     {
       "id": "minimax-m3",
@@ -2057,7 +2027,7 @@
       "region": "china",
       "open": false,
       "elo": 1423,
-      "desc": "来自 小米 的模型，竞技场 Elo 1422 分。数据每周自动更新。"
+      "desc": "来自 小米 的模型，竞技场 Elo 1423 分。数据每周自动更新。"
     },
     {
       "id": "beam 1.0 501b a23b",
@@ -2066,7 +2036,7 @@
       "region": "overseas",
       "open": true,
       "elo": 1422,
-      "desc": "来自 Reflection 的模型，竞技场 Elo 1426 分。数据每周自动更新。"
+      "desc": "来自 Reflection 的模型，竞技场 Elo 1422 分。数据每周自动更新。"
     },
     {
       "id": "mistral-3.5",
@@ -2109,7 +2079,7 @@
       "region": "china",
       "open": true,
       "elo": 1420,
-      "desc": "来自 阿里云 的模型，竞技场 Elo 1421 分。数据每周自动更新。"
+      "desc": "来自 阿里云 的模型，竞技场 Elo 1420 分。数据每周自动更新。"
     },
     {
       "id": "deepseek-v3.1",
@@ -2118,7 +2088,7 @@
       "region": "china",
       "open": true,
       "elo": 1420,
-      "desc": "来自 DeepSeek 的模型，竞技场 Elo 1419 分。数据每周自动更新。"
+      "desc": "来自 DeepSeek 的模型，竞技场 Elo 1420 分。数据每周自动更新。"
     },
     {
       "id": "qwen3-vl-235b-a22b",
@@ -2127,7 +2097,7 @@
       "region": "china",
       "open": true,
       "elo": 1420,
-      "desc": "来自 阿里云 的模型，竞技场 Elo 1401 分。数据每周自动更新。"
+      "desc": "来自 阿里云 的模型，竞技场 Elo 1420 分。数据每周自动更新。"
     },
     {
       "id": "claude-opus-4-1",
@@ -2136,7 +2106,7 @@
       "region": "overseas",
       "open": false,
       "elo": 1419,
-      "desc": "来自 Anthropic 的模型，竞技场 Elo 1418 分。数据每周自动更新。",
+      "desc": "来自 Anthropic 的模型，竞技场 Elo 1419 分。数据每周自动更新。",
       "priceIn": 15,
       "priceOut": 75,
       "priceCacheHit": 1.5,
@@ -2156,7 +2126,7 @@
       "region": "overseas",
       "open": false,
       "elo": 1419,
-      "desc": "来自 OpenAI 的模型，竞技场 Elo 1420 分。数据每周自动更新。",
+      "desc": "来自 OpenAI 的模型，竞技场 Elo 1419 分。数据每周自动更新。",
       "aliases": [
         "gpt-5.5 instant",
         "GPT 5.5 instant"
@@ -2176,7 +2146,7 @@
       "region": "china",
       "open": true,
       "elo": 1419,
-      "desc": "来自 DeepSeek 的模型，竞技场 Elo 1420 分。数据每周自动更新。"
+      "desc": "来自 DeepSeek 的模型，竞技场 Elo 1419 分。数据每周自动更新。"
     },
     {
       "id": "qwen3-235b-a22b-instruct",
@@ -2194,7 +2164,7 @@
       "region": "china",
       "open": true,
       "elo": 1419,
-      "desc": "来自 阿里云 的模型，竞技场 Elo 1414 分。数据每周自动更新。"
+      "desc": "来自 阿里云 的模型，竞技场 Elo 1419 分。数据每周自动更新。"
     },
     {
       "id": "qwen3.5-122b-a10b",
@@ -2247,7 +2217,7 @@
       "region": "china",
       "open": true,
       "elo": 1417,
-      "desc": "来自 阿里云 的模型，竞技场 Elo 1419 分。数据每周自动更新。"
+      "desc": "来自 阿里云 的模型，竞技场 Elo 1417 分。数据每周自动更新。"
     },
     {
       "id": "gpt-4.5 preview",
@@ -2265,7 +2235,7 @@
       "region": "china",
       "open": true,
       "elo": 1417,
-      "desc": "来自 阿里云 的模型，竞技场 Elo 1368 分。数据每周自动更新。"
+      "desc": "来自 阿里云 的模型，竞技场 Elo 1417 分。数据每周自动更新。"
     },
     {
       "id": "gemini-3.1-flash",
@@ -2274,7 +2244,7 @@
       "region": "overseas",
       "open": false,
       "elo": 1416,
-      "desc": "来自 Google 的模型，竞技场 Elo 1415 分。数据每周自动更新。"
+      "desc": "来自 Google 的模型，竞技场 Elo 1416 分。数据每周自动更新。"
     },
     {
       "id": "gemini 3.1 flash-lite preview",
@@ -2299,7 +2269,7 @@
       "region": "overseas",
       "open": false,
       "elo": 1415,
-      "desc": "来自 xAI 的模型，竞技场 Elo 1409 分。数据每周自动更新。",
+      "desc": "来自 xAI 的模型，竞技场 Elo 1415 分。数据每周自动更新。",
       "priceIn": 0.2,
       "priceOut": 0.5,
       "priceCacheHit": null,
@@ -2315,7 +2285,7 @@
       "region": "overseas",
       "open": false,
       "elo": 1415,
-      "desc": "来自 Mistral AI 的模型，竞技场 Elo 1427 分。数据每周自动更新。",
+      "desc": "来自 Mistral AI 的模型，竞技场 Elo 1415 分。数据每周自动更新。",
       "aliases": [
         "mistral large 4",
         "Mistral large 4"
@@ -2353,7 +2323,7 @@
       "region": "china",
       "open": true,
       "elo": 1414,
-      "desc": "来自 月之暗面 的模型，竞技场 Elo 1379 分。数据每周自动更新。"
+      "desc": "来自 月之暗面 的模型，竞技场 Elo 1414 分。数据每周自动更新。"
     },
     {
       "id": "inkling-small",
@@ -2362,7 +2332,7 @@
       "region": "overseas",
       "open": true,
       "elo": 1414,
-      "desc": "来自 Thinky 的模型，竞技场 Elo 1413 分。数据每周自动更新。",
+      "desc": "来自 Thinky 的模型，竞技场 Elo 1414 分。数据每周自动更新。",
       "aliases": [
         "inkling small",
         "Inkling small"
@@ -2411,7 +2381,7 @@
       "region": "overseas",
       "open": false,
       "elo": 1412,
-      "desc": "来自 Google 的模型，竞技场 Elo 1407 分。数据每周自动更新。"
+      "desc": "来自 Google 的模型，竞技场 Elo 1412 分。数据每周自动更新。"
     },
     {
       "id": "mimo-v2-flash",
@@ -2465,7 +2435,7 @@
       "region": "china",
       "open": true,
       "elo": 1409,
-      "desc": "来自 阿里云 的模型，竞技场 Elo 1408 分。数据每周自动更新。",
+      "desc": "来自 阿里云 的模型，竞技场 Elo 1409 分。数据每周自动更新。",
       "priceIn": 1.8,
       "priceOut": 14.4,
       "priceCurrency": "CNY",
@@ -2500,7 +2470,7 @@
       "region": "overseas",
       "open": true,
       "elo": 1408,
-      "desc": "来自 NVIDIA 的模型，竞技场 Elo 1409 分。数据每周自动更新。",
+      "desc": "来自 NVIDIA 的模型，竞技场 Elo 1408 分。数据每周自动更新。",
       "priceIn": 0.15,
       "priceOut": 0.5,
       "priceCacheHit": 0.04,
@@ -2516,7 +2486,7 @@
       "region": "overseas",
       "open": true,
       "elo": 1408,
-      "desc": "来自 NVIDIA 的模型，竞技场 Elo 1407 分。数据每周自动更新。",
+      "desc": "来自 NVIDIA 的模型，竞技场 Elo 1408 分。数据每周自动更新。",
       "priceIn": 0.15,
       "priceOut": 0.5,
       "priceCacheHit": 0.04,
@@ -2532,7 +2502,7 @@
       "region": "overseas",
       "open": false,
       "elo": 1407,
-      "desc": "来自 xAI 的模型，竞技场 Elo 1410 分。数据每周自动更新。",
+      "desc": "来自 xAI 的模型，竞技场 Elo 1407 分。数据每周自动更新。",
       "aliases": [
         "grok 4"
       ],
@@ -2551,7 +2521,7 @@
       "region": "overseas",
       "open": false,
       "elo": 1407,
-      "desc": "来自 xAI 的模型，竞技场 Elo 1398 分。数据每周自动更新。",
+      "desc": "来自 xAI 的模型，竞技场 Elo 1407 分。数据每周自动更新。",
       "aliases": [
         "grok 4 fast",
         "Grok 4 fast"
@@ -2571,7 +2541,7 @@
       "region": "overseas",
       "open": false,
       "elo": 1407,
-      "desc": "来自 OpenAI 的模型，竞技场 Elo 1406 分。数据每周自动更新。",
+      "desc": "来自 OpenAI 的模型，竞技场 Elo 1407 分。数据每周自动更新。",
       "priceIn": 1.25,
       "priceOut": 10,
       "priceCacheHit": 0.125,
@@ -2637,7 +2607,7 @@
       "region": "overseas",
       "open": false,
       "elo": 1404,
-      "desc": "来自 OpenAI 的模型，竞技场 Elo 1414 分。数据每周自动更新。",
+      "desc": "来自 OpenAI 的模型，竞技场 Elo 1404 分。数据每周自动更新。",
       "priceIn": 8,
       "priceOut": 40,
       "priceCacheHit": 0.4,
@@ -2653,7 +2623,7 @@
       "region": "overseas",
       "open": false,
       "elo": 1403,
-      "desc": "来自 OpenAI 的模型，竞技场 Elo 1404 分。数据每周自动更新。",
+      "desc": "来自 OpenAI 的模型，竞技场 Elo 1403 分。数据每周自动更新。",
       "aliases": [
         "gpt-5 chat",
         "GPT 5 chat"
@@ -2675,7 +2645,7 @@
       "region": "china",
       "open": true,
       "elo": 1402,
-      "desc": "来自 阶跃星辰 的模型，竞技场 Elo 1404 分。数据每周自动更新。",
+      "desc": "来自 阶跃星辰 的模型，竞技场 Elo 1402 分。数据每周自动更新。",
       "priceIn": 0.1,
       "priceOut": 0.3,
       "priceCacheHit": 0.02,
@@ -2691,7 +2661,7 @@
       "region": "overseas",
       "open": false,
       "elo": 1402,
-      "desc": "来自 Thinky 的模型，竞技场 Elo 1403 分。数据每周自动更新。"
+      "desc": "来自 Thinky 的模型，竞技场 Elo 1402 分。数据每周自动更新。"
     },
     {
       "id": "hy3 preview",
@@ -2709,7 +2679,7 @@
       "region": "china",
       "open": false,
       "elo": 1401,
-      "desc": "来自 腾讯 的模型，竞技场 Elo 1400 分。数据每周自动更新。",
+      "desc": "来自 腾讯 的模型，竞技场 Elo 1401 分。数据每周自动更新。",
       "aliases": [
         "hunyuan t1",
         "Hunyuan t1"
@@ -2722,7 +2692,7 @@
       "region": "overseas",
       "open": false,
       "elo": 1400,
-      "desc": "来自 OpenAI 的模型，竞技场 Elo 1396 分。数据每周自动更新。",
+      "desc": "来自 OpenAI 的模型，竞技场 Elo 1400 分。数据每周自动更新。",
       "aliases": [
         "gpt-6 sol",
         "GPT 6 sol"
@@ -2742,7 +2712,7 @@
       "region": "overseas",
       "open": false,
       "elo": 1400,
-      "desc": "来自 Anthropic 的模型，竞技场 Elo 1401 分。数据每周自动更新。",
+      "desc": "来自 Anthropic 的模型，竞技场 Elo 1400 分。数据每周自动更新。",
       "priceIn": 0.1,
       "priceOut": 0.5,
       "priceCurrency": "USD",
@@ -2757,7 +2727,7 @@
       "region": "overseas",
       "open": false,
       "elo": 1398,
-      "desc": "来自 xAI 的模型，竞技场 Elo 1397 分。数据每周自动更新。",
+      "desc": "来自 xAI 的模型，竞技场 Elo 1398 分。数据每周自动更新。",
       "aliases": [
         "grok 4.7"
       ],
@@ -2800,7 +2770,7 @@
       "region": "overseas",
       "open": false,
       "elo": 1397,
-      "desc": "来自 xAI 的模型，竞技场 Elo 1398 分。数据每周自动更新。",
+      "desc": "来自 xAI 的模型，竞技场 Elo 1397 分。数据每周自动更新。",
       "aliases": [
         "grok 4.3"
       ],
@@ -2819,7 +2789,7 @@
       "region": "overseas",
       "open": false,
       "elo": 1397,
-      "desc": "来自 Anthropic 的模型，竞技场 Elo 1394 分。数据每周自动更新。",
+      "desc": "来自 Anthropic 的模型，竞技场 Elo 1397 分。数据每周自动更新。",
       "priceIn": 1,
       "priceOut": 5,
       "priceCacheHit": 0.1,
@@ -2848,7 +2818,7 @@
       "region": "china",
       "open": true,
       "elo": 1395,
-      "desc": "来自 阿里云 的模型，竞技场 Elo 1396 分。数据每周自动更新。",
+      "desc": "来自 阿里云 的模型，竞技场 Elo 1395 分。数据每周自动更新。",
       "priceIn": 1.6,
       "priceOut": 12.8,
       "priceCurrency": "CNY",
@@ -2863,7 +2833,7 @@
       "region": "china",
       "open": true,
       "elo": 1394,
-      "desc": "来自 阿里云 的模型，竞技场 Elo 1393 分。数据每周自动更新。"
+      "desc": "来自 阿里云 的模型，竞技场 Elo 1394 分。数据每周自动更新。"
     },
     {
       "id": "minimax-m2.1",
@@ -2872,7 +2842,7 @@
       "region": "china",
       "open": true,
       "elo": 1392,
-      "desc": "来自 MiniMax 的模型，竞技场 Elo 1391 分。数据每周自动更新。",
+      "desc": "来自 MiniMax 的模型，竞技场 Elo 1392 分。数据每周自动更新。",
       "priceIn": 0.3,
       "priceOut": 1.2,
       "priceCacheHit": null,
@@ -2904,7 +2874,7 @@
       "region": "overseas",
       "open": true,
       "elo": 1390,
-      "desc": "来自 Meta 的模型，竞技场 Elo 1391 分。数据每周自动更新。",
+      "desc": "来自 Meta 的模型，竞技场 Elo 1390 分。数据每周自动更新。",
       "aliases": [
         "muse glimmer",
         "Muse glimmer"
@@ -2917,7 +2887,7 @@
       "region": "overseas",
       "open": false,
       "elo": 1389,
-      "desc": "来自 OpenAI 的模型，竞技场 Elo 1392 分。数据每周自动更新。",
+      "desc": "来自 OpenAI 的模型，竞技场 Elo 1389 分。数据每周自动更新。",
       "aliases": [
         "gpt-6 luna",
         "GPT 6 luna"
@@ -2937,7 +2907,7 @@
       "region": "overseas",
       "open": false,
       "elo": 1389,
-      "desc": "来自 OpenAI 的模型，竞技场 Elo 1388 分。数据每周自动更新。",
+      "desc": "来自 OpenAI 的模型，竞技场 Elo 1389 分。数据每周自动更新。",
       "aliases": [
         "gpt-5.3 chat",
         "GPT 5.3 chat"
@@ -2959,7 +2929,7 @@
       "region": "overseas",
       "open": false,
       "elo": 1388,
-      "desc": "来自 Upstage 的模型，竞技场 Elo 1378 分。数据每周自动更新。"
+      "desc": "来自 Upstage 的模型，竞技场 Elo 1388 分。数据每周自动更新。"
     },
     {
       "id": "glm-4.5-air",
@@ -2968,7 +2938,7 @@
       "region": "china",
       "open": true,
       "elo": 1384,
-      "desc": "来自 智谱 的模型，竞技场 Elo 1383 分。数据每周自动更新。",
+      "desc": "来自 智谱 的模型，竞技场 Elo 1384 分。数据每周自动更新。",
       "priceIn": 1.2,
       "priceOut": 8.0,
       "priceCacheHit": 0.24,
@@ -2993,7 +2963,7 @@
       "region": "china",
       "open": true,
       "elo": 1384,
-      "desc": "来自 阿里云 的模型，竞技场 Elo 1317 分。数据每周自动更新。"
+      "desc": "来自 阿里云 的模型，竞技场 Elo 1384 分。数据每周自动更新。"
     },
     {
       "id": "gemini-2.5-flash-09-no",
@@ -3002,7 +2972,7 @@
       "region": "overseas",
       "open": false,
       "elo": 1381,
-      "desc": "来自 Google 的模型，竞技场 Elo 1379 分。数据每周自动更新。"
+      "desc": "来自 Google 的模型，竞技场 Elo 1381 分。数据每周自动更新。"
     },
     {
       "id": "kimi k2 preview",
@@ -3036,7 +3006,7 @@
       "region": "china",
       "open": false,
       "elo": 1377,
-      "desc": "来自 腾讯 的模型，竞技场 Elo 1376 分。数据每周自动更新。",
+      "desc": "来自 腾讯 的模型，竞技场 Elo 1377 分。数据每周自动更新。",
       "aliases": [
         "hunyuan turbos",
         "Hunyuan turbos"
@@ -3065,7 +3035,7 @@
       "region": "overseas",
       "open": false,
       "elo": 1377,
-      "desc": "来自 Anthropic 的模型，竞技场 Elo 1376 分。数据每周自动更新。",
+      "desc": "来自 Anthropic 的模型，竞技场 Elo 1377 分。数据每周自动更新。",
       "aliases": [
         "claude opus 4",
         "Claude opus 4"
@@ -3085,7 +3055,7 @@
       "region": "china",
       "open": false,
       "elo": 1377,
-      "desc": "来自 腾讯 的模型，竞技场 Elo 1312 分。数据每周自动更新。",
+      "desc": "来自 腾讯 的模型，竞技场 Elo 1377 分。数据每周自动更新。",
       "aliases": [
         "hunyuan turbo",
         "Hunyuan turbo"
@@ -3098,7 +3068,7 @@
       "region": "china",
       "open": true,
       "elo": 1376,
-      "desc": "来自 智谱 的模型，竞技场 Elo 1374 分。数据每周自动更新。"
+      "desc": "来自 智谱 的模型，竞技场 Elo 1376 分。数据每周自动更新。"
     },
     {
       "id": "gpt-5-mini",
@@ -3127,7 +3097,7 @@
       "region": "china",
       "open": true,
       "elo": 1373,
-      "desc": "来自 DeepSeek 的模型，竞技场 Elo 1428 分。数据每周自动更新。"
+      "desc": "来自 DeepSeek 的模型，竞技场 Elo 1373 分。数据每周自动更新。"
     },
     {
       "id": "gpt-5.4-nano",
@@ -3136,7 +3106,7 @@
       "region": "overseas",
       "open": false,
       "elo": 1372,
-      "desc": "来自 OpenAI 的模型，竞技场 Elo 1373 分。数据每周自动更新。",
+      "desc": "来自 OpenAI 的模型，竞技场 Elo 1372 分。数据每周自动更新。",
       "aliases": [
         "gpt-5.4 nano",
         "GPT 5.4 nano"
@@ -3165,7 +3135,7 @@
       "region": "overseas",
       "open": false,
       "elo": 1370,
-      "desc": "来自 xAI 的模型，竞技场 Elo 1367 分。数据每周自动更新。",
+      "desc": "来自 xAI 的模型，竞技场 Elo 1370 分。数据每周自动更新。",
       "aliases": [
         "grok 3 mini",
         "Grok 3 mini"
@@ -3203,7 +3173,7 @@
       "region": "overseas",
       "open": true,
       "elo": 1366,
-      "desc": "来自 OpenAI 的模型，竞技场 Elo 1365 分。数据每周自动更新。"
+      "desc": "来自 OpenAI 的模型，竞技场 Elo 1366 分。数据每周自动更新。"
     },
     {
       "id": "grok 3 mini beta",
@@ -3255,7 +3225,7 @@
       "region": "overseas",
       "open": true,
       "elo": 1361,
-      "desc": "来自 Ibm 的模型，竞技场 Elo 1363 分。数据每周自动更新。",
+      "desc": "来自 Ibm 的模型，竞技场 Elo 1361 分。数据每周自动更新。",
       "aliases": [
         "granite 4.2 30b"
       ]
@@ -3267,7 +3237,7 @@
       "region": "overseas",
       "open": true,
       "elo": 1361,
-      "desc": "来自 Ant-Group 的模型，竞技场 Elo 1363 分。数据每周自动更新。"
+      "desc": "来自 Ant-Group 的模型，竞技场 Elo 1361 分。数据每周自动更新。"
     },
     {
       "id": "minimax-m2.5",
@@ -3305,7 +3275,7 @@
       "region": "china",
       "open": true,
       "elo": 1356,
-      "desc": "来自 阿里云 的模型，竞技场 Elo 1357 分。数据每周自动更新。"
+      "desc": "来自 阿里云 的模型，竞技场 Elo 1356 分。数据每周自动更新。"
     },
     {
       "id": "intellect-3",
@@ -3323,7 +3293,7 @@
       "region": "overseas",
       "open": false,
       "elo": 1354,
-      "desc": "来自 Inception-Ai 的模型，竞技场 Elo 1357 分。数据每周自动更新。",
+      "desc": "来自 Inception-Ai 的模型，竞技场 Elo 1354 分。数据每周自动更新。",
       "aliases": [
         "mercury 2"
       ]
@@ -3335,7 +3305,7 @@
       "region": "overseas",
       "open": false,
       "elo": 1354,
-      "desc": "来自 Inception-Ai 的模型，竞技场 Elo 1282 分。数据每周自动更新。"
+      "desc": "来自 Inception-Ai 的模型，竞技场 Elo 1354 分。数据每周自动更新。"
     },
     {
       "id": "gemini-2.0-flash-001",
@@ -3353,7 +3323,7 @@
       "region": "overseas",
       "open": false,
       "elo": 1354,
-      "desc": "来自 Google 的模型，竞技场 Elo 1330 分。数据每周自动更新。",
+      "desc": "来自 Google 的模型，竞技场 Elo 1354 分。数据每周自动更新。",
       "aliases": [
         "gemini 2.0 flash",
         "Gemini 2.0 flash"
@@ -3366,7 +3336,7 @@
       "region": "overseas",
       "open": false,
       "elo": 1353,
-      "desc": "来自 OpenAI 的模型，竞技场 Elo 1366 分。数据每周自动更新。",
+      "desc": "来自 OpenAI 的模型，竞技场 Elo 1353 分。数据每周自动更新。",
       "priceIn": 15,
       "priceOut": 60,
       "priceCacheHit": 7.5,
@@ -3382,7 +3352,7 @@
       "region": "overseas",
       "open": false,
       "elo": 1353,
-      "desc": "来自 OpenAI 的模型，竞技场 Elo 1352 分。数据每周自动更新。"
+      "desc": "来自 OpenAI 的模型，竞技场 Elo 1353 分。数据每周自动更新。"
     },
     {
       "id": "claude-sonnet-4",
@@ -3391,7 +3361,7 @@
       "region": "overseas",
       "open": false,
       "elo": 1351,
-      "desc": "来自 Anthropic 的模型，竞技场 Elo 1349 分。数据每周自动更新。",
+      "desc": "来自 Anthropic 的模型，竞技场 Elo 1351 分。数据每周自动更新。",
       "aliases": [
         "claude sonnet 4",
         "Claude sonnet 4"
@@ -3404,7 +3374,7 @@
       "region": "china",
       "open": true,
       "elo": 1351,
-      "desc": "来自 智谱 的模型，竞技场 Elo 1353 分。数据每周自动更新。",
+      "desc": "来自 智谱 的模型，竞技场 Elo 1351 分。数据每周自动更新。",
       "priceIn": 0.0,
       "priceOut": 0.0,
       "priceCacheHit": 0.0,
@@ -3429,7 +3399,7 @@
       "region": "overseas",
       "open": true,
       "elo": 1348,
-      "desc": "来自 NVIDIA 的模型，竞技场 Elo 1349 分。数据每周自动更新。",
+      "desc": "来自 NVIDIA 的模型，竞技场 Elo 1348 分。数据每周自动更新。",
       "priceIn": 0.055,
       "priceOut": 0.22,
       "priceCacheHit": 0.05,
@@ -3461,7 +3431,7 @@
       "region": "overseas",
       "open": true,
       "elo": 1347,
-      "desc": "来自 Thinky 的模型，竞技场 Elo 1344 分。数据每周自动更新。"
+      "desc": "来自 Thinky 的模型，竞技场 Elo 1347 分。数据每周自动更新。"
     },
     {
       "id": "minimax-m1",
@@ -3470,7 +3440,7 @@
       "region": "china",
       "open": true,
       "elo": 1343,
-      "desc": "来自 MiniMax 的模型，竞技场 Elo 1342 分。数据每周自动更新。"
+      "desc": "来自 MiniMax 的模型，竞技场 Elo 1343 分。数据每周自动更新。"
     },
     {
       "id": "gpt-4.1",
@@ -3479,7 +3449,7 @@
       "region": "overseas",
       "open": false,
       "elo": 1341,
-      "desc": "来自 OpenAI 的模型，竞技场 Elo 1382 分。数据每周自动更新。",
+      "desc": "来自 OpenAI 的模型，竞技场 Elo 1341 分。数据每周自动更新。",
       "priceIn": 2,
       "priceOut": 8,
       "priceCacheHit": 0.5,
@@ -3515,7 +3485,7 @@
       "region": "overseas",
       "open": true,
       "elo": 1340,
-      "desc": "来自 其他 的模型，竞技场 Elo 1342 分。数据每周自动更新。"
+      "desc": "来自 其他 的模型，竞技场 Elo 1340 分。数据每周自动更新。"
     },
     {
       "id": "minimax-m2",
@@ -3524,7 +3494,7 @@
       "region": "china",
       "open": true,
       "elo": 1340,
-      "desc": "来自 MiniMax 的模型，竞技场 Elo 1342 分。数据每周自动更新。",
+      "desc": "来自 MiniMax 的模型，竞技场 Elo 1340 分。数据每周自动更新。",
       "priceIn": 0.3,
       "priceOut": 1.2,
       "priceCacheHit": null,
@@ -3549,7 +3519,11 @@
       "region": "overseas",
       "open": true,
       "elo": 1340,
-      "desc": "来自 NVIDIA 的模型，竞技场 Elo 1338 分。数据每周自动更新。"
+      "desc": "来自 NVIDIA 的模型，竞技场 Elo 1340 分。数据每周自动更新。",
+      "aliases": [
+        "llama 3.3 nemotron super 49b v1.5",
+        "Llama 3.3 nemotron super 49b v1.5"
+      ]
     },
     {
       "id": "trinity large thinking",
@@ -3567,7 +3541,7 @@
       "region": "china",
       "open": false,
       "elo": 1339,
-      "desc": "来自 阶跃星辰 的模型，竞技场 Elo 1336 分。数据每周自动更新。"
+      "desc": "来自 阶跃星辰 的模型，竞技场 Elo 1339 分。数据每周自动更新。"
     },
     {
       "id": "trinity large preview",
@@ -3579,22 +3553,13 @@
       "desc": "来自 其他 的模型，竞技场 Elo 1339 分。数据每周自动更新。"
     },
     {
-      "id": "llama 3.3 nemotron super 49b v1.5",
-      "name": "Llama 3.3 nemotron super 49b v1.5",
-      "provider": "NVIDIA",
-      "region": "overseas",
-      "open": true,
-      "elo": 1338,
-      "desc": "来自 NVIDIA 的模型，竞技场 Elo 1338 分。数据每周自动更新。"
-    },
-    {
       "id": "mistral-small",
       "name": "Mistral Small",
       "provider": "Mistral AI",
       "region": "overseas",
       "open": true,
       "elo": 1338,
-      "desc": "来自 Mistral AI 的模型，竞技场 Elo 1339 分。数据每周自动更新。"
+      "desc": "来自 Mistral AI 的模型，竞技场 Elo 1338 分。数据每周自动更新。"
     },
     {
       "id": "mistral small 3.2",
@@ -3619,7 +3584,7 @@
       "region": "overseas",
       "open": false,
       "elo": 1337,
-      "desc": "来自 OpenAI 的模型，竞技场 Elo 1409 分。数据每周自动更新。"
+      "desc": "来自 OpenAI 的模型，竞技场 Elo 1337 分。数据每周自动更新。"
     },
     {
       "id": "o3-mini",
@@ -3659,7 +3624,7 @@
       "region": "overseas",
       "open": true,
       "elo": 1334,
-      "desc": "来自 Ant-Group 的模型，竞技场 Elo 1332 分。数据每周自动更新。"
+      "desc": "来自 Ant-Group 的模型，竞技场 Elo 1334 分。数据每周自动更新。"
     },
     {
       "id": "deepseek-v3",
@@ -3668,7 +3633,7 @@
       "region": "china",
       "open": true,
       "elo": 1333,
-      "desc": "来自 DeepSeek 的模型，竞技场 Elo 1375 分。数据每周自动更新。"
+      "desc": "来自 DeepSeek 的模型，竞技场 Elo 1333 分。数据每周自动更新。"
     },
     {
       "id": "glm-4.5v",
@@ -3677,7 +3642,7 @@
       "region": "china",
       "open": true,
       "elo": 1333,
-      "desc": "来自 智谱 的模型，竞技场 Elo 1334 分。数据每周自动更新。"
+      "desc": "来自 智谱 的模型，竞技场 Elo 1333 分。数据每周自动更新。"
     },
     {
       "id": "glm-4-plus",
@@ -3734,7 +3699,7 @@
       "region": "china",
       "open": false,
       "elo": 1331,
-      "desc": "来自 智谱 的模型，竞技场 Elo 1226 分。数据每周自动更新。"
+      "desc": "来自 智谱 的模型，竞技场 Elo 1331 分。数据每周自动更新。"
     },
     {
       "id": "gemini 2.0 flash-lite preview",
@@ -3768,7 +3733,7 @@
       "region": "overseas",
       "open": true,
       "elo": 1329,
-      "desc": "来自 NVIDIA 的模型，竞技场 Elo 1331 分。数据每周自动更新。",
+      "desc": "来自 NVIDIA 的模型，竞技场 Elo 1329 分。数据每周自动更新。",
       "priceIn": 0.06,
       "priceOut": 0.2,
       "priceCacheHit": 0.04,
@@ -3793,7 +3758,7 @@
       "region": "china",
       "open": false,
       "elo": 1326,
-      "desc": "来自 阿里云 的模型，竞技场 Elo 1327 分。数据每周自动更新。",
+      "desc": "来自 阿里云 的模型，竞技场 Elo 1326 分。数据每周自动更新。",
       "priceIn": 4.8,
       "priceOut": 64.0,
       "priceCurrency": "CNY",
@@ -3808,7 +3773,7 @@
       "region": "china",
       "open": false,
       "elo": 1322,
-      "desc": "来自 阶跃星辰 的模型，竞技场 Elo 1321 分。数据每周自动更新。"
+      "desc": "来自 阶跃星辰 的模型，竞技场 Elo 1322 分。数据每周自动更新。"
     },
     {
       "id": "step-2 16k exp",
@@ -3859,7 +3824,7 @@
       "region": "overseas",
       "open": true,
       "elo": 1320,
-      "desc": "来自 Ibm 的模型，竞技场 Elo 1318 分。数据每周自动更新。",
+      "desc": "来自 Ibm 的模型，竞技场 Elo 1320 分。数据每周自动更新。",
       "aliases": [
         "granite 4.2 8b"
       ]
@@ -3898,7 +3863,7 @@
       "region": "overseas",
       "open": false,
       "elo": 1314,
-      "desc": "来自 Anthropic 的模型，竞技场 Elo 1315 分。数据每周自动更新。",
+      "desc": "来自 Anthropic 的模型，竞技场 Elo 1314 分。数据每周自动更新。",
       "aliases": [
         "claude 3.7 sonnet",
         "Claude 3.7 sonnet"
@@ -3911,7 +3876,11 @@
       "region": "overseas",
       "open": true,
       "elo": 1314,
-      "desc": "来自 NVIDIA 的模型，竞技场 Elo 1308 分。数据每周自动更新。"
+      "desc": "来自 NVIDIA 的模型，竞技场 Elo 1314 分。数据每周自动更新。",
+      "aliases": [
+        "llama 3.3 nemotron super 49b v1",
+        "Llama 3.3 nemotron super 49b v1"
+      ]
     },
     {
       "id": "olmo-3.1-32b-instruct",
@@ -3925,15 +3894,6 @@
         "olmo 3.1 32b instruct",
         "Olmo 3.1 32b instruct"
       ]
-    },
-    {
-      "id": "llama 3.3 nemotron super 49b v1",
-      "name": "Llama 3.3 nemotron super 49b v1",
-      "provider": "NVIDIA",
-      "region": "overseas",
-      "open": true,
-      "elo": 1308,
-      "desc": "来自 NVIDIA 的模型，竞技场 Elo 1308 分。数据每周自动更新。"
     },
     {
       "id": "gemma-3n-e4b-it",
@@ -3968,7 +3928,7 @@
       "region": "overseas",
       "open": true,
       "elo": 1299,
-      "desc": "来自 Allenai 的模型，竞技场 Elo 1298 分。数据每周自动更新。",
+      "desc": "来自 Allenai 的模型，竞技场 Elo 1299 分。数据每周自动更新。",
       "aliases": [
         "olmo 3 32b think",
         "Olmo 3 32b think"
@@ -4010,7 +3970,7 @@
       "region": "overseas",
       "open": true,
       "elo": 1293,
-      "desc": "来自 Ibm 的模型，竞技场 Elo 1299 分。数据每周自动更新。",
+      "desc": "来自 Ibm 的模型，竞技场 Elo 1293 分。数据每周自动更新。",
       "aliases": [
         "granite 4.2 3b"
       ]
@@ -4022,7 +3982,7 @@
       "region": "overseas",
       "open": true,
       "elo": 1291,
-      "desc": "来自 其他 的模型，竞技场 Elo 1292 分。数据每周自动更新。",
+      "desc": "来自 其他 的模型，竞技场 Elo 1291 分。数据每周自动更新。",
       "aliases": [
         "athene v2 chat",
         "Athene v2 chat"
@@ -4035,7 +3995,7 @@
       "region": "overseas",
       "open": true,
       "elo": 1291,
-      "desc": "来自 Ibm 的模型，竞技场 Elo 1292 分。数据每周自动更新。",
+      "desc": "来自 Ibm 的模型，竞技场 Elo 1291 分。数据每周自动更新。",
       "aliases": [
         "granite 4.1 8b"
       ]
@@ -4127,7 +4087,7 @@
       "region": "overseas",
       "open": true,
       "elo": 1286,
-      "desc": "来自 Allenai 的模型，竞技场 Elo 1295 分。数据每周自动更新。",
+      "desc": "来自 Allenai 的模型，竞技场 Elo 1286 分。数据每周自动更新。",
       "aliases": [
         "molmo 2 8b"
       ]
@@ -4139,7 +4099,7 @@
       "region": "overseas",
       "open": false,
       "elo": 1286,
-      "desc": "来自 OpenAI 的模型，竞技场 Elo 1287 分。数据每周自动更新。",
+      "desc": "来自 OpenAI 的模型，竞技场 Elo 1286 分。数据每周自动更新。",
       "aliases": [
         "gpt-4o mini",
         "GPT 4o mini"
@@ -4188,7 +4148,7 @@
       "region": "overseas",
       "open": true,
       "elo": 1284,
-      "desc": "来自 Meta 的模型，竞技场 Elo 1266 分。数据每周自动更新。",
+      "desc": "来自 Meta 的模型，竞技场 Elo 1284 分。数据每周自动更新。",
       "aliases": [
         "llama 3.1 405b instruct",
         "Llama 3.1 405b instruct"
@@ -4223,7 +4183,7 @@
       "region": "overseas",
       "open": false,
       "elo": 1281,
-      "desc": "来自 xAI 的模型，竞技场 Elo 1305 分。数据每周自动更新。",
+      "desc": "来自 xAI 的模型，竞技场 Elo 1281 分。数据每周自动更新。",
       "aliases": [
         "grok 2"
       ]
@@ -4261,7 +4221,7 @@
       "region": "overseas",
       "open": true,
       "elo": 1279,
-      "desc": "来自 Meta 的模型，竞技场 Elo 1280 分。数据每周自动更新。",
+      "desc": "来自 Meta 的模型，竞技场 Elo 1279 分。数据每周自动更新。",
       "aliases": [
         "llama 4 scout 17b 16e instruct",
         "Llama 4 scout 17b 16e instruct"
@@ -4274,7 +4234,7 @@
       "region": "overseas",
       "open": true,
       "elo": 1277,
-      "desc": "来自 Mistral AI 的模型，竞技场 Elo 1278 分。数据每周自动更新。",
+      "desc": "来自 Mistral AI 的模型，竞技场 Elo 1277 分。数据每周自动更新。",
       "aliases": [
         "mistral small 3.1 24b instruct",
         "Mistral small 3.1 24b instruct"
@@ -4287,7 +4247,7 @@
       "region": "overseas",
       "open": true,
       "elo": 1274,
-      "desc": "来自 Meta 的模型，竞技场 Elo 1275 分。数据每周自动更新。",
+      "desc": "来自 Meta 的模型，竞技场 Elo 1274 分。数据每周自动更新。",
       "aliases": [
         "llama 3.3 70b instruct",
         "Llama 3.3 70b instruct"
@@ -4313,7 +4273,7 @@
       "region": "overseas",
       "open": false,
       "elo": 1273,
-      "desc": "来自 Google 的模型，竞技场 Elo 1274 分。数据每周自动更新。"
+      "desc": "来自 Google 的模型，竞技场 Elo 1273 分。数据每周自动更新。"
     },
     {
       "id": "gpt-4-turbo",
@@ -4342,7 +4302,7 @@
       "region": "china",
       "open": true,
       "elo": 1271,
-      "desc": "来自 DeepSeek 的模型，竞技场 Elo 1294 分。数据每周自动更新。"
+      "desc": "来自 DeepSeek 的模型，竞技场 Elo 1271 分。数据每周自动更新。"
     },
     {
       "id": "olmo-3.1-32b-think",
@@ -4351,7 +4311,7 @@
       "region": "overseas",
       "open": true,
       "elo": 1271,
-      "desc": "来自 Allenai 的模型，竞技场 Elo 1270 分。数据每周自动更新。",
+      "desc": "来自 Allenai 的模型，竞技场 Elo 1271 分。数据每周自动更新。",
       "aliases": [
         "olmo 3.1 32b think",
         "Olmo 3.1 32b think"
@@ -4416,7 +4376,7 @@
       "region": "overseas",
       "open": false,
       "elo": 1263,
-      "desc": "来自 Amazon 的模型，竞技场 Elo 1259 分。数据每周自动更新。"
+      "desc": "来自 Amazon 的模型，竞技场 Elo 1263 分。数据每周自动更新。"
     },
     {
       "id": "gemini-1.5-pro-api",
@@ -4502,7 +4462,7 @@
       "region": "overseas",
       "open": false,
       "elo": 1255,
-      "desc": "来自 Mistral AI 的模型，竞技场 Elo 1254 分。数据每周自动更新。"
+      "desc": "来自 Mistral AI 的模型，竞技场 Elo 1255 分。数据每周自动更新。"
     },
     {
       "id": "magistral medium",
@@ -4520,7 +4480,7 @@
       "region": "overseas",
       "open": false,
       "elo": 1248,
-      "desc": "来自 其他 的模型，竞技场 Elo 1249 分。数据每周自动更新。",
+      "desc": "来自 其他 的模型，竞技场 Elo 1248 分。数据每周自动更新。",
       "aliases": [
         "reka core",
         "Reka core"
@@ -4533,7 +4493,7 @@
       "region": "overseas",
       "open": true,
       "elo": 1243,
-      "desc": "来自 Ibm 的模型，竞技场 Elo 1241 分。数据每周自动更新。"
+      "desc": "来自 Ibm 的模型，竞技场 Elo 1243 分。数据每周自动更新。"
     },
     {
       "id": "granite-4.0-h-small",
@@ -4542,7 +4502,7 @@
       "region": "overseas",
       "open": true,
       "elo": 1241,
-      "desc": "来自 Ibm 的模型，竞技场 Elo 1242 分。数据每周自动更新。"
+      "desc": "来自 Ibm 的模型，竞技场 Elo 1241 分。数据每周自动更新。"
     },
     {
       "id": "gemini-1.5-flash-001",
@@ -4573,7 +4533,7 @@
       "region": "overseas",
       "open": true,
       "elo": 1236,
-      "desc": "来自 Cohere 的模型，竞技场 Elo 1229 分。数据每周自动更新。",
+      "desc": "来自 Cohere 的模型，竞技场 Elo 1236 分。数据每周自动更新。",
       "priceIn": 2.5,
       "priceOut": 10,
       "priceCacheHit": null,
@@ -4602,7 +4562,7 @@
       "region": "overseas",
       "open": false,
       "elo": 1234,
-      "desc": "来自 Amazon 的模型，竞技场 Elo 1229 分。数据每周自动更新。"
+      "desc": "来自 Amazon 的模型，竞技场 Elo 1234 分。数据每周自动更新。"
     },
     {
       "id": "gemma-2-27b-it",
@@ -4624,7 +4584,7 @@
       "region": "overseas",
       "open": true,
       "elo": 1231,
-      "desc": "来自 Cohere 的模型，竞技场 Elo 1224 分。数据每周自动更新。"
+      "desc": "来自 Cohere 的模型，竞技场 Elo 1231 分。数据每周自动更新。"
     },
     {
       "id": "qwen2.5-coder-32b-instruct",
@@ -4667,7 +4627,7 @@
       "region": "overseas",
       "open": true,
       "elo": 1229,
-      "desc": "来自 Cohere 的模型，竞技场 Elo 1163 分。数据每周自动更新。",
+      "desc": "来自 Cohere 的模型，竞技场 Elo 1229 分。数据每周自动更新。",
       "aliases": [
         "command r",
         "Command r"
@@ -4687,7 +4647,7 @@
       "region": "overseas",
       "open": false,
       "elo": 1228,
-      "desc": "来自 Amazon 的模型，竞技场 Elo 1229 分。数据每周自动更新。"
+      "desc": "来自 Amazon 的模型，竞技场 Elo 1228 分。数据每周自动更新。"
     },
     {
       "id": "llama-3.1-nemotron-51b-instruct",
@@ -4722,7 +4682,7 @@
       "region": "overseas",
       "open": true,
       "elo": 1227,
-      "desc": "来自 Google 的模型，竞技场 Elo 1208 分。数据每周自动更新。",
+      "desc": "来自 Google 的模型，竞技场 Elo 1227 分。数据每周自动更新。",
       "aliases": [
         "gemma 2 9b it",
         "Gemma 2 9b it"
@@ -4827,7 +4787,7 @@
       "region": "overseas",
       "open": false,
       "elo": 1218,
-      "desc": "来自 Amazon 的模型，竞技场 Elo 1209 分。数据每周自动更新。"
+      "desc": "来自 Amazon 的模型，竞技场 Elo 1218 分。数据每周自动更新。"
     },
     {
       "id": "phi-4",
@@ -4845,7 +4805,7 @@
       "region": "overseas",
       "open": true,
       "elo": 1211,
-      "desc": "来自 Cohere 的模型，竞技场 Elo 1204 分。数据每周自动更新。",
+      "desc": "来自 Cohere 的模型，竞技场 Elo 1211 分。数据每周自动更新。",
       "priceIn": 2.5,
       "priceOut": 10,
       "priceCacheHit": null,
@@ -4888,7 +4848,7 @@
       "region": "overseas",
       "open": true,
       "elo": 1197,
-      "desc": "来自 Cohere 的模型，竞技场 Elo 1187 分。数据每周自动更新。",
+      "desc": "来自 Cohere 的模型，竞技场 Elo 1197 分。数据每周自动更新。",
       "priceIn": 0.15,
       "priceOut": 0.6,
       "priceCacheHit": null,
@@ -4904,7 +4864,7 @@
       "region": "overseas",
       "open": true,
       "elo": 1197,
-      "desc": "来自 Cohere 的模型，竞技场 Elo 1185 分。数据每周自动更新。"
+      "desc": "来自 Cohere 的模型，竞技场 Elo 1197 分。数据每周自动更新。"
     },
     {
       "id": "claude-3-haiku",
@@ -5017,7 +4977,7 @@
       "region": "overseas",
       "open": false,
       "elo": 1170,
-      "desc": "来自 其他 的模型，竞技场 Elo 1171 分。数据每周自动更新。"
+      "desc": "来自 其他 的模型，竞技场 Elo 1170 分。数据每周自动更新。"
     },
     {
       "id": "reka-flash-21b",
@@ -5026,7 +4986,7 @@
       "region": "overseas",
       "open": false,
       "elo": 1170,
-      "desc": "来自 其他 的模型，竞技场 Elo 1165 分。数据每周自动更新。",
+      "desc": "来自 其他 的模型，竞技场 Elo 1170 分。数据每周自动更新。",
       "aliases": [
         "reka flash 21b",
         "Reka flash 21b"
@@ -5074,7 +5034,7 @@
       "region": "overseas",
       "open": true,
       "elo": 1158,
-      "desc": "来自 其他 的模型，竞技场 Elo 1159 分。数据每周自动更新。",
+      "desc": "来自 其他 的模型，竞技场 Elo 1158 分。数据每周自动更新。",
       "aliases": [
         "internlm2.5 20b chat",
         "Internlm2.5 20b chat"
@@ -5122,7 +5082,7 @@
       "region": "overseas",
       "open": false,
       "elo": 1149,
-      "desc": "来自 Google 的模型，竞技场 Elo 1131 分。数据每周自动更新。",
+      "desc": "来自 Google 的模型，竞技场 Elo 1149 分。数据每周自动更新。",
       "aliases": [
         "gemini pro",
         "Gemini pro"
@@ -5206,7 +5166,7 @@
       "region": "overseas",
       "open": true,
       "elo": 1128,
-      "desc": "来自 其他 的模型，竞技场 Elo 1129 分。数据每周自动更新。",
+      "desc": "来自 其他 的模型，竞技场 Elo 1128 分。数据每周自动更新。",
       "aliases": [
         "yi 34b chat",
         "Yi 34b chat"
@@ -5228,7 +5188,7 @@
       "region": "overseas",
       "open": true,
       "elo": 1127,
-      "desc": "来自 Ibm 的模型，竞技场 Elo 1128 分。数据每周自动更新。",
+      "desc": "来自 Ibm 的模型，竞技场 Elo 1127 分。数据每周自动更新。",
       "aliases": [
         "granite 3.1 2b instruct",
         "Granite 3.1 2b instruct"
@@ -5423,7 +5383,7 @@
       "region": "overseas",
       "open": true,
       "elo": 1097,
-      "desc": "来自 其他 的模型，竞技场 Elo 1107 分。数据每周自动更新。",
+      "desc": "来自 其他 的模型，竞技场 Elo 1097 分。数据每周自动更新。",
       "aliases": [
         "openchat 3.5"
       ]
@@ -5435,7 +5395,7 @@
       "region": "overseas",
       "open": true,
       "elo": 1096,
-      "desc": "来自 Ibm 的模型，竞技场 Elo 1097 分。数据每周自动更新。",
+      "desc": "来自 Ibm 的模型，竞技场 Elo 1096 分。数据每周自动更新。",
       "aliases": [
         "granite 3.0 8b instruct",
         "Granite 3.0 8b instruct"
@@ -5461,7 +5421,7 @@
       "region": "overseas",
       "open": true,
       "elo": 1092,
-      "desc": "来自 其他 的模型，竞技场 Elo 1093 分。数据每周自动更新。",
+      "desc": "来自 其他 的模型，竞技场 Elo 1092 分。数据每周自动更新。",
       "aliases": [
         "openhermes 2.5 mistral 7b",
         "Openhermes 2.5 mistral 7b"
@@ -5487,7 +5447,7 @@
       "region": "overseas",
       "open": true,
       "elo": 1090,
-      "desc": "来自 Mistral AI 的模型，竞技场 Elo 1024 分。数据每周自动更新。",
+      "desc": "来自 Mistral AI 的模型，竞技场 Elo 1090 分。数据每周自动更新。",
       "aliases": [
         "mistral 7b instruct",
         "Mistral 7b instruct"
@@ -5500,7 +5460,7 @@
       "region": "overseas",
       "open": true,
       "elo": 1089,
-      "desc": "来自 Microsoft 的模型，竞技场 Elo 1080 分。数据每周自动更新。"
+      "desc": "来自 Microsoft 的模型，竞技场 Elo 1089 分。数据每周自动更新。"
     },
     {
       "id": "llama-2-13b-chat",
@@ -5509,7 +5469,7 @@
       "region": "overseas",
       "open": true,
       "elo": 1084,
-      "desc": "来自 Meta 的模型，竞技场 Elo 1085 分。数据每周自动更新。",
+      "desc": "来自 Meta 的模型，竞技场 Elo 1084 分。数据每周自动更新。",
       "aliases": [
         "llama 2 13b chat",
         "Llama 2 13b chat"
@@ -5522,7 +5482,7 @@
       "region": "china",
       "open": true,
       "elo": 1083,
-      "desc": "来自 阿里云 的模型，竞技场 Elo 1084 分。数据每周自动更新。"
+      "desc": "来自 阿里云 的模型，竞技场 Elo 1083 分。数据每周自动更新。"
     },
     {
       "id": "solar-10.7b-instruct-v1.0",
@@ -5570,7 +5530,7 @@
       "region": "overseas",
       "open": true,
       "elo": 1080,
-      "desc": "来自 Microsoft 的模型，竞技场 Elo 1073 分。数据每周自动更新。"
+      "desc": "来自 Microsoft 的模型，竞技场 Elo 1080 分。数据每周自动更新。"
     },
     {
       "id": "phi-3 mini 4k instruct",
@@ -5613,7 +5573,7 @@
       "region": "overseas",
       "open": true,
       "elo": 1069,
-      "desc": "来自 其他 的模型，竞技场 Elo 1070 分。数据每周自动更新。"
+      "desc": "来自 其他 的模型，竞技场 Elo 1069 分。数据每周自动更新。"
     },
     {
       "id": "zephyr 7b beta",
@@ -5631,7 +5591,7 @@
       "region": "overseas",
       "open": true,
       "elo": 1065,
-      "desc": "来自 Meta 的模型，竞技场 Elo 1066 分。数据每周自动更新。"
+      "desc": "来自 Meta 的模型，竞技场 Elo 1065 分。数据每周自动更新。"
     },
     {
       "id": "code llama 34b instruct",
@@ -5640,7 +5600,7 @@
       "region": "overseas",
       "open": true,
       "elo": 1065,
-      "desc": "来自 Meta 的模型，竞技场 Elo 1066 分。数据每周自动更新。"
+      "desc": "来自 Meta 的模型，竞技场 Elo 1065 分。数据每周自动更新。"
     },
     {
       "id": "vicuna-13b",
@@ -5743,7 +5703,7 @@
       "region": "overseas",
       "open": true,
       "elo": 1053,
-      "desc": "来自 Meta 的模型，竞技场 Elo 1054 分。数据每周自动更新。",
+      "desc": "来自 Meta 的模型，竞技场 Elo 1053 分。数据每周自动更新。",
       "aliases": [
         "llama 2 7b chat",
         "Llama 2 7b chat"
@@ -5787,7 +5747,7 @@
       "region": "overseas",
       "open": true,
       "elo": 1038,
-      "desc": "来自 其他 的模型，竞技场 Elo 1039 分。数据每周自动更新。",
+      "desc": "来自 其他 的模型，竞技场 Elo 1038 分。数据每周自动更新。",
       "aliases": [
         "stripedhyena nous 7b",
         "Stripedhyena nous 7b"
@@ -5922,7 +5882,7 @@
       "region": "overseas",
       "open": true,
       "elo": 948,
-      "desc": "来自 其他 的模型，竞技场 Elo 949 分。数据每周自动更新。",
+      "desc": "来自 其他 的模型，竞技场 Elo 948 分。数据每周自动更新。",
       "aliases": [
         "rwkv-4 raven 14b",
         "Rwkv 4 raven 14b"
@@ -5935,7 +5895,7 @@
       "region": "overseas",
       "open": true,
       "elo": 941,
-      "desc": "来自 其他 的模型，竞技场 Elo 916 分。数据每周自动更新。"
+      "desc": "来自 其他 的模型，竞技场 Elo 941 分。数据每周自动更新。"
     },
     {
       "id": "chatglm2-6b",
@@ -5968,7 +5928,7 @@
       "region": "overseas",
       "open": true,
       "elo": 918,
-      "desc": "来自 其他 的模型，竞技场 Elo 919 分。数据每周自动更新。",
+      "desc": "来自 其他 的模型，竞技场 Elo 918 分。数据每周自动更新。",
       "aliases": [
         "chatglm 6b"
       ]
@@ -5989,7 +5949,7 @@
       "region": "overseas",
       "open": true,
       "elo": 894,
-      "desc": "来自 其他 的模型，竞技场 Elo 895 分。数据每周自动更新。",
+      "desc": "来自 其他 的模型，竞技场 Elo 894 分。数据每周自动更新。",
       "aliases": [
         "fastchat-t5 3b"
       ]
@@ -6014,7 +5974,7 @@
       "region": "overseas",
       "open": true,
       "elo": 859,
-      "desc": "来自 其他 的模型，竞技场 Elo 851 分。数据每周自动更新。"
+      "desc": "来自 其他 的模型，竞技场 Elo 859 分。数据每周自动更新。"
     },
     {
       "id": "dolly 2.0 12b",
