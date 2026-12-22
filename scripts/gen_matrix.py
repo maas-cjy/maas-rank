@@ -181,14 +181,16 @@ def page_shell(*, title, desc, url, body, ld_all, keywords="", og_alt=None, og_t
 
 
 def topic_groups(groups):
-    """groups: [(标题, [(文字, href)])] -> 三列胶囊链接区。"""
-    cols = []
+    """groups: [(标题, [(文字, href)])] -> 每行一组（左侧标题 + 右侧胶囊链接，自动换行）。"""
+    rows = []
     for title, links in groups:
         if not links:
             continue
         items = "".join(f'<a href="{href}">{esc(text)}</a>' for text, href in links)
-        cols.append(f'<div><h3>{esc(title)}</h3><div class="topic-links">{items}</div></div>')
-    return f'<div class="topic-groups">{"".join(cols)}</div>'
+        rows.append(
+            f'<div class="topic-group"><h3>{esc(title)}</h3>'
+            f'<div class="topic-links">{items}</div></div>')
+    return f'<div class="topic-groups">{"".join(rows)}</div>'
 
 
 def table_html(columns, rows):
@@ -1065,6 +1067,32 @@ def clean_dir(d, valid):
             os.remove(os.path.join(d, fn))
 
 
+def bust_css_cache():
+    """给全站 HTML 中的 css/style.css 链接追加 ?v=<样式内容哈希前 8 位>，避免浏览器/CDN 用旧样式。"""
+    import hashlib
+    css_path = os.path.join(ROOT, "css", "style.css")
+    with open(css_path, "rb") as f:
+        ver = hashlib.md5(f.read()).hexdigest()[:8]
+    changed = 0
+    pat = re.compile(r'href="((?:\.\./)*css/style\.css)(?:\?v=[0-9a-f]+)?"')
+    for base, dirs, files in os.walk(ROOT):
+        dirs[:] = [d for d in dirs if d not in (".git", ".github", "node_modules")]
+        for fn in files:
+            if not fn.endswith(".html"):
+                continue
+            fp = os.path.join(base, fn)
+            with open(fp, encoding="utf-8") as f:
+                doc = f.read()
+            if "css/style.css" not in doc:
+                continue
+            new_doc = pat.sub(lambda m: f'href="{m.group(1)}?v={ver}"', doc)
+            if new_doc != doc:
+                with open(fp, "w", encoding="utf-8") as f:
+                    f.write(new_doc)
+                changed += 1
+    print(f"[ok] 样式缓存版本 v={ver}，已更新 {changed} 个页面引用")
+    return changed
+
 def main():
     if not G.MODELS:
         print("[error] data/models.json 无数据", file=sys.stderr)
@@ -1098,6 +1126,7 @@ def main():
             f.write(build_scene_page(s, providers, pairs))
 
     inject_index_topics(providers, pairs)
+    bust_css_cache()
     inject_article_breadcrumbs()
 
     print(f"[ok] providers/*.html 生成 {len(providers)} 个厂商专题页")
