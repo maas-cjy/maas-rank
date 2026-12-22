@@ -176,8 +176,11 @@
     if (!chart) chart = echarts.init(document.getElementById('chart'));
     var t = TAB[state.key];
     var list = visible().slice(0, 10);
-    var vals = list.map(function (m) { return m[state.key]; });
+    var isPrice = state.key === 'priceIn';
+    /* 价格图同样按折合人民币后的数值画（混合币种不能直接比较原币数字） */
+    var vals = list.map(function (m) { return isPrice ? R.priceToCny(m, 'priceIn') : m[state.key]; });
     var names = list.map(function (m) { return m.name; });
+    function chartVal(v) { return v == null ? '—' : (isPrice ? '¥' + (+v).toFixed(2) : R.fmtNum(v)); }
     var colors = list.map(function (_, i) {
       if (state.dir === -1 && i === 0) return '#f59e0b';
       if (state.dir === -1 && i === 1) return '#94a3b8';
@@ -189,7 +192,8 @@
       tooltip: { trigger: 'axis', axisPointer: { type: 'shadow' }, formatter: function (p) {
         var idx = vals.length - 1 - p[0].dataIndex;
         var m = list[idx];
-        return '<b>' + R.esc(m.name) + '</b><br/>' + R.esc(m.provider) + '<br/>' + t.label + '：<b>' + R.fmtNum(vals[idx]) + '</b>';
+        return '<b>' + R.esc(m.name) + '</b><br/>' + R.esc(m.provider) + '<br/>' + t.label
+          + (isPrice ? '（¥/M）' : '') + '：<b>' + chartVal(vals[idx]) + '</b>';
       } },
       xAxis: { type: 'value', axisLabel: { color: '#6a7180', fontSize: 11 } },
       yAxis: {
@@ -200,7 +204,8 @@
       series: [{
         type: 'bar', data: vals.slice().reverse(), barWidth: '58%',
         itemStyle: { borderRadius: [0, 6, 6, 0], color: function (p) { return colors[vals.length - 1 - p.dataIndex]; } },
-        label: { show: true, position: 'right', fontSize: 11, color: '#6a7180' }
+        label: { show: true, position: 'right', fontSize: 11, color: '#6a7180',
+          formatter: function (p) { return chartVal(p.value); } }
       }]
     }, true);
   }

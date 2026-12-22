@@ -51,11 +51,8 @@
 
   function cellPrice(m, field) {
     if (m[field] == null) return '<span class="price-missing" title="未收录官方定价：不代表免费">—</span>';
-    /* 海外模型保留官方美元价：折算 ¥ 用于统一比较，原币括注避免失真 */
-    var usd = (m.priceCurrency !== 'CNY' && m[field] !== 0)
-      ? '<span class="price-usd" title="厂商官方美元报价">$' + (+m[field]).toFixed(2) + '</span>'
-      : '';
-    return R.priceCell(m, field) + usd;
+    /* 折合 ¥ 用于统一比较，官方美元价由 priceCell 以括号原币种保留 */
+    return R.priceCell(m, field);
   }
 
   /* 能力榜排名导流：价格表专注价格，能力比较回排行榜 */

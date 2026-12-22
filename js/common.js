@@ -144,11 +144,20 @@
     return m && m[field] === 0;
   }
 
+  /* 官方原币种括注：海外及部分国内厂商官网以美元计价，折合 ¥ 后在括号保留原价。
+     与 scripts/gen_static.py price_orig_html / gen_matrix.py p_disp 格式一致。 */
+  function priceOrigHtml(m, field) {
+    var v = m ? m[field] : null;
+    if (v == null || v === 0 || m.priceCurrency === 'CNY') return '';
+    return '<span class="price-orig" title="官方原币种报价（按 $1≈¥' + USD_CNY + ' 折算为人民币展示）"> ('
+      + fmtUsd(v) + ')</span>';
+  }
+
   function priceDisplay(m, field) {
     if (isFreePrice(m, field)) {
       return '<span class="price-free" title="官方限时免费：恢复收费请以厂商官网现价为准">限时免费</span>';
     }
-    return fmtPrice(m, field);
+    return fmtPrice(m, field) + priceOrigHtml(m, field);
   }
 
   function priceCell(m, field) {
@@ -292,6 +301,7 @@
     fmtPrice: fmtPrice,
     priceCell: priceCell,
     priceDisplay: priceDisplay,
+    priceOrigHtml: priceOrigHtml,
     isFreePrice: isFreePrice,
     priceDateText: priceDateText,
     priceDateISO: priceDateISO,

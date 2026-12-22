@@ -183,8 +183,17 @@ def price_age_months(m=None):
     return max(months, 0)
 
 
+def price_orig_html(m, field):
+    """官方原币种括注（与 common.js priceOrigHtml 一致）：美元报价折合 ¥ 后括号保留原价。"""
+    v = m.get(field)
+    if v is None or v == 0 or m.get("priceCurrency") == "CNY":
+        return ""
+    return (f'<span class="price-orig" title="官方原币种报价（按 $1≈¥{USD_CNY:g} 折算为人民币展示）">'
+            f' (${float(v):.2f})</span>')
+
+
 def price_cell(m, field):
-    """与 common.js priceCell 一致的表格价格单元格。"""
+    """与 common.js priceCell 一致的表格价格单元格：折合 ¥ + 括号内官方原币种。"""
     if m.get(field) is None:
         return ('<span class="price-missing" title="未收录官方定价：可能未公开报价、需按量询价，或本期尚未核验；'
                 '不代表免费">未收录</span>')
@@ -195,7 +204,7 @@ def price_cell(m, field):
     if m.get(field) == 0:
         disp = '<span class="price-free" title="官方限时免费：恢复收费请以厂商官网现价为准">限时免费</span>'
     else:
-        disp = fmt_price(m, field)
+        disp = fmt_price(m, field) + price_orig_html(m, field)
     return (disp
             + (f'<span class="price-asof" title="官方定价核验于 {esc(d)}">{esc(short)}</span>' if short else "")
             + src_mark)
@@ -321,9 +330,7 @@ def pricing_row(m):
         v = m.get(field)
         if v is None:
             return '<span class="price-missing" title="未收录官方定价：不代表免费">—</span>'
-        usd = (f'<span class="price-usd" title="厂商官方美元报价">${float(v):.2f}</span>'
-               if (m.get("priceCurrency") != "CNY" and v != 0) else "")
-        return price_cell(m, field) + usd
+        return price_cell(m, field)
 
     cache = (price_cell(m, "priceCacheHit") if m.get("priceCacheHit") is not None
              else '<span class="price-missing" title="未收录缓存命中价：仅官网直采模型有该字段">—</span>')
