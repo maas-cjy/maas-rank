@@ -49,6 +49,11 @@ MODELS = DATA.get("models", [])
 PREV = load_json("data/prev.json", {})
 ARTICLES = load_json("data/articles.json", [])
 BY_ID = {m["id"]: m for m in MODELS}
+# 同名模型（如 claude-opus-4-8 / claude-opus-4.8 两个榜单变体）标题需带 id 区分，避免重复 title
+_NAME_COUNTS = {}
+for _m in MODELS:
+    _n = (_m.get("name") or "").strip().lower()
+    _NAME_COUNTS[_n] = _NAME_COUNTS.get(_n, 0) + 1
 USD_CNY = float(META.get("exchangeRate") or USD_CNY)
 
 
@@ -965,11 +970,12 @@ def build_model_page(m):
     p_out_short = None if m.get("priceOut") is None else official_price_str(m, "priceOut")
 
     # ---- 标题 / 描述 ----
+    title_name = name if _NAME_COUNTS.get(name.strip().lower(), 1) == 1 else f"{name}（{mid}）"
     if p_in_short is not None or p_out_short is not None:
-        title = (f"{name} API 价格（输入 {p_in_short or '未收录'} / 输出 {p_out_short or '未收录'}）"
+        title = (f"{title_name} API 价格（输入 {p_in_short or '未收录'} / 输出 {p_out_short or '未收录'}）"
                  f"与 Elo 排名 · {provider} | MaaS Rank")
     else:
-        title = f"{name}（{provider}）Elo 排名、上下文与评测 · API 价格 | MaaS Rank"
+        title = f"{title_name}（{provider}）Elo 排名、上下文与评测 · API 价格 | MaaS Rank"
     desc_bits = [f"{name}（{provider}）"]
     if m.get("elo") is not None:
         desc_bits.append(f"竞技场 Elo {fmt_num(m['elo'])}（全榜第 {ELO_RANK.get(mid, '—')}）")

@@ -26,9 +26,16 @@
 - MiniMax   https://platform.minimaxi.com/document/price
   （纯 HTTP 静态 HTML；划线价 <del>原价</del> 折后价取折后，「标准/优先」
    tab 两套表并存取高者，保守口径）
+
+补充核录（data/official_prices_curated.json，自动抓取不到或被反爬时使用）：
+- OpenAI / Google Gemini / Meta Muse / xAI Grok / Mistral / Cohere /
+  小米 MiMo / 阶跃星辰 Step / NVIDIA Nemotron 等 124 条官网标准价，
+  2026-12-22 核录；实时抓取成功的同 id 模型会覆盖补充表。
 """
 
 import html as _html
+import json
+import os
 import re
 import shutil
 import subprocess
@@ -590,11 +597,47 @@ SOURCES = [
 ]
 
 
+CURATED_PRICES_FILE = os.path.join(
+    os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+    "data", "official_prices_curated.json")
+
+
+def fetch_curated() -> dict[str, dict]:
+    """读取人工核录的官网价补充表（data/official_prices_curated.json）。
+
+    用于官网页面结构特殊 / 需登录 / 反爬而无法稳定自动抓取的厂商
+    （OpenAI、Google、Meta、xAI、Mistral、Cohere、小米、阶跃星辰、NVIDIA 等）。
+    条目与自动抓取同结构，priority 低于实时抓取：同名模型以实时结果为准。
+    条目按批次核录，priceDate / priceNote 记录各自核验日期与口径。
+    """
+    if not os.path.exists(CURATED_PRICES_FILE):
+        return {}
+    with open(CURATED_PRICES_FILE, encoding="utf-8") as f:
+        raw = json.load(f)
+    entries: dict[str, dict] = {}
+    for mid, e in raw.items():
+        if not isinstance(e, dict):
+            continue
+        if e.get("priceIn") is None and e.get("priceOut") is None:
+            continue
+        entries[mid] = {
+            "priceIn": e.get("priceIn"),
+            "priceOut": e.get("priceOut"),
+            "priceCacheHit": e.get("priceCacheHit"),
+            "priceCurrency": e.get("priceCurrency", "USD"),
+            "priceSource": e.get("priceSource", "官网"),
+            "priceDate": e.get("priceDate", ""),
+            "priceNote": e.get("priceNote"),
+        }
+    return entries
+
+
 def fetch_all(today: str | None = None) -> tuple[dict[str, dict], list[dict]]:
-    """抓取全部已接入厂商的官网价。
+    """抓取全部已接入厂商的官网价 + 人工核录补充表。
 
     返回（{站内模型id: 条目}, 各源状态列表）。单个源失败不影响其他源，
-    状态里带 error 信息供日志记录。
+    状态里带 error 信息供日志记录。补充表只填补实时抓取没有覆盖的模型，
+    不覆盖实时结果（保证官网改价后自动更新优先）。
     """
     if today is None:
         t = date.today()
@@ -608,6 +651,16 @@ def fetch_all(today: str | None = None) -> tuple[dict[str, dict], list[dict]]:
             reports.append({"source": name, "ok": True, "count": len(entries), "error": None})
         except Exception as e:  # noqa: BLE001
             reports.append({"source": name, "ok": False, "count": 0, "error": str(e)})
+    try:
+        curated = fetch_curated()
+        added = 0
+        for mid, entry in curated.items():
+            if mid not in merged:
+                merged[mid] = entry
+                added += 1
+        reports.append({"source": "curated", "ok": True, "count": added, "error": None})
+    except Exception as e:  # noqa: BLE001
+        reports.append({"source": "curated", "ok": False, "count": 0, "error": str(e)})
     return merged, reports
 
 
