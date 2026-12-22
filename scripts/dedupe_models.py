@@ -77,8 +77,8 @@ def pick_canonical(group: list[dict]) -> dict:
     return sorted(group, key=sort_key, reverse=True)[0]
 
 
-def merge_group(group: list[dict]) -> dict:
-    base = pick_canonical(group)
+def merge_group(group: list[dict], base: dict | None = None) -> dict:
+    base = base or pick_canonical(group)
     aliases: list[str] = []
     names: list[str] = []
     for m in group:
@@ -98,6 +98,48 @@ def merge_group(group: list[dict]) -> dict:
         prev = base.get("aliases") or []
         base["aliases"] = list(dict.fromkeys(prev + aliases))
     return base
+
+
+# 同一模型在不同数据源里的版本后缀差异（instruct / preview / beta / 编号等）
+AUTO_STOP = {"instruct", "preview", "beta", "exp", "latest", "online", "chat", "it", "4k", "8k"}
+
+
+def auto_norm(name: str) -> str:
+    toks = re.findall(r"[a-z0-9]+(?:\.[0-9]+)?", str(name).lower())
+    keep = [t for t in toks if t not in AUTO_STOP and not t.isdigit()]
+    return " ".join(keep)
+
+
+def merge_auto_variants(models: list[dict]) -> tuple[list[dict], list[tuple]]:
+    """同厂商、同 Elo、同价格、去掉版本后缀后同名 => 同一实体，合并。"""
+    buckets: dict[tuple, list[dict]] = {}
+    for m in models:
+        if m.get("elo") is None:
+            continue
+        nm = auto_norm(m.get("name", ""))
+        if not nm:
+            continue
+        key = (m.get("provider"), m["elo"], m.get("priceIn"), m.get("priceOut"), nm)
+        buckets.setdefault(key, []).append(m)
+    auto_pairs: list[tuple] = []
+    replaced: dict[int, dict] = {}
+    dropped: set[int] = set()
+    for key, g in buckets.items():
+        if len(g) < 2:
+            continue
+        base = max(g, key=lambda m: (api_style(m["id"]), -len(m["id"]), completeness(m), m["id"]))
+        merged = merge_group([base] + [x for x in g if x is not base], base=base)
+        for x in g:
+            if x is not base:
+                dropped.add(id(x))
+        replaced[id(base)] = merged
+        auto_pairs.append((f"auto:{key[4]}", [m["id"] for m in g]))
+    out = []
+    for m in models:
+        if id(m) in dropped:
+            continue
+        out.append(replaced.get(id(m), m))
+    return out, auto_pairs
 
 
 def dedupe_model_list(models: list[dict]) -> tuple[list[dict], list[tuple]]:
@@ -122,6 +164,8 @@ def dedupe_model_list(models: list[dict]) -> tuple[list[dict], list[tuple]]:
             merged_pairs.append((key, [m["id"] for m in g]))
     # 保持原有相对顺序（取组内首次出现的位置）
     out.sort(key=lambda m: first_pos.get(canon(m["id"]), 10**9))
+    out, auto_pairs = merge_auto_variants(out)
+    merged_pairs.extend(auto_pairs)
     return out, merged_pairs
 
 

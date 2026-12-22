@@ -2,7 +2,7 @@
   "meta": {
     "name": "MaaS Rank · 数据快照",
     "updated": "2026-12-22",
-    "note": "榜单数据自动更新：Elo 来自 LMArena（数据期 2026-12-20）；中文能力来自 SuperCLUE（2026年11月）；API 价格 147 款有公开定价（其中 140 款官网直采/核录，核验于 2026年12月22日；7 款沿用 SuperCLUE 2026年7月 价格表）；未抓取到的字段保留上次快照。",
+    "note": "榜单数据自动更新：Elo 来自 LMArena（数据期 2026-12-20）；中文能力来自 SuperCLUE（2026年11月）；API 价格 142 款有公开定价（其中 135 款官网直采/核录，核验于 2026年12月22日；7 款沿用 SuperCLUE 2026年7月 价格表）；未抓取到的字段保留上次快照。",
     "exchangeRate": 7.2,
     "sources": [
       {
@@ -55,14 +55,14 @@
       },
       "price": {
         "label": "API 价格",
-        "source": "147 款有公开定价：140 款官网直采（当日核验，取官方刊例价，口径见各模型价格说明）；7 款沿用 SuperCLUE 价格库（元/百万tokens，官方人民币报价）；海外模型为厂商官方美元定价，按 $1≈¥7.2 折算展示",
+        "source": "142 款有公开定价：135 款官网直采（当日核验，保留官方原币种报价，其中小米、MiniMax、阶跃星辰等部分国内厂商官网按美元计价）；7 款沿用 SuperCLUE 价格库（元/百万tokens，官方人民币报价）；折合人民币统一按 $1≈¥7.2 折算展示",
         "date": "2026年12月22日",
         "kind": "官方",
-        "note": "147 款有公开定价：140 款官网直采（当日核验）+ 7 款沿用 SuperCLUE 2026年7月 价格表",
+        "note": "142 款有公开定价：135 款官网直采（当日核验）+ 7 款沿用 SuperCLUE 2026年7月 价格表",
         "stale": false,
         "coverage": {
-          "priced": 147,
-          "total": 433
+          "priced": 142,
+          "total": 410
         }
       }
     },
@@ -1108,23 +1108,11 @@
       "priceCurrency": "USD",
       "priceSource": "官网",
       "priceDate": "2026年12月22日",
-      "priceNote": "官方美元定价（$/百万 tokens，标准档）"
-    },
-    {
-      "id": "grok 4.20 beta",
-      "name": "Grok 4.20 beta",
-      "provider": "xAI",
-      "region": "overseas",
-      "open": false,
-      "elo": 1452,
-      "desc": "来自 xAI 的模型，竞技场 Elo 1452 分。数据每周自动更新。",
-      "priceIn": 1.25,
-      "priceOut": 2.5,
-      "priceCacheHit": 0.2,
-      "priceCurrency": "USD",
-      "priceSource": "官网",
-      "priceDate": "2026年12月22日",
-      "priceNote": "官方美元定价（$/百万 tokens，标准档）"
+      "priceNote": "官方美元定价（$/百万 tokens，标准档）",
+      "aliases": [
+        "grok 4.20 beta",
+        "Grok 4.20 beta"
+      ]
     },
     {
       "id": "grok-4.20-multi-agent",
@@ -1140,23 +1128,11 @@
       "priceCurrency": "USD",
       "priceSource": "官网",
       "priceDate": "2026年12月22日",
-      "priceNote": "官方美元定价（$/百万 tokens，标准档）"
-    },
-    {
-      "id": "grok 4.20 multi-agent beta",
-      "name": "Grok 4.20 multi Agent beta",
-      "provider": "xAI",
-      "region": "overseas",
-      "open": false,
-      "elo": 1451,
-      "desc": "来自 xAI 的模型，竞技场 Elo 1451 分。数据每周自动更新。",
-      "priceIn": 1.25,
-      "priceOut": 2.5,
-      "priceCacheHit": 0.2,
-      "priceCurrency": "USD",
-      "priceSource": "官网",
-      "priceDate": "2026年12月22日",
-      "priceNote": "官方美元定价（$/百万 tokens，标准档）"
+      "priceNote": "官方美元定价（$/百万 tokens，标准档）",
+      "aliases": [
+        "grok 4.20 multi-agent beta",
+        "Grok 4.20 multi Agent beta"
+      ]
     },
     {
       "id": "mimo-v2.6-flash",
@@ -1839,16 +1815,11 @@
       "region": "overseas",
       "open": false,
       "elo": 1428,
-      "desc": "来自 OpenAI 的模型，竞技场 Elo 1428 分。数据每周自动更新。"
-    },
-    {
-      "id": "chatgpt-4o latest",
-      "name": "ChatGPT 4o latest",
-      "provider": "OpenAI",
-      "region": "overseas",
-      "open": false,
-      "elo": 1428,
-      "desc": "来自 OpenAI 的模型，竞技场 Elo 1428 分。数据每周自动更新。"
+      "desc": "来自 OpenAI 的模型，竞技场 Elo 1428 分。数据每周自动更新。",
+      "aliases": [
+        "chatgpt-4o latest",
+        "ChatGPT 4o latest"
+      ]
     },
     {
       "id": "gpt-4o",
@@ -1876,22 +1847,17 @@
       "desc": "来自 OpenAI 的模型，竞技场 Elo 1428 分。数据每周自动更新。"
     },
     {
-      "id": "longcat-flash-chat exp",
-      "name": "LongCat Flash Chat exp",
-      "provider": "美团",
-      "region": "china",
-      "open": false,
-      "elo": 1426,
-      "desc": "来自 美团 的模型，竞技场 Elo 1426 分。数据每周自动更新。"
-    },
-    {
       "id": "longcat-flash-chat",
       "name": "LongCat Flash Chat",
       "provider": "美团",
       "region": "china",
       "open": false,
       "elo": 1426,
-      "desc": "来自 美团 的模型，竞技场 Elo 1426 分。数据每周自动更新。"
+      "desc": "来自 美团 的模型，竞技场 Elo 1426 分。数据每周自动更新。",
+      "aliases": [
+        "longcat-flash-chat exp",
+        "LongCat Flash Chat exp"
+      ]
     },
     {
       "id": "grok-3",
@@ -1907,23 +1873,11 @@
       "priceCurrency": "USD",
       "priceSource": "官网",
       "priceDate": "2026年12月22日",
-      "priceNote": "官方美元定价（$/百万 tokens，标准档）"
-    },
-    {
-      "id": "grok 3 preview",
-      "name": "Grok 3 preview",
-      "provider": "xAI",
-      "region": "overseas",
-      "open": false,
-      "elo": 1426,
-      "desc": "来自 xAI 的模型，竞技场 Elo 1426 分。数据每周自动更新。",
-      "priceIn": 3,
-      "priceOut": 15,
-      "priceCacheHit": null,
-      "priceCurrency": "USD",
-      "priceSource": "官网",
-      "priceDate": "2026年12月22日",
-      "priceNote": "官方美元定价（$/百万 tokens，标准档）"
+      "priceNote": "官方美元定价（$/百万 tokens，标准档）",
+      "aliases": [
+        "grok 3 preview",
+        "Grok 3 preview"
+      ]
     },
     {
       "id": "gpt-6.1-terra",
@@ -2061,15 +2015,6 @@
       "desc": "来自 月之暗面 的模型，竞技场 Elo 1420 分。数据每周自动更新。"
     },
     {
-      "id": "qwen3-vl-235b-a22b-instruct",
-      "name": "Qwen3 Vl 235b A22b Instruct",
-      "provider": "阿里云",
-      "region": "china",
-      "open": true,
-      "elo": 1420,
-      "desc": "来自 阿里云 的模型，竞技场 Elo 1420 分。数据每周自动更新。"
-    },
-    {
       "id": "deepseek-v3.1",
       "name": "DeepSeek V3.1",
       "provider": "DeepSeek",
@@ -2085,7 +2030,11 @@
       "region": "china",
       "open": true,
       "elo": 1420,
-      "desc": "来自 阿里云 的模型，竞技场 Elo 1420 分。数据每周自动更新。"
+      "desc": "来自 阿里云 的模型，竞技场 Elo 1420 分。数据每周自动更新。",
+      "aliases": [
+        "qwen3-vl-235b-a22b-instruct",
+        "Qwen3 Vl 235b A22b Instruct"
+      ]
     },
     {
       "id": "claude-opus-4-1",
@@ -2137,22 +2086,17 @@
       "desc": "来自 DeepSeek 的模型，竞技场 Elo 1419 分。数据每周自动更新。"
     },
     {
-      "id": "qwen3-235b-a22b-instruct",
-      "name": "Qwen3 235b A22b Instruct",
-      "provider": "阿里云",
-      "region": "china",
-      "open": true,
-      "elo": 1419,
-      "desc": "来自 阿里云 的模型，竞技场 Elo 1419 分。数据每周自动更新。"
-    },
-    {
       "id": "qwen3-235b-a22b",
       "name": "Qwen3 235b A22b",
       "provider": "阿里云",
       "region": "china",
       "open": true,
       "elo": 1419,
-      "desc": "来自 阿里云 的模型，竞技场 Elo 1419 分。数据每周自动更新。"
+      "desc": "来自 阿里云 的模型，竞技场 Elo 1419 分。数据每周自动更新。",
+      "aliases": [
+        "qwen3-235b-a22b-instruct",
+        "Qwen3 235b A22b Instruct"
+      ]
     },
     {
       "id": "qwen3.5-122b-a10b",
@@ -2196,25 +2140,11 @@
       "region": "overseas",
       "open": false,
       "elo": 1417,
-      "desc": "来自 OpenAI 的模型，竞技场 Elo 1417 分。数据每周自动更新。"
-    },
-    {
-      "id": "qwen3-next-80b-a3b-instruct",
-      "name": "Qwen3 Next 80b A3b Instruct",
-      "provider": "阿里云",
-      "region": "china",
-      "open": true,
-      "elo": 1417,
-      "desc": "来自 阿里云 的模型，竞技场 Elo 1417 分。数据每周自动更新。"
-    },
-    {
-      "id": "gpt-4.5 preview",
-      "name": "GPT 4.5 preview",
-      "provider": "OpenAI",
-      "region": "overseas",
-      "open": false,
-      "elo": 1417,
-      "desc": "来自 OpenAI 的模型，竞技场 Elo 1417 分。数据每周自动更新。"
+      "desc": "来自 OpenAI 的模型，竞技场 Elo 1417 分。数据每周自动更新。",
+      "aliases": [
+        "gpt-4.5 preview",
+        "GPT 4.5 preview"
+      ]
     },
     {
       "id": "qwen3-next-80b-a3b",
@@ -2223,7 +2153,11 @@
       "region": "china",
       "open": true,
       "elo": 1417,
-      "desc": "来自 阿里云 的模型，竞技场 Elo 1417 分。数据每周自动更新。"
+      "desc": "来自 阿里云 的模型，竞技场 Elo 1417 分。数据每周自动更新。",
+      "aliases": [
+        "qwen3-next-80b-a3b-instruct",
+        "Qwen3 Next 80b A3b Instruct"
+      ]
     },
     {
       "id": "gemini-3.1-flash",
@@ -2825,23 +2759,11 @@
       "priceCurrency": "USD",
       "priceSource": "官网",
       "priceDate": "2026年12月22日",
-      "priceNote": "官方美元定价（$/百万 tokens，标准档）"
-    },
-    {
-      "id": "minimax-m2.1 preview",
-      "name": "MiniMax M2.1 preview",
-      "provider": "MiniMax",
-      "region": "china",
-      "open": true,
-      "elo": 1392,
-      "desc": "来自 MiniMax 的模型，竞技场 Elo 1392 分。数据每周自动更新。",
-      "priceIn": 0.3,
-      "priceOut": 1.2,
-      "priceCacheHit": null,
-      "priceCurrency": "USD",
-      "priceSource": "官网",
-      "priceDate": "2026年12月22日",
-      "priceNote": "官方美元定价（$/百万 tokens，标准档）"
+      "priceNote": "官方美元定价（$/百万 tokens，标准档）",
+      "aliases": [
+        "minimax-m2.1 preview",
+        "MiniMax M2.1 preview"
+      ]
     },
     {
       "id": "muse-glimmer",
@@ -2924,22 +2846,17 @@
       "priceNote": "分段定价共 3 档（输入 [0, 32K)，输出 [0, 0.2K)：¥0.8/¥2 起），此处取最高档（输入 [32K, 128K)）"
     },
     {
-      "id": "qwen3-30b-a3b-instruct",
-      "name": "Qwen3 30b A3b Instruct",
-      "provider": "阿里云",
-      "region": "china",
-      "open": true,
-      "elo": 1384,
-      "desc": "来自 阿里云 的模型，竞技场 Elo 1384 分。数据每周自动更新。"
-    },
-    {
       "id": "qwen3-30b-a3b",
       "name": "Qwen3 30b A3b",
       "provider": "阿里云",
       "region": "china",
       "open": true,
       "elo": 1384,
-      "desc": "来自 阿里云 的模型，竞技场 Elo 1384 分。数据每周自动更新。"
+      "desc": "来自 阿里云 的模型，竞技场 Elo 1384 分。数据每周自动更新。",
+      "aliases": [
+        "qwen3-30b-a3b-instruct",
+        "Qwen3 30b A3b Instruct"
+      ]
     },
     {
       "id": "gemini-2.5-flash-09-no",
@@ -3263,34 +3180,17 @@
       "desc": "来自 其他 的模型，竞技场 Elo 1356 分。数据每周自动更新。"
     },
     {
-      "id": "mercury-2",
-      "name": "Mercury 2",
-      "provider": "Inception-Ai",
-      "region": "overseas",
-      "open": false,
-      "elo": 1354,
-      "desc": "来自 Inception-Ai 的模型，竞技场 Elo 1354 分。数据每周自动更新。",
-      "aliases": [
-        "mercury 2"
-      ]
-    },
-    {
       "id": "mercury",
       "name": "Mercury",
       "provider": "Inception-Ai",
       "region": "overseas",
       "open": false,
       "elo": 1354,
-      "desc": "来自 Inception-Ai 的模型，竞技场 Elo 1354 分。数据每周自动更新。"
-    },
-    {
-      "id": "gemini-2.0-flash-001",
-      "name": "Gemini 2.0 Flash 001",
-      "provider": "Google",
-      "region": "overseas",
-      "open": false,
-      "elo": 1354,
-      "desc": "来自 Google 的模型，竞技场 Elo 1354 分。数据每周自动更新。"
+      "desc": "来自 Inception-Ai 的模型，竞技场 Elo 1354 分。数据每周自动更新。",
+      "aliases": [
+        "mercury-2",
+        "Mercury 2"
+      ]
     },
     {
       "id": "gemini-2.0-flash",
@@ -3302,7 +3202,9 @@
       "desc": "来自 Google 的模型，竞技场 Elo 1354 分。数据每周自动更新。",
       "aliases": [
         "gemini 2.0 flash",
-        "Gemini 2.0 flash"
+        "Gemini 2.0 flash",
+        "gemini-2.0-flash-001",
+        "Gemini 2.0 Flash 001"
       ]
     },
     {
@@ -3640,23 +3542,11 @@
       "priceCurrency": "USD",
       "priceSource": "官网",
       "priceDate": "2026年12月22日",
-      "priceNote": "官方美元定价（$/百万 tokens，标准档）"
-    },
-    {
-      "id": "command a",
-      "name": "Command a",
-      "provider": "Cohere",
-      "region": "overseas",
-      "open": true,
-      "elo": 1331,
-      "desc": "来自 Cohere 的模型，竞技场 Elo 1331 分。数据每周自动更新。",
-      "priceIn": 2.5,
-      "priceOut": 10,
-      "priceCacheHit": null,
-      "priceCurrency": "USD",
-      "priceSource": "官网",
-      "priceDate": "2026年12月22日",
-      "priceNote": "官方美元定价（$/百万 tokens，标准档）"
+      "priceNote": "官方美元定价（$/百万 tokens，标准档）",
+      "aliases": [
+        "command a",
+        "Command a"
+      ]
     },
     {
       "id": "glm-4",
@@ -3784,22 +3674,17 @@
       ]
     },
     {
-      "id": "gemini-1.5-pro-002",
-      "name": "Gemini 1.5 Pro 002",
-      "provider": "Google",
-      "region": "overseas",
-      "open": false,
-      "elo": 1319,
-      "desc": "来自 Google 的模型，竞技场 Elo 1319 分。数据每周自动更新。"
-    },
-    {
       "id": "gemini 1.5 pro",
       "name": "Gemini 1.5 pro",
       "provider": "Google",
       "region": "overseas",
       "open": false,
       "elo": 1319,
-      "desc": "来自 Google 的模型，竞技场 Elo 1319 分。数据每周自动更新。"
+      "desc": "来自 Google 的模型，竞技场 Elo 1319 分。数据每周自动更新。",
+      "aliases": [
+        "gemini-1.5-pro-002",
+        "Gemini 1.5 Pro 002"
+      ]
     },
     {
       "id": "o1-mini",
@@ -3992,15 +3877,6 @@
       "desc": "来自 OpenAI 的模型，竞技场 Elo 1288 分。数据每周自动更新。"
     },
     {
-      "id": "gemini-1.5-flash-002",
-      "name": "Gemini 1.5 Flash 002",
-      "provider": "Google",
-      "region": "overseas",
-      "open": false,
-      "elo": 1287,
-      "desc": "来自 Google 的模型，竞技场 Elo 1287 分。数据每周自动更新。"
-    },
-    {
       "id": "llama-4-maverick",
       "name": "Llama 4 Maverick",
       "provider": "Meta",
@@ -4034,7 +3910,11 @@
       "region": "overseas",
       "open": false,
       "elo": 1287,
-      "desc": "来自 Google 的模型，竞技场 Elo 1287 分。数据每周自动更新。"
+      "desc": "来自 Google 的模型，竞技场 Elo 1287 分。数据每周自动更新。",
+      "aliases": [
+        "gemini-1.5-flash-002",
+        "Gemini 1.5 Flash 002"
+      ]
     },
     {
       "id": "molmo-2-8b",
@@ -4638,22 +4518,17 @@
       ]
     },
     {
-      "id": "gemini-1.5-flash-8b-001",
-      "name": "Gemini 1.5 Flash 8b 001",
-      "provider": "Google",
-      "region": "overseas",
-      "open": false,
-      "elo": 1226,
-      "desc": "来自 Google 的模型，竞技场 Elo 1226 分。数据每周自动更新。"
-    },
-    {
       "id": "gemini 1.5 flash-8b",
       "name": "Gemini 1.5 flash 8b",
       "provider": "Google",
       "region": "overseas",
       "open": false,
       "elo": 1226,
-      "desc": "来自 Google 的模型，竞技场 Elo 1226 分。数据每周自动更新。"
+      "desc": "来自 Google 的模型，竞技场 Elo 1226 分。数据每周自动更新。",
+      "aliases": [
+        "gemini-1.5-flash-8b-001",
+        "Gemini 1.5 Flash 8b 001"
+      ]
     },
     {
       "id": "nemotron-4-340b-instruct",
@@ -4920,15 +4795,6 @@
       ]
     },
     {
-      "id": "reka-flash-21b-online",
-      "name": "Reka Flash 21b Online",
-      "provider": "其他",
-      "region": "overseas",
-      "open": false,
-      "elo": 1170,
-      "desc": "来自 其他 的模型，竞技场 Elo 1170 分。数据每周自动更新。"
-    },
-    {
       "id": "reka-flash-21b",
       "name": "Reka Flash 21b",
       "provider": "其他",
@@ -4938,7 +4804,9 @@
       "desc": "来自 其他 的模型，竞技场 Elo 1170 分。数据每周自动更新。",
       "aliases": [
         "reka flash 21b",
-        "Reka flash 21b"
+        "Reka flash 21b",
+        "reka-flash-21b-online",
+        "Reka Flash 21b Online"
       ]
     },
     {
@@ -5084,7 +4952,11 @@
       "region": "overseas",
       "open": true,
       "elo": 1132,
-      "desc": "来自 其他 的模型，竞技场 Elo 1132 分。数据每周自动更新。"
+      "desc": "来自 其他 的模型，竞技场 Elo 1132 分。数据每周自动更新。",
+      "aliases": [
+        "starling lm 7b beta",
+        "Starling lm 7b beta"
+      ]
     },
     {
       "id": "mixtral-8x7b-instruct-v0.1",
@@ -5098,15 +4970,6 @@
         "mixtral 8x7b instruct v0.1",
         "Mixtral 8x7b instruct v0.1"
       ]
-    },
-    {
-      "id": "starling lm 7b beta",
-      "name": "Starling lm 7b beta",
-      "provider": "其他",
-      "region": "overseas",
-      "open": true,
-      "elo": 1132,
-      "desc": "来自 其他 的模型，竞技场 Elo 1132 分。数据每周自动更新。"
     },
     {
       "id": "yi-34b-chat",
@@ -5188,16 +5051,11 @@
       "region": "overseas",
       "open": true,
       "elo": 1119,
-      "desc": "来自 其他 的模型，竞技场 Elo 1119 分。数据每周自动更新。"
-    },
-    {
-      "id": "dbrx instruct preview",
-      "name": "Dbrx instruct preview",
-      "provider": "其他",
-      "region": "overseas",
-      "open": true,
-      "elo": 1119,
-      "desc": "来自 其他 的模型，竞技场 Elo 1119 分。数据每周自动更新。"
+      "desc": "来自 其他 的模型，竞技场 Elo 1119 分。数据每周自动更新。",
+      "aliases": [
+        "dbrx instruct preview",
+        "Dbrx instruct preview"
+      ]
     },
     {
       "id": "llama-2-70b-chat",
@@ -5245,16 +5103,11 @@
       "region": "overseas",
       "open": true,
       "elo": 1110,
-      "desc": "来自 Microsoft 的模型，竞技场 Elo 1110 分。数据每周自动更新。"
-    },
-    {
-      "id": "phi-3 small 8k instruct",
-      "name": "Phi 3 small 8k instruct",
-      "provider": "Microsoft",
-      "region": "overseas",
-      "open": true,
-      "elo": 1110,
-      "desc": "来自 Microsoft 的模型，竞技场 Elo 1110 分。数据每周自动更新。"
+      "desc": "来自 Microsoft 的模型，竞技场 Elo 1110 分。数据每周自动更新。",
+      "aliases": [
+        "phi-3 small 8k instruct",
+        "Phi 3 small 8k instruct"
+      ]
     },
     {
       "id": "starling-lm-7b-alpha",
@@ -5479,16 +5332,11 @@
       "region": "overseas",
       "open": true,
       "elo": 1080,
-      "desc": "来自 Microsoft 的模型，竞技场 Elo 1080 分。数据每周自动更新。"
-    },
-    {
-      "id": "phi-3 mini 4k instruct",
-      "name": "Phi 3 mini 4k instruct",
-      "provider": "Microsoft",
-      "region": "overseas",
-      "open": true,
-      "elo": 1080,
-      "desc": "来自 Microsoft 的模型，竞技场 Elo 1080 分。数据每周自动更新。"
+      "desc": "来自 Microsoft 的模型，竞技场 Elo 1080 分。数据每周自动更新。",
+      "aliases": [
+        "phi-3 mini 4k instruct",
+        "Phi 3 mini 4k instruct"
+      ]
     },
     {
       "id": "wizardlm-13b",
@@ -5522,16 +5370,11 @@
       "region": "overseas",
       "open": true,
       "elo": 1069,
-      "desc": "来自 其他 的模型，竞技场 Elo 1069 分。数据每周自动更新。"
-    },
-    {
-      "id": "zephyr 7b beta",
-      "name": "Zephyr 7b beta",
-      "provider": "其他",
-      "region": "overseas",
-      "open": true,
-      "elo": 1069,
-      "desc": "来自 其他 的模型，竞技场 Elo 1069 分。数据每周自动更新。"
+      "desc": "来自 其他 的模型，竞技场 Elo 1069 分。数据每周自动更新。",
+      "aliases": [
+        "zephyr 7b beta",
+        "Zephyr 7b beta"
+      ]
     },
     {
       "id": "codellama-34b-instruct",

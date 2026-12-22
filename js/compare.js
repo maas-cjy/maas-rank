@@ -194,7 +194,7 @@
     document.getElementById('footDate').textContent = R.getMeta().updated;
     var note = document.getElementById('cmpPriceNote');
     if (note) {
-      note.textContent = '每百万 tokens 价格（¥：国产为官方人民币报价，海外按 $1≈¥7.2 换算）· '
+      note.textContent = '每百万 tokens 价格（¥：折合人民币展示，括号内为官方原币种报价，美元按 $1≈¥7.2 换算）· '
         + '核验于 ' + R.priceDateText() + '；未收录不代表免费。';
     }
     init();

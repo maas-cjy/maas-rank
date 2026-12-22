@@ -250,7 +250,7 @@ def build_sections(models, meta=None):
         "</ul>"
         f"<blockquote>数据口径：当前快照 {asof}（Elo 数据期 {elo_date}，SuperCLUE {sc_date}，价格核验于 {price_date}）。"
         "Elo 来自 LMArena 竞技场，六维评分与 SuperCLUE 来自 SuperCLUE 测评；"
-        "价格为公开 API 报价：国产模型为官方人民币报价，海外按 $1≈¥7.2 换算；"
+        "价格为公开 API 报价，美元报价按 $1≈¥7.2 折算为人民币（部分国内厂商官网亦以美元计价）；"
         + price_caveat(meta)
         + "榜单实时快照见<a href=\"../rank.html\">排行榜</a>。</blockquote>"
     )

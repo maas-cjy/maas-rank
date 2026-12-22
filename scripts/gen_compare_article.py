@@ -329,7 +329,7 @@ def build_sections(models, by_id, history, used_period="最近一期", meta=None
         )
     sec_price = (
         "<h2>四、价格与性价比</h2>"
-        "<p>价格为公开 API 报价（每百万 tokens：国产模型为官方人民币报价，海外按 $1≈¥7.2 换算）；性价比 = Elo ÷ 输入价（折算为 ¥）。</p>"
+        "<p>价格为公开 API 报价（每百万 tokens，美元报价按 $1≈¥7.2 折算为人民币；部分国内厂商官网亦以美元计价）；性价比 = Elo ÷ 输入价（折算为 ¥）。</p>"
         "<table><thead><tr><th>模型</th><th>输入价</th><th>输出价</th><th>性价比指数</th></tr></thead>"
         f"<tbody>{pr_rows}</tbody></table>"
         + price_para

@@ -1109,7 +1109,7 @@ def main() -> int:
             fi["price"]["source"] = (
                 f"{n_priced} 款有公开定价：{n_official} 款官网直采（当日核验，取官方刊例价，口径见各模型价格说明）；"
                 f"{n_legacy} 款沿用 SuperCLUE 价格库（元/百万tokens，官方人民币报价）；"
-                "海外模型为厂商官方美元定价，按 $1≈¥7.2 折算展示")
+                "海外模型及部分国内厂商（小米、MiniMax、阶跃星辰等）官网以美元计价，折合人民币统一按 $1≈¥7.2 折算展示")
             fi["price"]["note"] = (
                 f"{n_priced} 款有公开定价：{n_official} 款官网直采（当日核验）+ "
                 f"{n_legacy} 款沿用 SuperCLUE {price_date} 价格表")

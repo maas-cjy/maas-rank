@@ -256,7 +256,7 @@ def build_sections(d, date, basis=None, meta=None):
             for m in d["cheap_top"]
         )
         parts.append(
-            "<p>当前输入价格最低的五个模型（输入 / 输出，每百万 tokens；国产模型为官方人民币报价，海外按 $1≈¥7.2 换算）：</p>"
+            "<p>当前输入价格最低的五个模型（输入 / 输出，每百万 tokens，统一折合人民币展示；美元按 $1≈¥7.2 换算）：</p>"
             "<table><thead><tr><th>模型</th><th>厂商</th><th>输入 / 输出价</th><th>开源</th></tr></thead>"
             f"<tbody>{rows}</tbody></table>"
         )

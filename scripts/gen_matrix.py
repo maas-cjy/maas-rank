@@ -205,7 +205,7 @@ def table_html(columns, rows):
 
 def price_note_short():
     cov = G.price_coverage()
-    return (f"价格核验于 {G.price_date_text()}，按官方币种展示（国产为人民币，海外为美元）；"
+    return (f"价格核验于 {G.price_date_text()}，统一折算为人民币展示（¥/百万 tokens），括号内为官方原币种报价（海外及部分国内厂商官网以美元计价，按 $1≈¥{G.USD_CNY:g} 折算）；"
             f"当前仅 {cov['priced']} / {cov['total']} 款模型有公开定价，未收录不代表免费。")
 
 
@@ -314,12 +314,21 @@ def build_provider_page(prov, all_providers, all_pairs):
     if ctx_models:
         longest = ctx_models[0]
         q4 = f"{pname} 哪些模型支持长上下文？"
-        rest_ctx = ctx_models[1:5]
-        lst = "、".join(f"{m['name']}（{fmt_ctx(m.get('context'))}）" for m in rest_ctx)
-        a4 = (f"本站收录了 {len(ctx_models)} 款 {pname} 模型的上下文窗口数据，其中最大的是 {longest['name']}，"
-              f"支持 {fmt_ctx(longest.get('context'))} tokens"
-              + (f"；其余 1 款为 {lst}。" if len(rest_ctx) == 1 else (f"；其余 {len(rest_ctx)} 款包括 {lst}。" if lst else "。"))
-              + f"更多长上下文模型见 <a href=\"../best/long-context.html\">长上下文大模型排行</a>。")
+        max_ctx = longest.get("context")
+        same = [m for m in ctx_models if m.get("context") == max_ctx]
+        rest_ctx = [m for m in ctx_models if m.get("context") != max_ctx][:4]
+        if len(same) > 1:
+            tie_names = "、".join(m["name"] for m in same[:5])
+            a4 = (f"本站收录了 {len(ctx_models)} 款 {pname} 模型的上下文窗口数据，其中 {tie_names} 共 {len(same)} 款均为 "
+                  f"{fmt_ctx(max_ctx)} tokens 的最大窗口"
+                  + (f"；其余 {len(rest_ctx)} 款为 " + "、".join(f"{m['name']}（{fmt_ctx(m.get('context'))}）" for m in rest_ctx) + "。"
+                     if rest_ctx else "。"))
+        else:
+            lst = "、".join(f"{m['name']}（{fmt_ctx(m.get('context'))}）" for m in rest_ctx)
+            a4 = (f"本站收录了 {len(ctx_models)} 款 {pname} 模型的上下文窗口数据，其中最大的是 {longest['name']}，"
+                  f"支持 {fmt_ctx(max_ctx)} tokens"
+                  + (f"；其余 1 款为 {lst}。" if len(rest_ctx) == 1 else (f"；其余 {len(rest_ctx)} 款包括 {lst}。" if lst else "。")))
+        a4 += '更多长上下文模型见 <a href="../best/long-context.html">长上下文大模型排行</a>。'
         faq.append((q4, a4))
 
     # ---- 相关厂商 / 相关对比 ----
@@ -754,8 +763,8 @@ def _scene_cheapest():
                   f'<span class="chip">最低输出价 <b>{price_text(top, "priceOut", False)}</b></span>',
                   f'<span class="chip">排序口径 <b>折合¥（$1≈¥{G.USD_CNY:g}）</b></span>',
                   f'<span class="chip">价格核验 <b>{esc(G.price_date_text())}</b></span>'],
-        "intro": f"按每百万输出 tokens 的「折合人民币价格」从低到高排序（海外美元报价按 $1≈¥{G.USD_CNY:g} 折算），汇总 {len(ms)} 款有官方公开定价的大模型 API；"
-                 f"表中价格统一以折合人民币（¥/百万 tokens）展示，括号内为官方原币种报价（海外为美元原价），避免不同币种直接比较造成误读。价格为 {G.price_date_text()} 核验口径。"
+        "intro": f"按每百万输出 tokens 的「折合人民币价格」从低到高排序（美元报价按 $1≈¥{G.USD_CNY:g} 折算），汇总 {len(ms)} 款有官方公开定价的大模型 API；"
+                 f"表中价格统一以折合人民币（¥/百万 tokens）展示，括号内为官方原币种报价（海外及小米、MiniMax、阶跃星辰等部分国内厂商官网以美元计价），避免不同币种直接比较造成误读。价格为 {G.price_date_text()} 核验口径。"
                  f"同一模型的量化/精度部署版本（如 Nvfp4、Bf16）若评测与计费一致，已合并到基础型号避免重复计数，原地址自动跳转；评测分数不同的精度版本仍单独列出。",
         "columns": cols, "rows": rows, "faq": faq,
         "picks": [f"最低价：{top['name']}（{price_text(top, 'priceOut')}）",

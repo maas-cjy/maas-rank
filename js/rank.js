@@ -39,7 +39,7 @@
       fmt: function (m) { return R.fmtBench(m.bench) + R.estMark(m, 'bench'); }
     },
     priceIn: {
-      label: '输入价格', unit: '¥/M', dir: 1, note: '每百万输入 tokens 价格：国产模型为官方人民币报价，海外按 $1≈¥7.2 换算；价格核验日见单元格角标',
+      label: '输入价格', unit: '¥/M', dir: 1, note: '每百万输入 tokens 价格：统一折合人民币展示（括号内为官方原币种报价，美元按 $1≈¥7.2 换算）；价格核验日见单元格角标',
       title: '输入价格排名（由低到高）', desc: '每百万输入 tokens 价格 · 越低越便宜 · 价格数据期见下方说明',
       fmt: function (m) { return rankPriceCell(m, 'priceIn') + R.estMark(m, 'priceIn'); }
     },
