@@ -64,8 +64,6 @@
     }
   },
   "changes": [
-    "claude-opus-4-6.elo 1504→1501",
-    "claude-opus-4-8.elo 1465→1462",
     "mimo-v2.5-pro.priceIn 0.35→3.0",
     "mimo-v2.5-pro.priceOut 0.7→6.0",
     "mimo-v2.5-pro.priceIn 3.0→0.35",
@@ -77,14 +75,6 @@
     "deepseek-v4-pro.priceIn 9.0→3.0",
     "deepseek-v4-pro.priceOut 27.0→6.0",
     "deepseek-v4-pro.priceIn 3.0→9.0",
-    "deepseek-v4-pro.priceOut 6.0→27.0",
-    "claude-opus-4-5.elo 1451→1448",
-    "claude-sonnet-4-5.elo 1439→1434",
-    "claude-opus-4-1.elo 1437→1419",
-    "grok-4-1-fast.elo 1412→1408",
-    "claude-3-7-sonnet.elo 1319→1314",
-    "claude-3-5-sonnet.elo 1301→1298",
-    "claude-3-5-haiku.elo 1257→1255",
-    "internlm2_5-20b-chat.elo 1170→1158"
+    "deepseek-v4-pro.priceOut 6.0→27.0"
   ]
 }
