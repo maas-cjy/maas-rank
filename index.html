@@ -63,7 +63,7 @@
     <h1>MaaS Rank · 大模型 API 排行榜</h1>
     <p>聚合 LMArena 人类偏好竞技场与 SuperCLUE 中文综合测评，覆盖国内外主流 MaaS 模型的能力、价格、上下文与输出速度。点击模型名可查看详情页。</p>
     <div class="hero-meta">
-      <span class="chip">数据快照 <b id="dataDate">2026-12-22</b></span>
+      <span class="chip">数据快照 <b id="dataDate">2026-12-23</b></span>
       <span class="chip">收录模型 <b id="modelCount">410</b></span>
       <span class="chip">有公开定价 <b id="priceCoverage">142 / 410 款</b></span>
       <span class="chip">价格：统一<b>折合人民币</b>展示 · 括号内为官方原币种报价 · $1≈¥7.2</span>
@@ -72,46 +72,46 @@
       <a href="report.html">最新榜单变化 →</a>
     </div>
     <!-- 快照日与各指标数据日分开显示：快照更新 ≠ 每项数据都更新 -->
-    <p class="data-freshness" id="dataFreshness" hidden><span class="df-label">数据时效</span><span class="df-item">快照 <b>2026-12-22</b></span><span class="df-sep" aria-hidden="true"> · </span><span class="df-item">Elo 数据期 <b>2026-12-20</b></span><span class="df-sep" aria-hidden="true"> · </span><span class="df-item">中文测评 <b>2026年11月</b></span><span class="df-sep" aria-hidden="true"> · </span><span class="df-item" title="142 款有公开定价：135 款官网直采（当日核验）+ 7 款沿用 SuperCLUE 2026年7月 价格表">价格数据截至 <b>2026年12月22日</b><span class="df-age">约 0 个月前</span></span></p>
+    <p class="data-freshness" id="dataFreshness" hidden><span class="df-label">数据时效</span><span class="df-item">快照 <b>2026-12-23</b></span><span class="df-sep" aria-hidden="true"> · </span><span class="df-item">Elo 数据期 <b>2026-12-20</b></span><span class="df-sep" aria-hidden="true"> · </span><span class="df-item">中文测评 <b>2026年11月</b></span><span class="df-sep" aria-hidden="true"> · </span><span class="df-item" title="142 款有公开定价：135 款官网直采（当日核验）+ 7 款沿用 SuperCLUE 2026年7月 价格表">价格数据截至 <b>2026年12月23日</b><span class="df-age">约 0 个月前</span></span></p>
     <noscript><p class="dim-note">本页的榜单、周对比与价格日期由 JavaScript 读取本地数据文件后渲染，请启用 JavaScript 并刷新。</p></noscript>
   </section>
 
   <!-- 1) 最新竞技场 Top 3（大卡片高视觉重量） -->
   <section class="card top3-card" id="top3Section">
     <h2>最新竞技场 Top 3</h2>
-    <p class="sub">LMArena 人类偏好分数最高 · <span id="top3Meta">快照 2026-12-22</span> · <a href="rank.html">查看完整榜单 →</a></p>
+    <p class="sub">LMArena 人类偏好分数最高 · <span id="top3Meta">快照 2026-12-23</span> · <a href="rank.html">查看完整榜单 →</a></p>
     <div class="top3-grid" id="top3Grid"><a class="top3-item r1" href="models/gpt-6.3-astra.html"><div class="top3-medal">1</div><div class="top3-info"><div class="top3-rank">NO.1</div><div class="top3-name">GPT 6.3 Astra</div><div class="top3-meta">OpenAI · 海外</div></div><div class="top3-elo">1547<small>Elo</small></div></a><a class="top3-item r2" href="models/gemini-4-carbon.html"><div class="top3-medal">2</div><div class="top3-info"><div class="top3-rank">NO.2</div><div class="top3-name">Gemini 4 carbon</div><div class="top3-meta">Google · 海外</div></div><div class="top3-elo">1539<small>Elo</small></div></a><a class="top3-item r3" href="models/gemini-4-argon.html"><div class="top3-medal">3</div><div class="top3-info"><div class="top3-rank">NO.3</div><div class="top3-name">Gemini 4 Argon</div><div class="top3-meta">Google · 海外</div></div><div class="top3-elo">1531<small>Elo</small></div></a></div>
   </section>
 
   <!-- 2) 最新榜单变化摘要 -->
   <section class="card weekly-card" id="weeklySection">
-    <h2>最新榜单变化 <span class="dim" id="weeklyRange">2026-12-21 → 2026-12-22</span></h2>
-    <p class="sub" id="weeklySub">对比 2026-12-21 快照：19 涨 / 39 跌 / 2 新进。</p>
+    <h2>最新榜单变化 <span class="dim" id="weeklyRange">2026-12-22 → 2026-12-23</span></h2>
+    <p class="sub" id="weeklySub">与上期快照相比，本期榜单保持稳定</p>
     <div class="weekly-grid" id="weeklyGrid">
       <div class="weekly-cell">
-        <h3 id="weeklyUpTitle">涨幅 Top 5</h3>
-        <ol class="weekly-list weekly-up-list" id="weeklyUp"><li><span class="wk-name"><a href="models/gpt-6.3-astra.html">GPT 6.3 Astra</a><small>OpenAI</small></span><span class="wk-delta">+2 Elo</span></li><li><span class="wk-name"><a href="models/gemini-4-carbon.html">Gemini 4 carbon</a><small>Google</small></span><span class="wk-delta">+2 Elo</span></li><li><span class="wk-name"><a href="models/gemini-4-hydrogen.html">Gemini 4 Hydrogen</a><small>Google</small></span><span class="wk-delta">+1 Elo</span></li><li><span class="wk-name"><a href="models/gemini-helium.html">Gemini Helium</a><small>Google</small></span><span class="wk-delta">+1 Elo</span></li><li><span class="wk-name"><a href="models/gemini-3.8-flash.html">Gemini 3.8 Flash</a><small>Google</small></span><span class="wk-delta">+1 Elo</span></li></ol>
+        <h3 id="weeklyUpTitle">竞技场 Top 5</h3>
+        <ol class="weekly-list weekly-up-list" id="weeklyUp"><li><span class="wk-name"><a href="models/gpt-6.3-astra.html">GPT 6.3 Astra</a><small>OpenAI</small></span></li><li><span class="wk-name"><a href="models/gemini-4-carbon.html">Gemini 4 carbon</a><small>Google</small></span></li><li><span class="wk-name"><a href="models/gemini-4-argon.html">Gemini 4 Argon</a><small>Google</small></span></li><li><span class="wk-name"><a href="models/gemini-4-neon.html">Gemini 4 Neon</a><small>Google</small></span></li><li><span class="wk-name"><a href="models/claude-fable-5.1.html">Claude Fable 5.1</a><small>Anthropic</small></span></li></ol>
       </div>
       <div class="weekly-cell">
-        <h3 id="weeklyNewTitle">新进模型 Top 5</h3>
-        <ol class="weekly-list weekly-new-list" id="weeklyNew"><li><span class="wk-name"><a href="models/mistral-5-flash.html">Mistral 5 Flash</a><small>Mistral AI</small></span><span class="wk-delta">+新</span></li><li><span class="wk-name"><a href="models/mistral-5-nano.html">Mistral 5 Nano</a><small>Mistral AI</small></span><span class="wk-delta">+新</span></li><li class="weekly-empty" style="border:none;padding:8px 0">本期仅 2 款新进模型</li></ol>
+        <h3 id="weeklyNewTitle">综合能力 Top 5</h3>
+        <ol class="weekly-list weekly-new-list" id="weeklyNew"><li><span class="wk-name"><a href="models/gemini-4-argon.html">Gemini 4 Argon</a><small>Google</small></span></li><li><span class="wk-name"><a href="models/gpt-6.1-sol.html">GPT 6.1 Sol</a><small>OpenAI</small></span></li><li><span class="wk-name"><a href="models/kimi-k3.1-pro.html">Kimi k3.1 pro</a><small>月之暗面</small></span></li><li><span class="wk-name"><a href="models/qwen.html">Qwen</a><small>阿里云</small></span></li><li><span class="wk-name"><a href="models/deepseek-v4.1-flash.html">DeepSeek V4.1 Flash</a><small>DeepSeek</small></span></li></ol>
       </div>
       <div class="weekly-cell">
-        <h3 id="weeklyDownTitle">跌幅 Top 5</h3>
-        <ol class="weekly-list weekly-down-list" id="weeklyDown"><li><span class="wk-name"><a href="models/claude-opus-4-1.html">Claude Opus 4.1</a><small>Anthropic</small></span><span class="wk-delta">-18 Elo</span></li><li><span class="wk-name"><a href="models/internlm2-5-20b-chat.html">Internlm2_5 20b Chat</a><small>其他</small></span><span class="wk-delta">-12 Elo</span></li><li><span class="wk-name"><a href="models/claude-sonnet-4-5.html">Claude Sonnet 4.5</a><small>Anthropic</small></span><span class="wk-delta">-5 Elo</span></li><li><span class="wk-name"><a href="models/claude-3-7-sonnet.html">Claude 3.7 Sonnet</a><small>Anthropic</small></span><span class="wk-delta">-5 Elo</span></li><li><span class="wk-name"><a href="models/grok-4-1-fast.html">Grok 4.1 Fast</a><small>xAI</small></span><span class="wk-delta">-4 Elo</span></li></ol>
+        <h3 id="weeklyDownTitle">低价 Top 5</h3>
+        <ol class="weekly-list weekly-down-list" id="weeklyDown"><li><span class="wk-name"><a href="models/glm-4.7-flash.html">GLM 4.7 Flash</a><small>智谱</small></span></li><li><span class="wk-name"><a href="models/gpt-5-nano.html">GPT 5 Nano</a><small>OpenAI</small></span></li><li><span class="wk-name"><a href="models/nvidia-nemotron-3-nano-30b-a3b.html">NVIDIA Nemotron 3 Nano 30b A3b</a><small>NVIDIA</small></span></li><li><span class="wk-name"><a href="models/nvidia-nemotron-3.5-lightning-30b-a3b.html">NVIDIA Nemotron 3.5 Lightning 30b A3b</a><small>NVIDIA</small></span></li><li><span class="wk-name"><a href="models/mistral-small-3.2.html">Mistral small 3.2</a><small>Mistral AI</small></span></li></ol>
       </div>
     </div>
   </section>
 
   <!-- 3) 最新解读：正文内链指向文章页（SEO 权重传递 + 新鲜度信号） -->
   <section class="card" id="latestSection">
-    <h2>最新解读 <span class="dim" id="latestDate">最近更新 2026-12-22</span></h2>
+    <h2>最新解读 <span class="dim" id="latestDate">最近更新 2026-12-23</span></h2>
     <p class="sub">基于榜单数据的原创内容：周报、选型指南、厂商盘点、模型实测与行业观察 · <a href="articles.html">全部文章 →</a></p>
-    <div class="art-list art-list-latest" id="latestGrid"><a class="art-card" href="articles/compare-2026-12.html"><div class="art-date">2026-12-22</div><h2 class="art-title">2026-12 旗舰模型实测：Kimi K3.1 Pro vs Gemini 4 Argon vs DeepSeek V4.1 Flash 五维对比</h2><p class="art-summary">2026-12 更新：基于 SuperCLUE 2026年11月 口径的子维度评分与 LMArena Elo，对 Kimi K3.1 Pro vs Gemini 4 Argon vs DeepSeek V4.1 Flash 做维度雷达、Elo 趋势、价格与性价比的横向对比，给出分场景选型结论，随数据自动更新。</p><div class="art-tags"><span class="art-tag">模型对比</span><span class="art-tag">维度评测</span><span class="art-tag">大模型选型</span></div></a><a class="art-card" href="articles/provider-2026-12.html"><div class="art-date">2026-12-22</div><h2 class="art-title">2026-12 大模型厂商全景盘点：410 款模型背后的格局</h2><p class="art-summary">基于 410 款模型的实时榜单数据，盘点各家厂商的模型数量、开源策略、平均实力与旗舰模型，看清大模型行业竞争格局，随数据每周自动更新。</p><div class="art-tags"><span class="art-tag">厂商盘点</span><span class="art-tag">模型生态</span><span class="art-tag">大模型厂商</span></div></a><a class="art-card" href="articles/guide-2026-12.html"><div class="art-date">2026-12-22</div><h2 class="art-title">2026-12 大模型选型指南：六大场景 Top 推荐</h2><p class="art-summary">覆盖代码开发、数学推理、中文场景、Agent 应用、性价比、开源私有化六大场景，基于 410 个模型的实时榜单数据给出 Top 推荐清单，随数据每周自动更新。</p><div class="art-tags"><span class="art-tag">选型指南</span><span class="art-tag">模型推荐</span><span class="art-tag">大模型评测</span></div></a></div>
+    <div class="art-list art-list-latest" id="latestGrid"><a class="art-card" href="articles/compare-2026-12.html"><div class="art-date">2026-12-23</div><h2 class="art-title">2026-12 旗舰模型实测：Kimi K3.1 Pro vs Gemini 4 Argon vs DeepSeek V4.1 Flash 五维对比</h2><p class="art-summary">2026-12 更新：基于 SuperCLUE 2026年11月 口径的子维度评分与 LMArena Elo，对 Kimi K3.1 Pro vs Gemini 4 Argon vs DeepSeek V4.1 Flash 做维度雷达、Elo 趋势、价格与性价比的横向对比，给出分场景选型结论，随数据自动更新。</p><div class="art-tags"><span class="art-tag">模型对比</span><span class="art-tag">维度评测</span><span class="art-tag">大模型选型</span></div></a><a class="art-card" href="articles/provider-2026-12.html"><div class="art-date">2026-12-23</div><h2 class="art-title">2026-12 大模型厂商全景盘点：410 款模型背后的格局</h2><p class="art-summary">基于 410 款模型的实时榜单数据，盘点各家厂商的模型数量、开源策略、平均实力与旗舰模型，看清大模型行业竞争格局，随数据每周自动更新。</p><div class="art-tags"><span class="art-tag">厂商盘点</span><span class="art-tag">模型生态</span><span class="art-tag">大模型厂商</span></div></a><a class="art-card" href="articles/guide-2026-12.html"><div class="art-date">2026-12-23</div><h2 class="art-title">2026-12 大模型选型指南：六大场景 Top 推荐</h2><p class="art-summary">覆盖代码开发、数学推理、中文场景、Agent 应用、性价比、开源私有化六大场景，基于 410 个模型的实时榜单数据给出 Top 推荐清单，随数据每周自动更新。</p><div class="art-tags"><span class="art-tag">选型指南</span><span class="art-tag">模型推荐</span><span class="art-tag">大模型评测</span></div></a></div>
   </section>
 
   <!-- 4) 关键冠军 4 卡片 -->
-  <section class="kpi-grid" id="kpiSection"><div class="card kpi-card kpi" data-tab="elo"><a href="models/gpt-6.3-astra.html"><div class="kpi-label">竞技场 Elo 第一</div><div class="kpi-num">1547<span class="kpi-unit"> Elo</span></div><div class="kpi-name">GPT 6.3 Astra</div><div class="kpi-sub">OpenAI · 海外</div></a></div><div class="card kpi-card kpi" data-tab="bench"><a href="models/gemini-4-argon.html"><div class="kpi-label">综合能力第一</div><div class="kpi-num">76.8<span class="kpi-unit"> 分</span></div><div class="kpi-name">Gemini 4 Argon</div><div class="kpi-sub">Google · 海外</div></a></div><div class="card kpi-card kpi" data-tab="superclue"><a href="models/gemini-4-argon.html"><div class="kpi-label">中文能力第一</div><div class="kpi-num">73.62<span class="kpi-unit"> 分</span></div><div class="kpi-name">Gemini 4 Argon</div><div class="kpi-sub">Google · 海外</div></a></div><div class="card kpi-card kpi" data-tab="priceIn"><a href="models/glm-4.7-flash.html"><div class="kpi-label">输入价最低</div><div class="kpi-num">限时免费<span class="kpi-unit"> / 百万输入 tok</span></div><div class="kpi-name">GLM 4.7 Flash</div><div class="kpi-sub">智谱 · 国内</div><div class="kpi-foot">官方限时免费，恢复收费请以官网为准 · 该模型价格核验于 2026年12月22日 · 仅 142 款有公开定价</div></a></div><div class="card kpi-card kpi" data-tab="context"><a href="models/minimax-m3.html"><div class="kpi-label">上下文最长</div><div class="kpi-num">1M<span class="kpi-unit"> tokens</span></div><div class="kpi-name">MiniMax M3</div><div class="kpi-sub">稀宇科技 · 国内</div></a></div></section>
+  <section class="kpi-grid" id="kpiSection"><div class="card kpi-card kpi" data-tab="elo"><a href="models/gpt-6.3-astra.html"><div class="kpi-label">竞技场 Elo 第一</div><div class="kpi-num">1547<span class="kpi-unit"> Elo</span></div><div class="kpi-name">GPT 6.3 Astra</div><div class="kpi-sub">OpenAI · 海外</div></a></div><div class="card kpi-card kpi" data-tab="bench"><a href="models/gemini-4-argon.html"><div class="kpi-label">综合能力第一</div><div class="kpi-num">76.8<span class="kpi-unit"> 分</span></div><div class="kpi-name">Gemini 4 Argon</div><div class="kpi-sub">Google · 海外</div></a></div><div class="card kpi-card kpi" data-tab="superclue"><a href="models/gemini-4-argon.html"><div class="kpi-label">中文能力第一</div><div class="kpi-num">73.62<span class="kpi-unit"> 分</span></div><div class="kpi-name">Gemini 4 Argon</div><div class="kpi-sub">Google · 海外</div></a></div><div class="card kpi-card kpi" data-tab="priceIn"><a href="models/glm-4.7-flash.html"><div class="kpi-label">输入价最低</div><div class="kpi-num">限时免费<span class="kpi-unit"> / 百万输入 tok</span></div><div class="kpi-name">GLM 4.7 Flash</div><div class="kpi-sub">智谱 · 国内</div><div class="kpi-foot">官方限时免费，恢复收费请以官网为准 · 该模型价格核验于 2026年12月23日 · 仅 142 款有公开定价</div></a></div><div class="card kpi-card kpi" data-tab="context"><a href="models/minimax-m3.html"><div class="kpi-label">上下文最长</div><div class="kpi-num">1M<span class="kpi-unit"> tokens</span></div><div class="kpi-name">MiniMax M3</div><div class="kpi-sub">稀宇科技 · 国内</div></a></div></section>
   <p class="dim-note kpi-caveat" id="kpiCaveat">各项「第一」仅在有对应数据的模型中比较：竞技场 Elo 410 款、综合能力 14 款、中文能力 14 款、价格 142 款、上下文 20 款。收录模型共 410 款，未收录指标不代表该模型能力为零。</p>
 
   <!-- MATRIX:START -->
@@ -136,7 +136,7 @@
     <ul id="sources"><li><span class="src-name">LMArena (Chatbot Arena)</span><span class="src-desc">全球人类盲测投票，Bradley-Terry Elo 排名，反映真实用户偏好 · <a href="https://lmarena.ai" target="_blank" rel="noopener">访问官网</a></span></li><li><span class="src-name">SuperCLUE 智能指数</span><span class="src-desc">中文通用大模型综合测评：数学推理 / 科学推理 / 智能体编程 / 指令遵循 / 幻觉控制 / 任务规划 · <a href="https://www.superclueai.com" target="_blank" rel="noopener">访问官网</a></span></li><li><span class="src-name">厂商公开定价页</span><span class="src-desc">OpenAI / Anthropic / Google / DeepSeek / 阿里云 / 智谱 / 月之暗面 / 字节 等官方 API 定价</span></li></ul>
     <p class="disclaimer">
       <b>免责声明：</b>本榜单为第三方聚合展示，非官方发布，与 LMArena、SuperCLUE 及各模型厂商无隶属关系。
-      <span id="disclaimerDates">Elo 来自 LMArena 公开快照（数据期 2026-12-20），中文能力来自 SuperCLUE 2026年11月测评（本期起为新评分口径，与此前数值不可比），API 价格核验于 2026年12月22日，上下文窗口取自厂商公开资料，输出速度为公开评测汇总并标注为估算值。</span>
+      <span id="disclaimerDates">Elo 来自 LMArena 公开快照（数据期 2026-12-20），中文能力来自 SuperCLUE 2026年11月测评（本期起为新评分口径，与此前数值不可比），API 价格核验于 2026年12月23日，上下文窗口取自厂商公开资料，输出速度为公开评测汇总并标注为估算值。</span>
       标注 <span class="est-mark">*</span> 的字段为合理估算值。所有数据仅供选型参考，正式决策请以官方发布为准。
       详细口径见<a href="about.html">数据说明</a>。
     </p>
@@ -144,7 +144,7 @@
 </main>
 
 <footer>
-  <div>MaaS Rank · 大模型排行榜 · 数据快照 <span id="footDate">2026-12-22</span> · 开源数据，标注来源引用</div>
+  <div>MaaS Rank · 大模型排行榜 · 数据快照 <span id="footDate">2026-12-23</span> · 开源数据，标注来源引用</div>
 </footer>
 
 <script src="js/site.js"></script>

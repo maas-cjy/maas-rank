@@ -1,29 +1,29 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "models": [
     {
       "id": "gpt-6.3-astra",
       "name": "GPT 6.3 Astra",
-      "elo": 1545,
+      "elo": 1547,
       "superclue": null,
       "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
+      "priceIn": 8,
+      "priceOut": 40,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
+      "priceCacheHit": 0.4
     },
     {
       "id": "gemini 4 carbon",
       "name": "Gemini 4 carbon",
-      "elo": 1537,
+      "elo": 1539,
       "superclue": null,
       "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
+      "priceIn": 4,
+      "priceOut": 20,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
+      "priceCacheHit": 0.2
     },
     {
       "id": "gemini-4-argon",
@@ -31,11 +31,11 @@
       "elo": 1531,
       "superclue": 73.62,
       "bench": 76.84,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
+      "priceIn": 4,
+      "priceOut": 20,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
+      "priceCacheHit": 0.1
     },
     {
       "id": "gemini-4-neon",
@@ -43,16 +43,28 @@
       "elo": 1524,
       "superclue": null,
       "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
+      "priceIn": 3,
+      "priceOut": 15,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
+      "priceCacheHit": 0.15
+    },
+    {
+      "id": "claude-fable-5.1",
+      "name": "Claude Fable 5.1",
+      "elo": 1511,
+      "superclue": null,
+      "bench": null,
+      "priceIn": 10,
+      "priceOut": 50,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
+      "priceCacheHit": 0.25
     },
     {
       "id": "claude-opus-5.5",
       "name": "Claude Opus 5.5",
-      "elo": 1511,
+      "elo": 1510,
       "superclue": null,
       "bench": null,
       "priceIn": 4.0,
@@ -62,28 +74,16 @@
       "priceCacheHit": null
     },
     {
-      "id": "claude-fable-5.1",
-      "name": "Claude Fable 5.1",
-      "elo": 1511,
-      "superclue": null,
-      "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
-    },
-    {
       "id": "gemini-4-hydrogen",
       "name": "Gemini 4 Hydrogen",
-      "elo": 1506,
+      "elo": 1507,
       "superclue": null,
       "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
+      "priceIn": 1.5,
+      "priceOut": 7.5,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
+      "priceCacheHit": 0.075
     },
     {
       "id": "claude-opus-5",
@@ -103,59 +103,59 @@
       "elo": 1505,
       "superclue": null,
       "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
-    },
-    {
-      "id": "claude-opus-4-6",
-      "name": "Claude Opus 4.6",
-      "elo": 1504,
-      "superclue": null,
-      "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
+      "priceIn": 4,
+      "priceOut": 20,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
+      "priceCacheHit": 0.2
     },
     {
       "id": "gemini-helium",
       "name": "Gemini Helium",
-      "elo": 1503,
+      "elo": 1504,
       "superclue": null,
       "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
+      "priceIn": 1.5,
+      "priceOut": 7.5,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
+      "priceCacheHit": 0.075
+    },
+    {
+      "id": "claude-opus-4-6",
+      "name": "Claude Opus 4.6",
+      "elo": 1501,
+      "superclue": null,
+      "bench": null,
+      "priceIn": 5,
+      "priceOut": 25,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
+      "priceCacheHit": 0.5
     },
     {
       "id": "gemini-3.8-flash",
       "name": "Gemini 3.8 Flash",
-      "elo": 1499,
+      "elo": 1500,
       "superclue": null,
       "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
+      "priceIn": 0.75,
+      "priceOut": 3.75,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
+      "priceCacheHit": 0.075
     },
     {
       "id": "muse-spark-1.3",
       "name": "Muse Spark 1.3",
-      "elo": 1492,
+      "elo": 1493,
       "superclue": null,
       "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
+      "priceIn": 1.25,
+      "priceOut": 4.25,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
+      "priceCacheHit": 0.15
     },
     {
       "id": "mimo-v2.6-pro",
@@ -163,11 +163,11 @@
       "elo": 1492,
       "superclue": 34.57,
       "bench": 33.22,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
+      "priceIn": 0.43,
+      "priceOut": 0.87,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
+      "priceCacheHit": 0.0036
     },
     {
       "id": "claude-fable-5",
@@ -187,11 +187,11 @@
       "elo": 1490,
       "superclue": null,
       "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
+      "priceIn": 5,
+      "priceOut": 25,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
+      "priceCacheHit": 0.5
     },
     {
       "id": "gemini-3.7-flash",
@@ -232,14 +232,14 @@
     {
       "id": "muse-spark-1.2",
       "name": "Muse Spark 1.2",
-      "elo": 1485,
+      "elo": 1484,
       "superclue": null,
       "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
+      "priceIn": 1.25,
+      "priceOut": 4.25,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
+      "priceCacheHit": 0.15
     },
     {
       "id": "gemini-3.5-flash",
@@ -248,22 +248,22 @@
       "superclue": null,
       "bench": null,
       "priceIn": 1.5,
-      "priceOut": 9.0,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
+      "priceOut": 9,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
+      "priceCacheHit": 0.15
     },
     {
       "id": "claude-fable-5.2",
       "name": "Claude Fable 5.2",
-      "elo": 1481,
+      "elo": 1480,
       "superclue": null,
       "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
+      "priceIn": 8,
+      "priceOut": 40,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
+      "priceCacheHit": 0.2
     },
     {
       "id": "gemini-3-pro",
@@ -271,11 +271,11 @@
       "elo": 1480,
       "superclue": null,
       "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
+      "priceIn": 2,
+      "priceOut": 12,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
+      "priceCacheHit": 0.2
     },
     {
       "id": "gemini-3.1-pro",
@@ -283,11 +283,11 @@
       "elo": 1480,
       "superclue": null,
       "bench": null,
-      "priceIn": 2.0,
-      "priceOut": 12.0,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
+      "priceIn": 2,
+      "priceOut": 12,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
+      "priceCacheHit": 0.2
     },
     {
       "id": "gemini-3.6-flash",
@@ -295,11 +295,11 @@
       "elo": 1479,
       "superclue": null,
       "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
+      "priceIn": 0.75,
+      "priceOut": 3.75,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
+      "priceCacheHit": 0.15
     },
     {
       "id": "muse-spark-1.1",
@@ -307,16 +307,16 @@
       "elo": 1479,
       "superclue": null,
       "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
+      "priceIn": 1.25,
+      "priceOut": 4.25,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
+      "priceCacheHit": 0.15
     },
     {
       "id": "glm-5.3",
       "name": "GLM 5.3",
-      "elo": 1476,
+      "elo": 1477,
       "superclue": 50.66,
       "bench": 51.62,
       "priceIn": 8.0,
@@ -355,11 +355,11 @@
       "elo": 1471,
       "superclue": null,
       "bench": null,
-      "priceIn": 5.0,
-      "priceOut": 30.0,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
+      "priceIn": 5,
+      "priceOut": 30,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
+      "priceCacheHit": 0.5
     },
     {
       "id": "qwen3.5",
@@ -388,7 +388,7 @@
     {
       "id": "glm-5.3-flash",
       "name": "GLM 5.3 Flash",
-      "elo": 1469,
+      "elo": 1470,
       "superclue": 47.18,
       "bench": 47.02,
       "priceIn": 0.8,
@@ -400,7 +400,7 @@
     {
       "id": "glm-5.2",
       "name": "GLM-5.2",
-      "elo": 1469,
+      "elo": 1470,
       "superclue": null,
       "bench": null,
       "priceIn": 8.0,
@@ -416,10 +416,10 @@
       "superclue": null,
       "bench": null,
       "priceIn": 2.5,
-      "priceOut": 15.0,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
+      "priceOut": 15,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
+      "priceCacheHit": 0.25
     },
     {
       "id": "ernie-5.1",
@@ -439,11 +439,11 @@
       "elo": 1466,
       "superclue": null,
       "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
+      "priceIn": 0.5,
+      "priceOut": 3,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
+      "priceCacheHit": 0.05
     },
     {
       "id": "muse-ember",
@@ -451,23 +451,11 @@
       "elo": 1465,
       "superclue": null,
       "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
-    },
-    {
-      "id": "claude-opus-4-8",
-      "name": "Claude Opus 4.8",
-      "elo": 1465,
-      "superclue": null,
-      "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
+      "priceIn": 0.1,
+      "priceOut": 0.5,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
+      "priceCacheHit": 0.004
     },
     {
       "id": "mimo-v2.5-pro",
@@ -475,11 +463,11 @@
       "elo": 1464,
       "superclue": null,
       "bench": null,
-      "priceIn": 3.0,
-      "priceOut": 6.0,
-      "priceCurrency": "CNY",
-      "priceSource": null,
-      "priceCacheHit": null
+      "priceIn": 0.35,
+      "priceOut": 0.7,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
+      "priceCacheHit": 0.0028
     },
     {
       "id": "mimo-v2.5",
@@ -487,11 +475,11 @@
       "elo": 1464,
       "superclue": null,
       "bench": null,
-      "priceIn": 3.0,
-      "priceOut": 6.0,
-      "priceCurrency": "CNY",
-      "priceSource": null,
-      "priceCacheHit": null
+      "priceIn": 0.11,
+      "priceOut": 0.22,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
+      "priceCacheHit": 0.002
     },
     {
       "id": "deepseek-v4.1-flash",
@@ -508,7 +496,7 @@
     {
       "id": "glm-5.1",
       "name": "GLM 5.1",
-      "elo": 1462,
+      "elo": 1463,
       "superclue": null,
       "bench": null,
       "priceIn": 8.0,
@@ -516,6 +504,18 @@
       "priceCurrency": "CNY",
       "priceSource": "官网",
       "priceCacheHit": 2.0
+    },
+    {
+      "id": "claude-opus-4-8",
+      "name": "Claude Opus 4.8",
+      "elo": 1462,
+      "superclue": null,
+      "bench": null,
+      "priceIn": 5,
+      "priceOut": 25,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
+      "priceCacheHit": 0.5
     },
     {
       "id": "kimi k3.1 pro",
@@ -535,11 +535,11 @@
       "elo": 1458,
       "superclue": null,
       "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
+      "priceIn": 1.25,
+      "priceOut": 10,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
+      "priceCacheHit": 0.125
     },
     {
       "id": "claude-sonnet-4-6",
@@ -547,11 +547,11 @@
       "elo": 1458,
       "superclue": null,
       "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
+      "priceIn": 3,
+      "priceOut": 15,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
+      "priceCacheHit": 0.3
     },
     {
       "id": "gpt-5.6-sol",
@@ -559,11 +559,11 @@
       "elo": 1457,
       "superclue": null,
       "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
+      "priceIn": 5,
+      "priceOut": 30,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
+      "priceCacheHit": 0.4
     },
     {
       "id": "kimi-k2.6",
@@ -607,23 +607,11 @@
       "elo": 1452,
       "superclue": null,
       "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
-    },
-    {
-      "id": "grok 4.20 beta",
-      "name": "Grok 4.20 beta",
-      "elo": 1452,
-      "superclue": null,
-      "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
+      "priceIn": 1.25,
+      "priceOut": 2.5,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
+      "priceCacheHit": 0.2
     },
     {
       "id": "grok-4.20-multi-agent",
@@ -631,35 +619,11 @@
       "elo": 1451,
       "superclue": null,
       "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
-    },
-    {
-      "id": "grok 4.20 multi-agent beta",
-      "name": "Grok 4.20 multi Agent beta",
-      "elo": 1451,
-      "superclue": null,
-      "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
-    },
-    {
-      "id": "claude-opus-4-5",
-      "name": "Claude Opus 4.5",
-      "elo": 1451,
-      "superclue": null,
-      "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
+      "priceIn": 1.25,
+      "priceOut": 2.5,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
+      "priceCacheHit": 0.2
     },
     {
       "id": "mimo-v2.6-flash",
@@ -667,11 +631,11 @@
       "elo": 1451,
       "superclue": 36.4,
       "bench": 34.12,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
+      "priceIn": 0.14,
+      "priceOut": 0.28,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
+      "priceCacheHit": 0.0028
     },
     {
       "id": "amazon-nova-experimental-chat",
@@ -691,11 +655,11 @@
       "elo": 1449,
       "superclue": null,
       "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
+      "priceIn": 2,
+      "priceOut": 12,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
+      "priceCacheHit": 0.2
     },
     {
       "id": "dola-seed-2.0",
@@ -722,21 +686,33 @@
       "priceCacheHit": null
     },
     {
+      "id": "claude-opus-4-5",
+      "name": "Claude Opus 4.5",
+      "elo": 1448,
+      "superclue": null,
+      "bench": null,
+      "priceIn": 5,
+      "priceOut": 25,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
+      "priceCacheHit": 0.5
+    },
+    {
       "id": "grok-4.5",
       "name": "Grok 4.5",
       "elo": 1448,
       "superclue": null,
       "bench": null,
-      "priceIn": 2.0,
-      "priceOut": 6.0,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
+      "priceIn": 2,
+      "priceOut": 6,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
+      "priceCacheHit": 0.3
     },
     {
       "id": "qwen3.6",
       "name": "Qwen3.6",
-      "elo": 1447,
+      "elo": 1446,
       "superclue": null,
       "bench": null,
       "priceIn": null,
@@ -751,11 +727,11 @@
       "elo": 1446,
       "superclue": 71.76,
       "bench": 73.25,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
+      "priceIn": 2,
+      "priceOut": 10,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
+      "priceCacheHit": 0.1
     },
     {
       "id": "glm-5",
@@ -775,35 +751,23 @@
       "elo": 1446,
       "superclue": null,
       "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
+      "priceIn": 0.55,
+      "priceOut": 2.3,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
+      "priceCacheHit": 0.12
     },
     {
       "id": "minimax-m4",
       "name": "MiniMax M4",
-      "elo": 1446,
-      "superclue": null,
-      "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
-    },
-    {
-      "id": "kimi-k2.5",
-      "name": "Kimi K2.5",
       "elo": 1445,
       "superclue": null,
       "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
+      "priceIn": 0.8,
+      "priceOut": 3.1,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
+      "priceCacheHit": 0.05
     },
     {
       "id": "deepseek-v4-pro preview",
@@ -823,15 +787,15 @@
       "elo": 1445,
       "superclue": null,
       "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
+      "priceIn": 1.25,
+      "priceOut": 2.5,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
+      "priceCacheHit": 0.2
     },
     {
-      "id": "gpt-6-astra",
-      "name": "GPT 6 Astra",
+      "id": "kimi-k2.5",
+      "name": "Kimi K2.5",
       "elo": 1444,
       "superclue": null,
       "bench": null,
@@ -842,16 +806,28 @@
       "priceCacheHit": null
     },
     {
+      "id": "gpt-6-astra",
+      "name": "GPT 6 Astra",
+      "elo": 1443,
+      "superclue": null,
+      "bench": null,
+      "priceIn": 10,
+      "priceOut": 50,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
+      "priceCacheHit": 1.0
+    },
+    {
       "id": "step 5 preview",
       "name": "Step 5 preview",
       "elo": 1443,
       "superclue": 41.23,
       "bench": 40.19,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
+      "priceIn": 1.0,
+      "priceOut": 2.7,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
+      "priceCacheHit": 0.1
     },
     {
       "id": "inkling",
@@ -880,19 +856,19 @@
     {
       "id": "gpt-5.1",
       "name": "GPT 5.1",
-      "elo": 1443,
+      "elo": 1442,
       "superclue": null,
       "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
+      "priceIn": 1.25,
+      "priceOut": 10,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
+      "priceCacheHit": 0.125
     },
     {
       "id": "ernie-5.0",
       "name": "ERNIE 5.0",
-      "elo": 1443,
+      "elo": 1442,
       "superclue": null,
       "bench": null,
       "priceIn": null,
@@ -907,16 +883,16 @@
       "elo": 1442,
       "superclue": null,
       "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
+      "priceIn": 2,
+      "priceOut": 10,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
+      "priceCacheHit": 0.2
     },
     {
       "id": "hunyuan-hy3",
       "name": "混元 Hy3",
-      "elo": 1442,
+      "elo": 1441,
       "superclue": null,
       "bench": null,
       "priceIn": 1.0,
@@ -950,18 +926,6 @@
       "priceCacheHit": null
     },
     {
-      "id": "claude-sonnet-4-5",
-      "name": "Claude Sonnet 4.5",
-      "elo": 1439,
-      "superclue": null,
-      "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
-    },
-    {
       "id": "gpt-5.2-chat",
       "name": "GPT 5.2 Chat",
       "elo": 1438,
@@ -971,18 +935,6 @@
       "priceOut": null,
       "priceCurrency": null,
       "priceSource": null,
-      "priceCacheHit": null
-    },
-    {
-      "id": "qwen3.5-397b-a17b",
-      "name": "Qwen3.5 397b A17b",
-      "elo": 1438,
-      "superclue": null,
-      "bench": null,
-      "priceIn": 3.0,
-      "priceOut": 18.0,
-      "priceCurrency": "CNY",
-      "priceSource": "官网",
       "priceCacheHit": null
     },
     {
@@ -1003,11 +955,11 @@
       "elo": 1438,
       "superclue": null,
       "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
+      "priceIn": 1.75,
+      "priceOut": 14,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
+      "priceCacheHit": 0.175
     },
     {
       "id": "qwen3.8-27b",
@@ -1022,20 +974,20 @@
       "priceCacheHit": null
     },
     {
-      "id": "grok-4.1",
-      "name": "Grok 4.1",
+      "id": "qwen3.5-397b-a17b",
+      "name": "Qwen3.5 397b A17b",
       "elo": 1437,
       "superclue": null,
       "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
+      "priceIn": 3.0,
+      "priceOut": 18.0,
+      "priceCurrency": "CNY",
+      "priceSource": "官网",
       "priceCacheHit": null
     },
     {
-      "id": "claude-opus-4-1",
-      "name": "Claude Opus 4.1",
+      "id": "grok-4.1",
+      "name": "Grok 4.1",
       "elo": 1437,
       "superclue": null,
       "bench": null,
@@ -1094,6 +1046,18 @@
       "priceCacheHit": null
     },
     {
+      "id": "claude-sonnet-4-5",
+      "name": "Claude Sonnet 4.5",
+      "elo": 1434,
+      "superclue": null,
+      "bench": null,
+      "priceIn": 3,
+      "priceOut": 15,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
+      "priceCacheHit": 0.3
+    },
+    {
       "id": "deepseek-v4-flash",
       "name": "DeepSeek V4 Flash",
       "elo": 1432,
@@ -1111,11 +1075,11 @@
       "elo": 1431,
       "superclue": null,
       "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
+      "priceIn": 0.2,
+      "priceOut": 1.2,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
+      "priceCacheHit": 0.02
     },
     {
       "id": "grok-4.6",
@@ -1123,11 +1087,11 @@
       "elo": 1430,
       "superclue": null,
       "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
+      "priceIn": 2,
+      "priceOut": 6,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
+      "priceCacheHit": 0.5
     },
     {
       "id": "glm-4.5",
@@ -1147,11 +1111,11 @@
       "elo": 1429,
       "superclue": null,
       "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
+      "priceIn": 0.5,
+      "priceOut": 1.5,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
+      "priceCacheHit": 0.05
     },
     {
       "id": "mistral",
@@ -1180,19 +1144,7 @@
     {
       "id": "chatgpt-4o",
       "name": "ChatGPT 4o",
-      "elo": 1429,
-      "superclue": null,
-      "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
-    },
-    {
-      "id": "chatgpt-4o latest",
-      "name": "ChatGPT 4o latest",
-      "elo": 1429,
+      "elo": 1428,
       "superclue": null,
       "bench": null,
       "priceIn": null,
@@ -1204,31 +1156,19 @@
     {
       "id": "gpt-4o",
       "name": "GPT 4o",
-      "elo": 1429,
+      "elo": 1428,
       "superclue": null,
       "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
+      "priceIn": 2.5,
+      "priceOut": 10,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
+      "priceCacheHit": 1.25
     },
     {
       "id": "gpt-4",
       "name": "GPT 4",
-      "elo": 1429,
-      "superclue": null,
-      "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
-    },
-    {
-      "id": "longcat-flash-chat exp",
-      "name": "LongCat Flash Chat exp",
-      "elo": 1426,
+      "elo": 1428,
       "superclue": null,
       "bench": null,
       "priceIn": null,
@@ -1255,35 +1195,23 @@
       "elo": 1426,
       "superclue": null,
       "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
+      "priceIn": 3,
+      "priceOut": 15,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
       "priceCacheHit": null
     },
     {
-      "id": "grok 3 preview",
-      "name": "Grok 3 preview",
+      "id": "gpt-6.1-terra",
+      "name": "GPT 6.1 Terra",
       "elo": 1426,
       "superclue": null,
       "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
-    },
-    {
-      "id": "minimax-m3",
-      "name": "MiniMax M3",
-      "elo": 1425,
-      "superclue": 41.17,
-      "bench": 39.71,
-      "priceIn": 2.1,
-      "priceOut": 8.4,
-      "priceCurrency": "CNY",
+      "priceIn": 1,
+      "priceOut": 5,
+      "priceCurrency": "USD",
       "priceSource": "官网",
-      "priceCacheHit": 1.26
+      "priceCacheHit": 0.05
     },
     {
       "id": "deepseek-v3.2",
@@ -1322,18 +1250,6 @@
       "priceCacheHit": null
     },
     {
-      "id": "gpt-6.1-terra",
-      "name": "GPT 6.1 Terra",
-      "elo": 1425,
-      "superclue": null,
-      "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
-    },
-    {
       "id": "mistral medium",
       "name": "Mistral medium",
       "elo": 1425,
@@ -1346,8 +1262,20 @@
       "priceCacheHit": null
     },
     {
-      "id": "beam 1.0 501b a23b",
-      "name": "Beam 1.0 501b a23b",
+      "id": "minimax-m3",
+      "name": "MiniMax M3",
+      "elo": 1424,
+      "superclue": 41.17,
+      "bench": 39.71,
+      "priceIn": 2.1,
+      "priceOut": 8.4,
+      "priceCurrency": "CNY",
+      "priceSource": "官网",
+      "priceCacheHit": 1.26
+    },
+    {
+      "id": "mimo-v2-omni",
+      "name": "MiMo V2 Omni",
       "elo": 1423,
       "superclue": null,
       "bench": null,
@@ -1358,9 +1286,9 @@
       "priceCacheHit": null
     },
     {
-      "id": "mimo-v2-omni",
-      "name": "MiMo V2 Omni",
-      "elo": 1423,
+      "id": "beam 1.0 501b a23b",
+      "name": "Beam 1.0 501b a23b",
+      "elo": 1422,
       "superclue": null,
       "bench": null,
       "priceIn": null,
@@ -1387,27 +1315,15 @@
       "elo": 1421,
       "superclue": null,
       "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
+      "priceIn": 1.5,
+      "priceOut": 7.5,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
+      "priceCacheHit": 0.15
     },
     {
       "id": "kimi-k2.5-instant",
       "name": "Kimi K2.5 Instant",
-      "elo": 1420,
-      "superclue": null,
-      "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
-    },
-    {
-      "id": "qwen3-vl-235b-a22b-instruct",
-      "name": "Qwen3 Vl 235b A22b Instruct",
       "elo": 1420,
       "superclue": null,
       "bench": null,
@@ -1442,32 +1358,32 @@
       "priceCacheHit": null
     },
     {
+      "id": "claude-opus-4-1",
+      "name": "Claude Opus 4.1",
+      "elo": 1419,
+      "superclue": null,
+      "bench": null,
+      "priceIn": 15,
+      "priceOut": 75,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
+      "priceCacheHit": 1.5
+    },
+    {
       "id": "gpt-5.5-instant",
       "name": "GPT 5.5 Instant",
       "elo": 1419,
       "superclue": null,
       "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
+      "priceIn": 5,
+      "priceOut": 30,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
+      "priceCacheHit": 0.5
     },
     {
       "id": "deepseek-v3.1-terminus",
       "name": "DeepSeek V3.1 Terminus",
-      "elo": 1419,
-      "superclue": null,
-      "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
-    },
-    {
-      "id": "qwen3-235b-a22b-instruct",
-      "name": "Qwen3 235b A22b Instruct",
       "elo": 1419,
       "superclue": null,
       "bench": null,
@@ -1507,39 +1423,15 @@
       "elo": 1417,
       "superclue": null,
       "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
+      "priceIn": 0.3,
+      "priceOut": 2.5,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
+      "priceCacheHit": 0.03
     },
     {
       "id": "gpt-4.5",
       "name": "GPT 4.5",
-      "elo": 1417,
-      "superclue": null,
-      "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
-    },
-    {
-      "id": "qwen3-next-80b-a3b-instruct",
-      "name": "Qwen3 Next 80b A3b Instruct",
-      "elo": 1417,
-      "superclue": null,
-      "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
-    },
-    {
-      "id": "gpt-4.5 preview",
-      "name": "GPT 4.5 preview",
       "elo": 1417,
       "superclue": null,
       "bench": null,
@@ -1579,11 +1471,11 @@
       "elo": 1416,
       "superclue": null,
       "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
+      "priceIn": 0.25,
+      "priceOut": 1.5,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
+      "priceCacheHit": 0.025
     },
     {
       "id": "grok-4-fast-chat",
@@ -1591,23 +1483,23 @@
       "elo": 1415,
       "superclue": null,
       "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
+      "priceIn": 0.2,
+      "priceOut": 0.5,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
       "priceCacheHit": null
     },
     {
       "id": "mistral-large-4",
       "name": "Mistral Large 4",
-      "elo": 1414,
+      "elo": 1415,
       "superclue": null,
       "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
+      "priceIn": 0.7,
+      "priceOut": 2.1,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
+      "priceCacheHit": 0.07
     },
     {
       "id": "kimi-k2-turbo",
@@ -1660,14 +1552,14 @@
     {
       "id": "gpt-6.2-sol",
       "name": "GPT 6.2 Sol",
-      "elo": 1413,
+      "elo": 1414,
       "superclue": null,
       "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
+      "priceIn": 2,
+      "priceOut": 10,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
+      "priceCacheHit": 0.1
     },
     {
       "id": "gpt-5.4-mini",
@@ -1675,23 +1567,11 @@
       "elo": 1412,
       "superclue": null,
       "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
-    },
-    {
-      "id": "grok-4-1-fast",
-      "name": "Grok 4.1 Fast",
-      "elo": 1412,
-      "superclue": null,
-      "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
+      "priceIn": 0.75,
+      "priceOut": 4.5,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
+      "priceCacheHit": 0.075
     },
     {
       "id": "gemini-2.5-flash-09",
@@ -1711,10 +1591,10 @@
       "elo": 1411,
       "superclue": null,
       "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
+      "priceIn": 0.1,
+      "priceOut": 0.3,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
       "priceCacheHit": null
     },
     {
@@ -1742,16 +1622,28 @@
       "priceCacheHit": null
     },
     {
+      "id": "grok-4-1-fast",
+      "name": "Grok 4.1 Fast",
+      "elo": 1408,
+      "superclue": null,
+      "bench": null,
+      "priceIn": 0.2,
+      "priceOut": 0.5,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
+      "priceCacheHit": null
+    },
+    {
       "id": "nvidia-nemotron-3.5-super-vl-120b-a12b",
       "name": "NVIDIA Nemotron 3.5 Super Vl 120b A12b",
       "elo": 1408,
       "superclue": null,
       "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
+      "priceIn": 0.15,
+      "priceOut": 0.5,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
+      "priceCacheHit": 0.04
     },
     {
       "id": "grok-4",
@@ -1759,10 +1651,10 @@
       "elo": 1407,
       "superclue": null,
       "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
+      "priceIn": 3,
+      "priceOut": 15,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
       "priceCacheHit": null
     },
     {
@@ -1771,22 +1663,10 @@
       "elo": 1407,
       "superclue": null,
       "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
-    },
-    {
-      "id": "gemini 2.5 flash preview",
-      "name": "Gemini 2.5 flash preview",
-      "elo": 1407,
-      "superclue": null,
-      "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
+      "priceIn": 0.2,
+      "priceOut": 0.5,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
       "priceCacheHit": null
     },
     {
@@ -1795,23 +1675,23 @@
       "elo": 1407,
       "superclue": null,
       "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
+      "priceIn": 1.25,
+      "priceOut": 10,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
+      "priceCacheHit": 0.125
     },
     {
-      "id": "gpt-6.2-astra",
-      "name": "GPT 6.2 Astra",
+      "id": "gemini 2.5 flash preview",
+      "name": "Gemini 2.5 flash preview",
       "elo": 1406,
       "superclue": null,
       "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
+      "priceIn": 0.3,
+      "priceOut": 2.5,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
+      "priceCacheHit": 0.03
     },
     {
       "id": "hunyuan-vision-1.5",
@@ -1843,11 +1723,23 @@
       "elo": 1405,
       "superclue": null,
       "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
+      "priceIn": 0.3,
+      "priceOut": 1.2,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
+      "priceCacheHit": 0.06
+    },
+    {
+      "id": "gpt-6.2-astra",
+      "name": "GPT 6.2 Astra",
+      "elo": 1404,
+      "superclue": null,
+      "bench": null,
+      "priceIn": 8,
+      "priceOut": 40,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
+      "priceCacheHit": 0.4
     },
     {
       "id": "gpt-5-chat",
@@ -1862,8 +1754,8 @@
       "priceCacheHit": null
     },
     {
-      "id": "step-3.5-flash",
-      "name": "Step 3.5 Flash",
+      "id": "mistral-5-flash",
+      "name": "Mistral 5 Flash",
       "elo": 1403,
       "superclue": null,
       "bench": null,
@@ -1872,6 +1764,18 @@
       "priceCurrency": null,
       "priceSource": null,
       "priceCacheHit": null
+    },
+    {
+      "id": "step-3.5-flash",
+      "name": "Step 3.5 Flash",
+      "elo": 1402,
+      "superclue": null,
+      "bench": null,
+      "priceIn": 0.1,
+      "priceOut": 0.3,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
+      "priceCacheHit": 0.02
     },
     {
       "id": "inkling 2 small",
@@ -1915,28 +1819,16 @@
       "elo": 1400,
       "superclue": null,
       "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
-    },
-    {
-      "id": "grok-4.7",
-      "name": "Grok 4.7",
-      "elo": 1399,
-      "superclue": 49.66,
-      "bench": 46.63,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
+      "priceIn": 2,
+      "priceOut": 10,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
+      "priceCacheHit": 0.2
     },
     {
       "id": "claude haiku 5.5",
       "name": "Claude haiku 5.5",
-      "elo": 1399,
+      "elo": 1400,
       "superclue": null,
       "bench": null,
       "priceIn": 0.1,
@@ -1946,9 +1838,21 @@
       "priceCacheHit": null
     },
     {
+      "id": "grok-4.7",
+      "name": "Grok 4.7",
+      "elo": 1398,
+      "superclue": 49.66,
+      "bench": 46.63,
+      "priceIn": 2,
+      "priceOut": 6,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
+      "priceCacheHit": 0.5
+    },
+    {
       "id": "qwen3.5-flash",
       "name": "Qwen3.5 Flash",
-      "elo": 1397,
+      "elo": 1398,
       "superclue": null,
       "bench": null,
       "priceIn": 1.2,
@@ -1963,11 +1867,11 @@
       "elo": 1397,
       "superclue": null,
       "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
+      "priceIn": 1.25,
+      "priceOut": 2.5,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
+      "priceCacheHit": 0.2
     },
     {
       "id": "claude-haiku-4-5",
@@ -1975,11 +1879,11 @@
       "elo": 1397,
       "superclue": null,
       "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
+      "priceIn": 1,
+      "priceOut": 5,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
+      "priceCacheHit": 0.1
     },
     {
       "id": "mai-1",
@@ -2008,7 +1912,7 @@
     {
       "id": "qwen3-235b-a22b-no",
       "name": "Qwen3 235b A22b No",
-      "elo": 1393,
+      "elo": 1394,
       "superclue": null,
       "bench": null,
       "priceIn": null,
@@ -2023,28 +1927,16 @@
       "elo": 1392,
       "superclue": null,
       "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
-    },
-    {
-      "id": "minimax-m2.1 preview",
-      "name": "MiniMax M2.1 preview",
-      "elo": 1392,
-      "superclue": null,
-      "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
+      "priceIn": 0.3,
+      "priceOut": 1.2,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
       "priceCacheHit": null
     },
     {
       "id": "muse-glimmer",
       "name": "Muse Glimmer",
-      "elo": 1389,
+      "elo": 1390,
       "superclue": null,
       "bench": null,
       "priceIn": null,
@@ -2059,11 +1951,11 @@
       "elo": 1389,
       "superclue": null,
       "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
+      "priceIn": 0.1,
+      "priceOut": 0.5,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
+      "priceCacheHit": 0.01
     },
     {
       "id": "gpt-5.3-chat",
@@ -2114,18 +2006,6 @@
       "priceCacheHit": 0.24
     },
     {
-      "id": "qwen3-30b-a3b-instruct",
-      "name": "Qwen3 30b A3b Instruct",
-      "elo": 1384,
-      "superclue": null,
-      "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
-    },
-    {
       "id": "qwen3-30b-a3b",
       "name": "Qwen3 30b A3b",
       "elo": 1384,
@@ -2167,11 +2047,11 @@
       "elo": 1379,
       "superclue": null,
       "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
+      "priceIn": 0.1,
+      "priceOut": 0.4,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
+      "priceCacheHit": 0.01
     },
     {
       "id": "hunyuan-turbos",
@@ -2191,11 +2071,11 @@
       "elo": 1377,
       "superclue": null,
       "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
+      "priceIn": 0.3,
+      "priceOut": 0.9,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
+      "priceCacheHit": 0.075
     },
     {
       "id": "claude-opus-4",
@@ -2203,11 +2083,11 @@
       "elo": 1377,
       "superclue": null,
       "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
+      "priceIn": 15,
+      "priceOut": 75,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
+      "priceCacheHit": 1.5
     },
     {
       "id": "hunyuan-turbo",
@@ -2239,11 +2119,11 @@
       "elo": 1374,
       "superclue": null,
       "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
+      "priceIn": 0.25,
+      "priceOut": 2,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
+      "priceCacheHit": 0.025
     },
     {
       "id": "deepseek-r1",
@@ -2263,11 +2143,11 @@
       "elo": 1372,
       "superclue": null,
       "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
+      "priceIn": 0.2,
+      "priceOut": 1.25,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
+      "priceCacheHit": 0.02
     },
     {
       "id": "mistral medium 3",
@@ -2287,10 +2167,10 @@
       "elo": 1370,
       "superclue": null,
       "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
+      "priceIn": 0.3,
+      "priceOut": 0.5,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
       "priceCacheHit": null
     },
     {
@@ -2332,6 +2212,18 @@
     {
       "id": "grok 3 mini beta",
       "name": "Grok 3 mini beta",
+      "elo": 1364,
+      "superclue": null,
+      "bench": null,
+      "priceIn": 0.3,
+      "priceOut": 0.5,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
+      "priceCacheHit": null
+    },
+    {
+      "id": "mistral-5-nano",
+      "name": "Mistral 5 Nano",
       "elo": 1364,
       "superclue": null,
       "bench": null,
@@ -2395,11 +2287,11 @@
       "elo": 1359,
       "superclue": null,
       "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
+      "priceIn": 0.3,
+      "priceOut": 1.2,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
+      "priceCacheHit": 0.03
     },
     {
       "id": "gemma-3-27b-it",
@@ -2438,32 +2330,8 @@
       "priceCacheHit": null
     },
     {
-      "id": "mercury-2",
-      "name": "Mercury 2",
-      "elo": 1355,
-      "superclue": null,
-      "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
-    },
-    {
       "id": "mercury",
       "name": "Mercury",
-      "elo": 1355,
-      "superclue": null,
-      "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
-    },
-    {
-      "id": "gemini-2.0-flash-001",
-      "name": "Gemini 2.0 Flash 001",
       "elo": 1354,
       "superclue": null,
       "bench": null,
@@ -2491,11 +2359,11 @@
       "elo": 1353,
       "superclue": null,
       "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
+      "priceIn": 15,
+      "priceOut": 60,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
+      "priceCacheHit": 7.5
     },
     {
       "id": "o4-mini",
@@ -2551,11 +2419,11 @@
       "elo": 1348,
       "superclue": null,
       "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
+      "priceIn": 0.055,
+      "priceOut": 0.22,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
+      "priceCacheHit": 0.05
     },
     {
       "id": "inkling-2-mini",
@@ -2587,11 +2455,11 @@
       "elo": 1341,
       "superclue": null,
       "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
+      "priceIn": 2,
+      "priceOut": 8,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
+      "priceCacheHit": 0.5
     },
     {
       "id": "gpt-4.1-mini",
@@ -2599,11 +2467,11 @@
       "elo": 1341,
       "superclue": null,
       "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
+      "priceIn": 0.4,
+      "priceOut": 1.6,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
+      "priceCacheHit": 0.1
     },
     {
       "id": "trinity-large",
@@ -2623,10 +2491,10 @@
       "elo": 1340,
       "superclue": null,
       "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
+      "priceIn": 0.3,
+      "priceOut": 1.2,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
       "priceCacheHit": null
     },
     {
@@ -2707,10 +2575,10 @@
       "elo": 1338,
       "superclue": null,
       "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
+      "priceIn": 0.075,
+      "priceOut": 0.2,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
       "priceCacheHit": null
     },
     {
@@ -2815,10 +2683,10 @@
       "elo": 1331,
       "superclue": null,
       "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
+      "priceIn": 2.5,
+      "priceOut": 10,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
       "priceCacheHit": null
     },
     {
@@ -2851,11 +2719,11 @@
       "elo": 1329,
       "superclue": null,
       "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
+      "priceIn": 0.06,
+      "priceOut": 0.2,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
+      "priceCacheHit": 0.04
     },
     {
       "id": "qwq-32b",
@@ -2911,11 +2779,11 @@
       "elo": 1320,
       "superclue": null,
       "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
+      "priceIn": 0.05,
+      "priceOut": 0.4,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
+      "priceCacheHit": 0.005
     },
     {
       "id": "llama-3.1-nemotron-ultra-253b-v1",
@@ -2930,33 +2798,9 @@
       "priceCacheHit": null
     },
     {
-      "id": "gemini-1.5-pro-002",
-      "name": "Gemini 1.5 Pro 002",
-      "elo": 1319,
-      "superclue": null,
-      "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
-    },
-    {
       "id": "granite-4.2-8b",
       "name": "Granite 4.2 8b",
-      "elo": 1319,
-      "superclue": null,
-      "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
-    },
-    {
-      "id": "claude-3-7-sonnet",
-      "name": "Claude 3.7 Sonnet",
-      "elo": 1319,
+      "elo": 1320,
       "superclue": null,
       "bench": null,
       "priceIn": null,
@@ -2981,6 +2825,18 @@
       "id": "o1-mini",
       "name": "O1 Mini",
       "elo": 1317,
+      "superclue": null,
+      "bench": null,
+      "priceIn": null,
+      "priceOut": null,
+      "priceCurrency": null,
+      "priceSource": null,
+      "priceCacheHit": null
+    },
+    {
+      "id": "claude-3-7-sonnet",
+      "name": "Claude 3.7 Sonnet",
+      "elo": 1314,
       "superclue": null,
       "bench": null,
       "priceIn": null,
@@ -3038,18 +2894,6 @@
       "priceCacheHit": null
     },
     {
-      "id": "claude-3-5-sonnet",
-      "name": "Claude 3.5 Sonnet",
-      "elo": 1301,
-      "superclue": null,
-      "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
-    },
-    {
       "id": "olmo-3-32b-think",
       "name": "Olmo 3 32b Think",
       "elo": 1299,
@@ -3074,6 +2918,18 @@
       "priceCacheHit": null
     },
     {
+      "id": "claude-3-5-sonnet",
+      "name": "Claude 3.5 Sonnet",
+      "elo": 1298,
+      "superclue": null,
+      "bench": null,
+      "priceIn": 3,
+      "priceOut": 15,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
+      "priceCacheHit": 0.3
+    },
+    {
       "id": "granite-4.2-3b",
       "name": "Granite 4.2 3b",
       "elo": 1293,
@@ -3088,7 +2944,7 @@
     {
       "id": "athene-v2-chat",
       "name": "Athene V2 Chat",
-      "elo": 1292,
+      "elo": 1291,
       "superclue": null,
       "bench": null,
       "priceIn": null,
@@ -3136,31 +2992,7 @@
     {
       "id": "gpt-oss-20b",
       "name": "GPT Oss 20b",
-      "elo": 1287,
-      "superclue": null,
-      "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
-    },
-    {
-      "id": "molmo-2-8b",
-      "name": "Molmo 2 8b",
-      "elo": 1287,
-      "superclue": null,
-      "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
-    },
-    {
-      "id": "gemini-1.5-flash-002",
-      "name": "Gemini 1.5 Flash 002",
-      "elo": 1287,
+      "elo": 1288,
       "superclue": null,
       "bench": null,
       "priceIn": null,
@@ -3206,8 +3038,8 @@
       "priceCacheHit": null
     },
     {
-      "id": "gpt-4o-mini",
-      "name": "GPT 4o Mini",
+      "id": "molmo-2-8b",
+      "name": "Molmo 2 8b",
       "elo": 1286,
       "superclue": null,
       "bench": null,
@@ -3218,16 +3050,28 @@
       "priceCacheHit": null
     },
     {
+      "id": "gpt-4o-mini",
+      "name": "GPT 4o Mini",
+      "elo": 1286,
+      "superclue": null,
+      "bench": null,
+      "priceIn": 0.15,
+      "priceOut": 0.6,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
+      "priceCacheHit": 0.075
+    },
+    {
       "id": "gpt-4.1-nano",
       "name": "GPT 4.1 Nano",
       "elo": 1285,
       "superclue": null,
       "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
+      "priceIn": 0.1,
+      "priceOut": 0.4,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
+      "priceCacheHit": 0.025
     },
     {
       "id": "llama-3.1-405b-instruct",
@@ -3352,7 +3196,7 @@
     {
       "id": "gemini-1.5-pro-001",
       "name": "Gemini 1.5 Pro 001",
-      "elo": 1274,
+      "elo": 1273,
       "superclue": null,
       "bench": null,
       "priceIn": null,
@@ -3367,10 +3211,10 @@
       "elo": 1272,
       "superclue": null,
       "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
+      "priceIn": 10,
+      "priceOut": 30,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
       "priceCacheHit": null
     },
     {
@@ -3487,11 +3331,11 @@
       "elo": 1262,
       "superclue": null,
       "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
+      "priceIn": 15,
+      "priceOut": 75,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
+      "priceCacheHit": 1.5
     },
     {
       "id": "llama-3.1-70b-instruct",
@@ -3518,9 +3362,9 @@
       "priceCacheHit": null
     },
     {
-      "id": "claude-3-5-haiku",
-      "name": "Claude 3.5 Haiku",
-      "elo": 1257,
+      "id": "llama-3.1-tulu-3-70b",
+      "name": "Llama 3.1 Tulu 3 70b",
+      "elo": 1256,
       "superclue": null,
       "bench": null,
       "priceIn": null,
@@ -3530,9 +3374,9 @@
       "priceCacheHit": null
     },
     {
-      "id": "llama-3.1-tulu-3-70b",
-      "name": "Llama 3.1 Tulu 3 70b",
-      "elo": 1256,
+      "id": "claude-3-5-haiku",
+      "name": "Claude 3.5 Haiku",
+      "elo": 1255,
       "superclue": null,
       "bench": null,
       "priceIn": null,
@@ -3631,10 +3475,10 @@
       "elo": 1236,
       "superclue": null,
       "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
+      "priceIn": 2.5,
+      "priceOut": 10,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
       "priceCacheHit": null
     },
     {
@@ -3715,10 +3559,10 @@
       "elo": 1229,
       "superclue": null,
       "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
+      "priceIn": 2.5,
+      "priceOut": 10,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
       "priceCacheHit": null
     },
     {
@@ -3727,16 +3571,16 @@
       "elo": 1229,
       "superclue": null,
       "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
+      "priceIn": 0.15,
+      "priceOut": 0.6,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
       "priceCacheHit": null
     },
     {
       "id": "amazon nova lite 1.0",
       "name": "Amazon nova lite 1.0",
-      "elo": 1229,
+      "elo": 1228,
       "superclue": null,
       "bench": null,
       "priceIn": null,
@@ -3773,18 +3617,6 @@
       "id": "gemma-2-9b-it",
       "name": "Gemma 2 9b It",
       "elo": 1227,
-      "superclue": null,
-      "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
-    },
-    {
-      "id": "gemini-1.5-flash-8b-001",
-      "name": "Gemini 1.5 Flash 8b 001",
-      "elo": 1226,
       "superclue": null,
       "bench": null,
       "priceIn": null,
@@ -3907,10 +3739,10 @@
       "elo": 1211,
       "superclue": null,
       "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
+      "priceIn": 2.5,
+      "priceOut": 10,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
       "priceCacheHit": null
     },
     {
@@ -3955,10 +3787,10 @@
       "elo": 1197,
       "superclue": null,
       "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
+      "priceIn": 0.15,
+      "priceOut": 0.6,
+      "priceCurrency": "USD",
+      "priceSource": "官网",
       "priceCacheHit": null
     },
     {
@@ -4082,32 +3914,8 @@
       "priceCacheHit": null
     },
     {
-      "id": "reka-flash-21b-online",
-      "name": "Reka Flash 21b Online",
-      "elo": 1170,
-      "superclue": null,
-      "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
-    },
-    {
       "id": "reka-flash-21b",
       "name": "Reka Flash 21b",
-      "elo": 1170,
-      "superclue": null,
-      "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
-    },
-    {
-      "id": "internlm2_5-20b-chat",
-      "name": "Internlm2_5 20b Chat",
       "elo": 1170,
       "superclue": null,
       "bench": null,
@@ -4145,6 +3953,18 @@
       "id": "mixtral-8x22b-instruct-v0.1",
       "name": "Mixtral 8x22b Instruct V0.1",
       "elo": 1162,
+      "superclue": null,
+      "bench": null,
+      "priceIn": null,
+      "priceOut": null,
+      "priceCurrency": null,
+      "priceSource": null,
+      "priceCacheHit": null
+    },
+    {
+      "id": "internlm2_5-20b-chat",
+      "name": "Internlm2_5 20b Chat",
+      "elo": 1158,
       "superclue": null,
       "bench": null,
       "priceIn": null,
@@ -4274,21 +4094,9 @@
       "priceCacheHit": null
     },
     {
-      "id": "starling lm 7b beta",
-      "name": "Starling lm 7b beta",
-      "elo": 1132,
-      "superclue": null,
-      "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
-    },
-    {
       "id": "yi-34b-chat",
       "name": "Yi 34b Chat",
-      "elo": 1129,
+      "elo": 1128,
       "superclue": null,
       "bench": null,
       "priceIn": null,
@@ -4370,18 +4178,6 @@
       "priceCacheHit": null
     },
     {
-      "id": "dbrx instruct preview",
-      "name": "Dbrx instruct preview",
-      "elo": 1119,
-      "superclue": null,
-      "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
-    },
-    {
       "id": "llama-2-70b-chat",
       "name": "Llama 2 70b Chat",
       "elo": 1115,
@@ -4420,18 +4216,6 @@
     {
       "id": "phi-3-small-instruct",
       "name": "Phi 3 Small Instruct",
-      "elo": 1110,
-      "superclue": null,
-      "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
-    },
-    {
-      "id": "phi-3 small 8k instruct",
-      "name": "Phi 3 small 8k instruct",
       "elo": 1110,
       "superclue": null,
       "bench": null,
@@ -4552,7 +4336,7 @@
     {
       "id": "openhermes-2.5-mistral-7b",
       "name": "Openhermes 2.5 Mistral 7b",
-      "elo": 1093,
+      "elo": 1092,
       "superclue": null,
       "bench": null,
       "priceIn": null,
@@ -4670,18 +4454,6 @@
       "priceCacheHit": null
     },
     {
-      "id": "phi-3 mini 4k instruct",
-      "name": "Phi 3 mini 4k instruct",
-      "elo": 1080,
-      "superclue": null,
-      "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
-    },
-    {
       "id": "wizardlm-13b",
       "name": "Wizardlm 13b",
       "elo": 1077,
@@ -4718,21 +4490,9 @@
       "priceCacheHit": null
     },
     {
-      "id": "zephyr 7b beta",
-      "name": "Zephyr 7b beta",
-      "elo": 1069,
-      "superclue": null,
-      "bench": null,
-      "priceIn": null,
-      "priceOut": null,
-      "priceCurrency": null,
-      "priceSource": null,
-      "priceCacheHit": null
-    },
-    {
       "id": "codellama-34b-instruct",
       "name": "Codellama 34b Instruct",
-      "elo": 1066,
+      "elo": 1065,
       "superclue": null,
       "bench": null,
       "priceIn": null,
@@ -4744,7 +4504,7 @@
     {
       "id": "code llama 34b instruct",
       "name": "Code llama 34b instruct",
-      "elo": 1066,
+      "elo": 1065,
       "superclue": null,
       "bench": null,
       "priceIn": null,

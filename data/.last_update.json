@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "sources": {
     "lmarena": {
       "ok": true,
@@ -16,7 +16,7 @@
     "official": {
       "ok": true,
       "count": 151,
-      "date": "2026年12月22日",
+      "date": "2026年12月23日",
       "reports": [
         {
           "source": "deepseek",
