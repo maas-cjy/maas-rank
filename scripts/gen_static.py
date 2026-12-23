@@ -25,6 +25,7 @@ from html.parser import HTMLParser
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import matrix_defs as MX  # noqa: E402
+from seo_util import fit_title, fit_desc, disp_width  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://maasrank.com"
@@ -523,12 +524,13 @@ def inject_jsonld(doc, blocks):
 def set_head(doc, title=None, desc=None):
     """重写 title / description / og / twitter 标题描述。幂等。"""
     if title is not None:
+        title = fit_title(title)
         t = esc(title)
         doc = re.sub(r"<title>.*?</title>", f"<title>{t}</title>", doc, count=1, flags=re.S)
         doc = re.sub(r'(<meta\s+property="og:title"\s+content=")[^"]*(")', lambda m: m.group(1) + t + m.group(2), doc, count=1)
         doc = re.sub(r'(<meta\s+name="twitter:title"\s+content=")[^"]*(")', lambda m: m.group(1) + t + m.group(2), doc, count=1)
     if desc is not None:
-        d = esc(desc)
+        d = esc(fit_desc(desc))
         doc = re.sub(r'(<meta\s+name="description"\s+content=")[^"]*(")', lambda m: m.group(1) + d + m.group(2), doc, count=1)
         doc = re.sub(r'(<meta\s+property="og:description"\s+content=")[^"]*(")', lambda m: m.group(1) + d + m.group(2), doc, count=1)
         doc = re.sub(r'(<meta\s+name="twitter:description"\s+content=")[^"]*(")', lambda m: m.group(1) + d + m.group(2), doc, count=1)
@@ -573,15 +575,15 @@ def prerender_index():
     doc = set_head(
         doc,
         title=f"大模型排行榜与 API 价格对比（{ym_text()}更新）：{total} 个模型能力排名 | MaaS Rank",
-        desc=f"聚合 LMArena Elo 与 SuperCLUE 的大模型排行榜，收录 {total} 个大模型，对比 API 价格、上下文与输出速度；每周更新，覆盖 GPT、Claude、Gemini、DeepSeek、通义、Kimi 等主流 MaaS 模型。",
+        desc=f"聚合 LMArena Elo 与 SuperCLUE 榜单，收录 {total} 个模型，对比 API 价格、上下文与速度；每周更新，覆盖 GPT、Claude、Gemini、DeepSeek、通义、Kimi 等主流模型。",
     )
     cov = price_coverage()
     updated = META.get("updated", "")
     ym = ym_text()
 
     title = f"大模型排行榜与 API 价格对比（{ym}更新）：{total} 个模型能力排名 | MaaS Rank"
-    desc = (f"聚合 LMArena Elo 与 SuperCLUE 的大模型排行榜，收录 {total} 个大模型，"
-            f"对比 API 价格、上下文与输出速度；每周更新，覆盖 GPT、Claude、Gemini、DeepSeek、通义、Kimi 等主流 MaaS 模型。")
+    desc = (f"聚合 LMArena Elo 与 SuperCLUE 榜单，收录 {total} 个模型，"
+            f"对比 API 价格、上下文与速度；每周更新，覆盖 GPT、Claude、Gemini、DeepSeek、通义、Kimi 等主流模型。")
     doc = set_head(doc, title, desc)
 
     # Top 3
@@ -852,8 +854,8 @@ def prerender_pricing():
     ym = ym_text()
     updated = META.get("updated", "")
     title = f"大模型 API 价格表（{ym}）：{len(priced)} 款模型输入/输出/缓存价格对比 | MaaS Rank"
-    desc = (f"大模型 API 价格表：统一规格横向比较 {len(priced)} 款模型的输入单价、输出单价与缓存命中价"
-            f"（统一按人民币折算，单位：元/百万 tokens；同时保留官方原币种报价），标注价格核验日期与来源，{ym}更新。")
+    desc = (f"大模型 API 价格表：对比 {len(priced)} 款模型的输入、输出与缓存命中价，"
+            f"统一折合人民币并保留官方原币种报价，标注核验日期与来源，{ym}更新。")
     doc = set_head(doc, title, desc)
     official = sum(1 for m in priced if m.get("priceSource") == "官网")
     rows = "".join(pricing_row(m) for m in sorted(
@@ -1036,27 +1038,52 @@ def build_model_page(m):
     if p_in_short is not None or p_out_short is not None:
         title = (f"{title_name} API 价格（输入 {p_in_short or '未收录'} / 输出 {p_out_short or '未收录'}）"
                  f"与 Elo 排名 · {provider} | MaaS Rank")
+        if disp_width(title) > 78:
+            title = (f"{title_name} API 价格 {p_in_short or '未收录'}/{p_out_short or '未收录'}"
+                     f" · {provider} | MaaS Rank")
     else:
         title = f"{title_name}（{provider}）Elo 排名、上下文与评测 · API 价格 | MaaS Rank"
+        if disp_width(title) > 78:
+            title = f"{title_name}（{provider}）Elo 排名与评测 | MaaS Rank"
+    title = fit_title(title)
+
+    # meta description：控制在约 160 半角单位内，优先保留 Elo、价格、上下文
+    price_txt = model_price_summary(m)
     desc_bits = [f"{name}（{provider}）"]
     if m.get("elo") is not None:
         desc_bits.append(f"竞技场 Elo {fmt_num(m['elo'])}（全榜第 {ELO_RANK.get(mid, '—')}）")
     if m.get("superclue") is not None:
-        desc_bits.append(f"SuperCLUE 中文能力 {fmt_num(m['superclue'])}")
-    price_txt = model_price_summary(m)
-    if price_txt:
-        desc_bits.append(f"API 价格：{price_txt}（{price_date_text(m)}核验）")
+        desc_bits.append(f"SuperCLUE 中文能力 {fmt_num(m['superclue'])} 分")
+    if m.get("priceIn") is not None or m.get("priceOut") is not None:
+        pbits = []
+        is_cny = m.get("priceCurrency") == "CNY"
+        for lab, fld in (("输入", "priceIn"), ("输出", "priceOut")):
+            v = m.get(fld)
+            if v is None:
+                pbits.append(f"{lab}价未收录")
+            elif v == 0:
+                pbits.append(f"{lab}限时免费")
+            elif is_cny:
+                pbits.append(f"{lab} ¥{float(v):.2f}")
+            else:
+                pbits.append(f"{lab} ¥{float(v) * USD_CNY:.2f}（${float(v):.2f}）")
+        desc_bits.append("API 价格 " + "、".join(pbits) + " /百万 tokens")
     else:
         desc_bits.append("官方 API 价格暂未收录")
     if m.get("context") is not None:
         desc_bits.append(f"上下文窗口 {fmt_ctx(m['context'])}")
     if m.get("speed") is not None:
         desc_bits.append(f"输出速度 {m['speed']} tok/s")
-    desc_bits.append("数据每周自动更新")
+    desc = "；".join(desc_bits) + "。"
+    if m.get("priceIn") is None and m.get("priceOut") is None:
+        desc += "查看 Elo 排名、上下文与同类模型对比。"
+    elif disp_width(desc) < 120:
+        desc += "价格每周核验，数据自动更新。"
+    desc = fit_desc(desc)
+
     model_desc = (m.get("desc") or "").strip()
     if re.match(r"^来自.+的模型，竞技场 Elo", model_desc) or "数据每周自动更新" in model_desc:
         model_desc = ""
-    desc = "；".join(desc_bits) + "。" + model_desc
     # 页面上展示的简介：自动生成的模板句容易带旧分数，换成由结构化字段拼出的口径
     if not model_desc:
         visible_desc = (f"{name} 是 {provider} 的{'开源' if m.get('open') else '闭源'}大模型"

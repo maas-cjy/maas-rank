@@ -17,6 +17,7 @@ import json
 import math
 import os
 import sys
+from seo_util import fit_title, fit_desc, disp_width
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = "https://maasrank.com/"
@@ -421,17 +422,17 @@ def build_page(date, title, summary, tags, body_html, fname, category="模型对
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="{esc(summary)}">
+<meta name="description" content="{esc(fit_desc(summary))}">
 <meta name="keywords" content="模型对比,大模型实测,Qwen,Kimi,DeepSeek,六维评测,{esc(','.join(tags))}">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="{BASE}articles/{fname}">
 <meta name="theme-color" content="#1E1B4B">
 <link rel="icon" type="image/svg+xml" href="../assets/logo.svg">
-<title>{esc(title)} | MaaS Rank 大模型排行榜</title>
+<title>{esc(fit_title(title + " | MaaS Rank 大模型排行榜"))}</title>
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="MaaS Rank">
 <meta property="og:title" content="{esc(title)}">
-<meta property="og:description" content="{esc(summary)}">
+<meta property="og:description" content="{esc(fit_desc(summary))}">
 <meta property="og:image" content="{BASE}assets/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -441,7 +442,7 @@ def build_page(date, title, summary, tags, body_html, fname, category="模型对
 {tag_meta}
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{esc(title)}">
-<meta name="twitter:description" content="{esc(summary)}">
+<meta name="twitter:description" content="{esc(fit_desc(summary))}">
 <meta name="twitter:image" content="{BASE}assets/og-image.png">
 <script type="application/ld+json">
 {{"@context":"https://schema.org","@type":"Article","headline":{json.dumps(title, ensure_ascii=False)},"datePublished":"{date}","dateModified":"{date}","url":"{BASE}articles/{fname}","publisher":{{"@type":"Organization","name":"MaaS Rank"}},"inLanguage":"zh-CN"}}
@@ -515,9 +516,12 @@ def main():
     month = date[:7]
     fname = f"compare-{month}.html"
     names = " vs ".join(LABELS[t] for t in TARGETS)
+    names_cn = "、".join(LABELS[t] for t in TARGETS)
     title = f"{month} 旗舰模型实测：{names} 五维对比"
-    summary = (f"{month} 更新：基于 SuperCLUE {used_period} 口径的子维度评分与 LMArena Elo，对 {names} 做"
-               f"维度雷达、Elo 趋势、价格与性价比的横向对比，给出分场景选型结论，随数据自动更新。")
+    if disp_width(title + " | MaaS Rank 大模型排行榜") > 78:
+        title = f"{month} 旗舰模型对比：{names}"
+    summary = (f"{month} 更新：基于 SuperCLUE 子维度评分与 LMArena Elo，对比 {names_cn} 的维度、"
+               f"Elo 趋势与性价比，给出分场景选型结论。")
     tags = ["模型对比", "维度评测", "大模型选型"]
 
     body_html = "\n".join(build_sections(models, by_id, history, used_period, meta))

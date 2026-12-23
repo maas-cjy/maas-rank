@@ -24,6 +24,7 @@ from datetime import date
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import gen_static as G          # noqa: E402
 import matrix_defs as MX        # noqa: E402
+from seo_util import fit_title, fit_desc  # noqa: E402
 
 ROOT = G.ROOT
 SITE = G.SITE
@@ -129,6 +130,8 @@ def faq_html(faq, open_first=True):
 
 
 def page_shell(*, title, desc, url, body, ld_all, keywords="", og_alt=None, og_type="article"):
+    title = fit_title(title)
+    desc = fit_desc(desc)
     ld_html = "".join(
         '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + "</script>"
         for ld in ld_all if ld)
@@ -804,7 +807,7 @@ def _scene_chinese():
     return {
         "slug": "chinese",
         "title": f"中文能力最强的大模型排行（{G.ym_text()}）：SuperCLUE 智能指数 Top {len(ms)} | MaaS Rank",
-        "desc": f"按 SuperCLUE 智能指数排序的中文能力大模型排行榜，收录 {len(ms)} 款测评模型，附 Elo、API 价格与开源情况对比。",
+        "desc": f"按 SuperCLUE 智能指数排序的中文能力大模型排行榜，收录 {len(ms)} 款测评模型，附 Elo、API 价格与开源情况对比，适合中文场景选型与国产模型评估。",
         "h1": "中文能力最强的大模型排行",
         "chips": [f'<span class="chip">测评模型 <b>{len(ms)} 款</b></span>',
                   f'<span class="chip">第一名 <b>{esc(top["name"])}</b></span>',
@@ -888,7 +891,7 @@ def _scene_long_context():
     return {
         "slug": "long-context",
         "title": f"长上下文大模型排行榜（{G.ym_text()}）：{len(ms)} 款 ≥200K tokens 模型对比 | MaaS Rank",
-        "desc": f"盘点上下文窗口 ≥ 200K tokens 的大模型，共 {len(ms)} 款（含 {len(million)} 款 1M 上下文），附 Elo、API 价格与开源情况。",
+        "desc": f"盘点上下文窗口 ≥ 200K tokens 的大模型，共 {len(ms)} 款（含 {len(million)} 款 1M 上下文），附 Elo、API 价格与开源情况，适合长文档、代码库与多轮对话场景选型。",
         "h1": "长上下文大模型排行（≥200K tokens）",
         "chips": [f'<span class="chip">≥200K 模型 <b>{len(ms)} 款</b></span>',
                   f'<span class="chip">≥1M 模型 <b>{len(million)} 款</b></span>',
@@ -926,7 +929,7 @@ def _scene_open_source():
     return {
         "slug": "open-source",
         "title": f"开源大模型排行榜（{G.ym_text()}）：Elo 最高的 {len(ms)} 款开源模型（共 {len(all_open)} 款） | MaaS Rank",
-        "desc": f"按 LMArena Elo 排序的开源大模型排行榜，展示前 {len(ms)} 款（共收录 {len(all_open)} 款开源模型），附上下文、API 价格与厂商。",
+        "desc": f"按 LMArena Elo 排序的开源大模型排行榜，展示前 {len(ms)} 款（共收录 {len(all_open)} 款开源模型），附上下文、API 价格与厂商，适合私有化部署与二次微调选型。",
         "h1": "开源大模型排行榜",
         "chips": [f'<span class="chip">开源模型 <b>{len(all_open)} 款</b></span>',
                   f'<span class="chip">第一名 <b>{esc(top["name"])}</b></span>',
@@ -967,7 +970,7 @@ def _scene_domestic():
     return {
         "slug": "domestic",
         "title": f"国产大模型排行榜（{G.ym_text()}）：Elo 最高的 {len(ms)} 款国产模型（共 {len(all_cn)} 款） | MaaS Rank",
-        "desc": f"按 LMArena Elo 排序的国产大模型排行榜，展示前 {len(ms)} 款（共收录 {len(all_cn)} 款），附 SuperCLUE 中文能力、API 价格与开源情况。",
+        "desc": f"按 LMArena Elo 排序的国产大模型排行榜，展示前 {len(ms)} 款（共收录 {len(all_cn)} 款），附 SuperCLUE 中文能力、API 价格与开源情况，数据每周自动更新。",
         "h1": "国产大模型排行榜",
         "chips": [f'<span class="chip">国产模型 <b>{len(all_cn)} 款</b></span>',
                   f'<span class="chip">第一名 <b>{esc(top["name"])}</b></span>',

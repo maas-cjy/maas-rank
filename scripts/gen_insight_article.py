@@ -24,6 +24,7 @@ import os
 import re
 import sys
 from datetime import date
+from seo_util import fit_title, fit_desc
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CONTENT_DIR = os.path.join(ROOT, "content", "insight")
@@ -179,17 +180,17 @@ def build_page(meta, body_html, fname):
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="{esc(summary)}">
+<meta name="description" content="{esc(fit_desc(summary))}">
 <meta name="keywords" content="{esc(keywords)}">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="{BASE}articles/{fname}">
 <meta name="theme-color" content="#1E1B4B">
 <link rel="icon" type="image/svg+xml" href="../assets/logo.svg">
-<title>{esc(title)} | MaaS Rank 大模型排行榜</title>
+<title>{esc(fit_title(title + " | MaaS Rank 大模型排行榜"))}</title>
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="MaaS Rank">
 <meta property="og:title" content="{esc(title)}">
-<meta property="og:description" content="{esc(summary)}">
+<meta property="og:description" content="{esc(fit_desc(summary))}">
 <meta property="og:image" content="{BASE}assets/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -199,7 +200,7 @@ def build_page(meta, body_html, fname):
 {tag_meta}
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{esc(title)}">
-<meta name="twitter:description" content="{esc(summary)}">
+<meta name="twitter:description" content="{esc(fit_desc(summary))}">
 <meta name="twitter:image" content="{BASE}assets/og-image.png">
 <script type="application/ld+json">
 {{"@context":"https://schema.org","@type":"Article","headline":{json.dumps(title, ensure_ascii=False)},"datePublished":"{date_s}","dateModified":"{date_s}","url":"{BASE}articles/{fname}","publisher":{{"@type":"Organization","name":"MaaS Rank"}},"inLanguage":"zh-CN"}}

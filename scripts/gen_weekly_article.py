@@ -16,6 +16,7 @@ import json
 import os
 import sys
 from datetime import datetime
+from seo_util import fit_title, fit_desc
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = "https://maasrank.com/"
@@ -390,17 +391,17 @@ def build_page(date, issue, title, summary, tags, body_html):
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="{esc(summary)}">
+<meta name="description" content="{esc(fit_desc(summary))}">
 <meta name="keywords" content="大模型排行榜,榜单解读,大模型评测,模型选型,{esc(','.join(tags))}">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="{BASE}articles/weekly-{date}.html">
 <meta name="theme-color" content="#1E1B4B">
 <link rel="icon" type="image/svg+xml" href="../assets/logo.svg">
-<title>{esc(title)} | MaaS Rank 大模型排行榜</title>
+<title>{esc(fit_title(title + " | MaaS Rank 大模型排行榜"))}</title>
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="MaaS Rank">
 <meta property="og:title" content="{esc(title)}">
-<meta property="og:description" content="{esc(summary)}">
+<meta property="og:description" content="{esc(fit_desc(summary))}">
 <meta property="og:image" content="{BASE}assets/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -410,7 +411,7 @@ def build_page(date, issue, title, summary, tags, body_html):
 {tag_meta}
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{esc(title)}">
-<meta name="twitter:description" content="{esc(summary)}">
+<meta name="twitter:description" content="{esc(fit_desc(summary))}">
 <meta name="twitter:image" content="{BASE}assets/og-image.png">
 <script type="application/ld+json">
 {{"@context":"https://schema.org","@type":"BlogPosting","headline":{json.dumps(title, ensure_ascii=False)},"datePublished":"{date}","url":"{BASE}articles/weekly-{date}.html","publisher":{{"@type":"Organization","name":"MaaS Rank"}},"inLanguage":"zh-CN"}}

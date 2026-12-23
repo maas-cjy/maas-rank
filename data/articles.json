@@ -4,7 +4,7 @@
     "title": "2026-12 旗舰模型实测：Kimi K3.1 Pro vs Gemini 4 Argon vs DeepSeek V4.1 Flash 五维对比",
     "date": "2026-12-23",
     "issue": null,
-    "summary": "2026-12 更新：基于 SuperCLUE 2026年11月 口径的子维度评分与 LMArena Elo，对 Kimi K3.1 Pro vs Gemini 4 Argon vs DeepSeek V4.1 Flash 做维度雷达、Elo 趋势、价格与性价比的横向对比，给出分场景选型结论，随数据自动更新。",
+    "summary": "2026-12 更新：基于 SuperCLUE 子维度评分与 LMArena Elo，对比 Kimi K3.1 Pro、Gemini 4 Argon、DeepSeek V4.1 Flash 的维度、Elo 趋势与性价比，给出分场景选型结论。",
     "tags": [
       "模型对比",
       "维度评测",
@@ -309,7 +309,7 @@
     "title": "2026-11 旗舰模型实测：Kimi K3.1 Pro vs Gemini 4 Argon vs DeepSeek V4.1 Flash 五维对比",
     "date": "2026-11-30",
     "issue": null,
-    "summary": "2026-11 更新：基于 SuperCLUE 2026年11月 口径的子维度评分与 LMArena Elo，对 Kimi K3.1 Pro vs Gemini 4 Argon vs DeepSeek V4.1 Flash 做维度雷达、Elo 趋势、价格与性价比的横向对比，给出分场景选型结论，随数据自动更新。",
+    "summary": "2026-11 更新：基于 SuperCLUE 子维度评分与 LMArena Elo，对比 Kimi K3.1 Pro、Gemini 4 Argon、DeepSeek V4.1 Flash 的维度、Elo 趋势与性价比，给出分场景选型结论。",
     "tags": [
       "模型对比",
       "维度评测",
@@ -575,7 +575,7 @@
     "title": "2026-10 国产旗舰实测：Qwen3.8-Max vs Kimi K3 vs DeepSeek V4 Pro 六维对比",
     "date": "2026-10-26",
     "issue": null,
-    "summary": "2026-10 更新：基于 SuperCLUE 六维评分与 LMArena Elo，对 Qwen3.8-Max vs Kimi K3 vs DeepSeek V4 Pro 三个开源旗舰模型做六维雷达、Elo 趋势、价格与性价比的横向实测，给出分场景选型结论，随数据每周自动更新。",
+    "summary": "2026-10 更新：基于 SuperCLUE 六维评分与 LMArena Elo，对比 Qwen3.8-Max、Kimi K3、DeepSeek V4 Pro 三个开源旗舰的维度、Elo 趋势与性价比，给出分场景选型结论。",
     "tags": [
       "模型对比",
       "六维评测",
@@ -683,7 +683,7 @@
     "title": "2026-09 国产旗舰实测：Qwen3.8-Max vs Kimi K3 vs DeepSeek V4 Pro 六维对比",
     "date": "2026-09-14",
     "issue": null,
-    "summary": "2026-09 更新：基于 SuperCLUE 六维评分与 LMArena Elo，对 Qwen3.8-Max vs Kimi K3 vs DeepSeek V4 Pro 三个开源旗舰模型做六维雷达、Elo 趋势、价格与性价比的横向实测，给出分场景选型结论，随数据每周自动更新。",
+    "summary": "2026-09 更新：基于 SuperCLUE 六维评分与 LMArena Elo，对比 Qwen3.8-Max、Kimi K3、DeepSeek V4 Pro 三个开源旗舰的维度、Elo 趋势与性价比，给出分场景选型结论。",
     "tags": [
       "模型对比",
       "六维评测",
