@@ -633,7 +633,7 @@ def build_compare_page(pair, all_pairs, prov_map):
         pr = prov_map.get(pn)
         if pr:
             prov_links.append((f"{pn} 全部模型（{len(pr['models'])} 款）", f"../providers/{pr['slug']}.html"))
-    scene_links = [(s["short"], f"../best/{s['slug']}.html") for s in MX.SCENES[:6]]
+    scene_links = [(s["short"], f"../best/{s['slug']}.html") for s in MX.SCENES][:8]
 
     ld_web = {
         "@context": "https://schema.org", "@type": "WebPage",
@@ -903,6 +903,296 @@ def _scene_long_context():
     }
 
 
+VALUE_MIN_ELO = 1400  # 性价比榜的能力门槛：低于此分数的模型价格再低也不进入榜单，避免「极低价低能」霸榜
+
+
+def _scene_value():
+    """性价比榜：每 1 元输出价对应的 Elo（Elo ÷ 折合输出价，单位：分/元）。"""
+    def out_cny(m):
+        return G.price_to_cny(m, "priceOut")
+
+    def ratio(m):
+        c = out_cny(m)
+        if not c or c <= 0 or not m.get("elo"):
+            return None
+        return m["elo"] / c
+
+    ms = [m for m in G.MODELS
+          if m.get("priceOut") is not None and (m.get("elo") or 0) >= VALUE_MIN_ELO and ratio(m) is not None]
+    ms.sort(key=lambda m: (-ratio(m), -MX.elo_of(m), m["id"]))
+    rows = []
+    for i, m in enumerate(ms):
+        r = ratio(m)
+        rows.append([
+            f'<td class="num">{i + 1}</td>', model_cell(m),
+            f'<td class="num">{fmt_num(m.get("elo"))}</td>',
+            f'<td class="num">{p_disp(m, "priceOut")}</td>',
+            f'<td class="num">{r:.0f}</td>',
+            f'<td class="num">{fmt_num(m.get("superclue")) if m.get("superclue") is not None else "—"}</td>',
+            f'<td>{G.badge_open(m)}</td>',
+        ])
+    cols = [("#", True), ("模型", False), ("Elo", True), ("输出价/M（折合¥）", True),
+            ("每元 Elo（分/元）", True), ("SuperCLUE", True), ("开源", False)]
+    top = ms[0]
+    # 高能力段（Elo ≥ 1470）里的性价比第一
+    hi_val = next((m for m in ms if (m.get("elo") or 0) >= 1470), None)
+    faq = [
+        ("性价比最高的大模型是哪个？",
+         f"按「Elo ÷ 折合输出价」计算，每花 1 元（每百万输出 tokens）能换到的能力分最高的是 {top['name']}"
+         f"（Elo {fmt_num(top.get('elo'))}，输出价 {price_text(top, 'priceOut')}，约 {ratio(top):.0f} 分/元）。"
+         + (f"如果把门槛提到 Elo ≥ 1470，性价比最高的是 {hi_val['name']}（约 {ratio(hi_val):.0f} 分/元）。" if hi_val else "")),
+        ("这个性价比是怎么算的？",
+         f"口径为 Elo ÷ 输出价（输出价按 $1≈¥{G.USD_CNY:g} 折算为每百万 tokens 的人民币价格）。"
+         "选输出价而不是输入价，是因为输出 token 单价通常是输入价的 3–5 倍，对账单影响更大；"
+         "同时只统计 Elo ≥ 1400 的模型，避免极低价但能力不足的模型靠分母小而霸榜。"),
+        ("性价比高就一定划算吗？",
+         "不一定。Elo 只反映对话偏好的综合分，不区分具体场景（编程、数学、长文本），也不计入上下文长度、输出速度、限流与稳定性。"
+         "建议先用本榜筛出候选，再对照 <a href=\"../rank.html\">完整排行榜</a> 与 <a href=\"../pricing.html\">价格表</a>，并用真实业务数据做小规模实测。"),
+    ]
+    return {
+        "slug": "value",
+        "keywords": "大模型性价比,大模型性价比排行,最划算的大模型API,大模型API价格,Elo",
+        "title": f"大模型性价比排行榜（{G.ym_text()}）：{len(ms)} 款模型每元能力对比 | MaaS Rank",
+        "desc": f"按「Elo ÷ 折合输出价」衡量每花 1 元能买到的模型能力，筛选 Elo ≥ {VALUE_MIN_ELO} 的 {len(ms)} 款有公开定价的模型，"
+                f"附输出价、SuperCLUE 与开源情况，帮助成本敏感场景做初筛。",
+        "h1": "大模型性价比排行榜（每元能力）",
+        "chips": [f'<span class="chip">上榜模型 <b>{len(ms)} 款</b></span>',
+                  f'<span class="chip">能力门槛 <b>Elo ≥ {VALUE_MIN_ELO}</b></span>',
+                  f'<span class="chip">性价比第一 <b>{esc(top["name"])}</b></span>'],
+        "intro": f"用「Elo ÷ 输出价（折合人民币）」衡量每 1 元能买到的能力：数值越高，同样的钱买到的综合能力越强。"
+                 f"榜单只纳入 Elo ≥ {VALUE_MIN_ELO} 且有公开输出价（> 0）的 {len(ms)} 款模型；输出价统一按每百万 tokens 折算为人民币，括号内保留官方原币种报价。",
+        "columns": cols, "rows": rows, "faq": faq,
+        "picks": [f"性价比第一：{top['name']}（Elo {fmt_num(top.get('elo'))}，输出 {price_text(top, 'priceOut')}，约 {ratio(top):.0f} 分/元）",
+                  (f"高能力段（Elo ≥ 1470）性价比第一：{hi_val['name']}（约 {ratio(hi_val):.0f} 分/元）" if hi_val else "")],
+    }
+
+
+def _precise_num(x):
+    """自适应小数位：缓存价常见 $0.0028 级别，固定两位会变成 $0.00。"""
+    if x < 0.01:
+        t = f"{x:.4f}"
+    elif x < 0.1:
+        t = f"{x:.3f}"
+    else:
+        t = f"{x:.2f}"
+    return t.rstrip("0").rstrip(".") if "." in t else t
+
+
+def _cache_p_disp(m, field):
+    """缓存价列专用价格展示（口径与 p_disp 一致，仅提高小数精度）。"""
+    v = m.get(field)
+    if v is None:
+        return '<span class="price-missing" title="未收录官方定价：可能未公开报价或需按量询价，不代表免费">未收录</span>'
+    if v == 0:
+        return '<span class="price-free">限时免费</span>'
+    if m.get("priceCurrency") == "CNY":
+        return f"¥{_precise_num(float(v))}"
+    cny = float(v) * G.USD_CNY
+    return f'¥{_precise_num(cny)}<span class="price-orig"> (${_precise_num(float(v))})</span>'
+
+
+def _cache_price_text(m, field, with_unit=True):
+    """缓存价自然语言（用于 picks / FAQ）。"""
+    v = m.get(field)
+    unit = "/百万 tokens" if with_unit else ""
+    if v is None:
+        return "未收录"
+    if v == 0:
+        return "限时免费"
+    if m.get("priceCurrency") == "CNY":
+        return f"¥{_precise_num(float(v))}{unit}"
+    return f"¥{_precise_num(float(v) * G.USD_CNY)}（${_precise_num(float(v))}）{unit}"
+
+
+def _scene_cache_price():
+    """缓存命中价格榜：Prompt Caching 命中时的输入单价与折扣。"""
+    def hit_cny(m):
+        return G.price_to_cny(m, "priceCacheHit")
+
+    def disc(m):
+        cin, hit = G.price_to_cny(m, "priceIn"), hit_cny(m)
+        if not cin or cin <= 0 or hit is None:
+            return None
+        return hit / cin
+
+    ms = [m for m in G.MODELS if m.get("priceCacheHit") is not None and m.get("priceIn") is not None]
+    ms.sort(key=lambda m: (hit_cny(m) if hit_cny(m) is not None else 1e18, -MX.elo_of(m), m["id"]))
+    rows = []
+    for i, m in enumerate(ms):
+        d = disc(m)
+        if d is None:
+            d_txt = "—"
+        elif d == 0:
+            d_txt = "免费"
+        else:
+            d_txt = f"{d * 100:.1f}%"
+        rows.append([
+            f'<td class="num">{i + 1}</td>', model_cell(m),
+            f'<td class="num">{_cache_p_disp(m, "priceIn")}</td>',
+            f'<td class="num">{_cache_p_disp(m, "priceCacheHit")}</td>',
+            f'<td class="num">{d_txt}</td>',
+            f'<td class="num">{_cache_p_disp(m, "priceOut")}</td>',
+            f'<td class="num">{fmt_num(m.get("elo"))}</td>',
+        ])
+    cols = [("#", True), ("模型", False), ("输入价/M（折合¥）", True), ("缓存命中价/M（折合¥）", True),
+            ("缓存价/输入价", True), ("输出价/M（折合¥）", True), ("Elo", True)]
+    top = ms[0]
+    paid = [m for m in ms if disc(m) and disc(m) > 0]
+    best_disc = min(paid, key=lambda m: (disc(m), m["id"])) if paid else None
+    faq = [
+        ("什么是缓存命中价（Prompt Caching）？",
+         "把重复的上下文（系统提示词、长文档、代码库、多轮对话历史）缓存起来，后续请求命中缓存时，这部分输入按「缓存命中价」计费，"
+         "通常远低于正常输入价。不同厂商叫法不同：OpenAI 叫 Prompt Caching，Anthropic 叫 Prompt Cache，Gemini 叫 Context Caching，"
+         "DeepSeek 用自动硬盘缓存；具体规则（是否自动、有效期、是否收写入费）以各厂商官方文档为准。"),
+        ("哪些大模型支持缓存计费？",
+         f"本站收录的 {len(G.MODELS)} 款模型中，有 {len(ms)} 款可核验到公开的缓存命中价，本页按折合人民币的缓存命中价从低到高排列；"
+         "其余模型未公开缓存价或未收录，不代表不支持，请以官网为准。"),
+        ("缓存命中能省多少钱？",
+         (f"按本站收录的数据，缓存折扣最低的是 {best_disc['name']}：缓存命中价 {_cache_price_text(best_disc, 'priceCacheHit')}，"
+          f"仅为正常输入价 {_cache_price_text(best_disc, 'priceIn')} 的 {disc(best_disc) * 100:.1f}%，相当于这部分输入省下 {(1 - disc(best_disc)) * 100:.0f}%。"
+          if best_disc else "")
+         + " 上下文越长、重复前缀越多，节省越明显；可以用 <a href=\"../cost.html\">成本计算器</a> 按自己的缓存命中率估算月账单。"),
+        ("用缓存要注意什么？",
+         "① 只有前缀完全一致的内容才可能命中，请求头、系统提示词的细微改动都会导致失效；② 缓存有有效期（常见数分钟到数小时），过期需重新写入；"
+         "③ 部分厂商对写入缓存额外收费，需要结合命中率与写入频率综合计算；④ 缓存命中价通常只作用于输入侧，输出价不变。"),
+    ]
+    return {
+        "slug": "cache-price",
+        "keywords": "大模型缓存命中价格,Prompt Caching,上下文缓存价格,缓存命中折扣,大模型API价格",
+        "title": f"大模型缓存命中价格对比（{G.ym_text()}）：{len(ms)} 款 Prompt Caching 价格 | MaaS Rank",
+        "desc": f"对比 {len(ms)} 款大模型 API 的缓存命中价（Prompt Caching）：按折合人民币缓存价从低到高排列，附输入价、缓存折扣、"
+                f"输出价与 Elo，适合长上下文、固定系统提示词与多轮对话等可复用前缀场景降本。",
+        "h1": "大模型缓存命中价格对比（Prompt Caching）",
+        "chips": [f'<span class="chip">有缓存价 <b>{len(ms)} 款</b></span>',
+                  f'<span class="chip">最低缓存价 <b>{_cache_price_text(top, "priceCacheHit", False)}</b></span>',
+                  (f'<span class="chip">最低折扣 <b>{disc(best_disc) * 100:.1f}%</b></span>' if best_disc else "")],
+        "intro": f"按每百万 tokens 的缓存命中价（折合人民币，$1≈¥{G.USD_CNY:g}）从低到高排序，收录 {len(ms)} 款可核验到公开缓存价的模型；"
+                 f"表格同时给出正常输入价、缓存价/输入价的折扣比例、输出价与 Elo，方便评估长上下文、RAG 与 Agent 多轮调用场景的降本空间。",
+        "columns": cols, "rows": rows, "faq": faq,
+        "picks": [f"缓存价最低：{top['name']}（缓存 {_cache_price_text(top, 'priceCacheHit')}，输入 {_cache_price_text(top, 'priceIn')}）",
+                  (f"折扣最低：{best_disc['name']}（缓存价仅为输入价的 {disc(best_disc) * 100:.1f}%）" if best_disc else "")],
+    }
+
+
+# SuperCLUE 细分维度：key -> (显示名, 说明, 榜单标题)
+DIM_DEFS = [
+    ("math", "数学推理", "解题、证明与逻辑推导能力"),
+    ("hallu", "幻觉控制", "减少事实性错误与胡编的能力"),
+    ("ifollow", "精确指令遵循", "按格式与约束稳定执行的能力"),
+    ("longctx", "长文本理解", "长上下文下的信息抽取与归纳"),
+    ("coding", "智能体编程", "代码生成与 Agent 编程（完整榜见编程能力榜）"),
+]
+
+
+def _scene_dimensions():
+    """细分能力榜：SuperCLUE 五个子维度分别取 Top 10。"""
+    ms = [m for m in G.MODELS if m.get("dims")]
+    sections, picks = [], []
+    for key, label, note in DIM_DEFS:
+        ranked = sorted([m for m in ms if (m.get("dims") or {}).get(key) is not None],
+                        key=lambda m: (-m["dims"][key], -MX.elo_of(m), m["id"]))
+        top10 = ranked[:10]
+        rows = []
+        for i, m in enumerate(top10):
+            d = m.get("dims") or {}
+            rows.append([
+                f'<td class="num">{i + 1}</td>', model_cell(m),
+                f'<td class="num">{float(d[key]):.2f}</td>',
+                f'<td class="num">{fmt_num(m.get("superclue")) if m.get("superclue") is not None else "—"}</td>',
+                f'<td class="num">{fmt_num(m.get("elo"))}</td>',
+                f'<td class="num">{p_disp(m, "priceOut")}</td>',
+            ])
+        cols = [("#", True), ("模型", False), (label, True), ("SuperCLUE 总分", True),
+                ("Elo", True), ("输出价/M（折合¥）", True)]
+        hint = (f"<p class=\"sub\">按 SuperCLUE「{label}」子项得分从高到低排列，取前 {len(top10)} 款（共 {len(ranked)} 款有该维度评分）；"
+                f"{note}。</p>")
+        if key == "coding":
+            hint += "<p class=\"sub\">编程子项完整榜单（含指令遵循与输出价）见 <a href=\"coding.html\">编程能力最强的大模型排行</a>。</p>"
+        sections.append({"h2": f"{label} Top {len(top10)}", "columns": cols, "rows": rows, "hint": hint})
+        if top10:
+            picks.append(f"{label}第一：{top10[0]['name']}（{float(top10[0]['dims'][key]):.2f} 分）")
+    first_top = max(ms, key=lambda m: m.get("superclue") or 0) if ms else None
+    faq = [
+        ("这些细分能力分数来自哪里？",
+         f"来自 SuperCLUE 中文大模型综合测评的子维度评分（满分 100），本期公布子项评分的模型共 {len(ms)} 款；"
+         "每个维度只在该维度有评分的模型内排名，未收录不等于能力为零。"),
+        ("数学推理最强的大模型是哪个？",
+         next((p.replace("第一：", "是 ") + "（SuperCLUE 数学推理子项）。" for p in picks if p.startswith("数学推理第一")), "本期暂无数学推理评分。")),
+        ("为什么只有十几款模型有细分评分？",
+         f"SuperCLUE 每期只公布部分模型的六维子项得分，本期覆盖 {len(ms)} 款；其中文综合分（SuperCLUE 智能指数）可参考"
+         " <a href=\"chinese.html\">中文能力榜</a>，海外模型多为参考值。"),
+        ("细分能力分和 Elo 冲突时信哪个？",
+         "两者口径不同：Elo 来自 LMArena 全球用户盲测偏好，偏综合对话体验；SuperCLUE 子维度是标准化中文测评，偏特定任务能力。"
+         "选型时建议「先按场景维度筛候选，再用 Elo 与 <a href=\"../rank.html\">完整排行榜</a> 确认整体体验」。"),
+    ]
+    return {
+        "slug": "dimensions",
+        "keywords": "大模型细分能力榜,数学推理排行,幻觉控制排行,指令遵循排行,长文本能力,SuperCLUE",
+        "title": f"大模型细分能力榜（{G.ym_text()}）：数学/幻觉/指令遵循 Top {len(ms)} | MaaS Rank",
+        "desc": f"按 SuperCLUE 五个子维度分别排名：数学推理、幻觉控制、精确指令遵循、长文本理解、智能体编程，汇总 {len(ms)} 款有细分评分的模型，"
+                f"附 Elo、输出价与中文综合分，覆盖各能力维度的选型需求。",
+        "h1": "大模型细分能力排行榜（数学 / 幻觉控制 / 指令遵循 / 长文本 / 编程）",
+        "chips": [f'<span class="chip">有细分评分 <b>{len(ms)} 款</b></span>',
+                  f'<span class="chip">维度 <b>{len(DIM_DEFS)} 个</b></span>',
+                  f'<span class="chip">中文综合第一 <b>{esc(first_top["name"]) if first_top else "—"}</b></span>'],
+        "intro": f"按 SuperCLUE 的五个子维度分别排名：数学推理、幻觉控制、精确指令遵循、长文本理解、智能体编程。"
+                 f"本期有细分评分的模型共 {len(ms)} 款，每个维度各自取 Top 10，并附 SuperCLUE 总分、Elo 与输出价，方便按具体能力需求定位模型。",
+        "sections": sections, "faq": faq, "rows_count": len(ms),
+        "picks": picks,
+    }
+
+
+def _scene_fastest():
+    """输出速度榜：按公开标注的输出速度（tokens/s）排序。"""
+    ms = sorted([m for m in G.MODELS if m.get("speed")],
+                key=lambda m: (-m["speed"], -MX.elo_of(m), m["id"]))
+    rows = []
+    for i, m in enumerate(ms):
+        rows.append([
+            f'<td class="num">{i + 1}</td>', model_cell(m),
+            f'<td class="num">{fmt_num(m.get("speed"))}</td>',
+            f'<td class="num">{fmt_ctx(m.get("context"))}</td>',
+            f'<td class="num">{fmt_num(m.get("elo"))}</td>',
+            f'<td class="num">{p_disp(m, "priceOut")}</td>',
+            f'<td>{esc(m.get("release") or "—")}</td>',
+        ])
+    cols = [("#", True), ("模型", False), ("输出速度（tokens/s）", True), ("上下文", True),
+            ("Elo", True), ("输出价/M（折合¥）", True), ("发布", False)]
+    top = ms[0]
+    fast_hi = next((m for m in ms if (m.get("elo") or 0) >= 1470), None)
+    faq = [
+        ("输出速度最快的大模型是哪个？",
+         f"按厂商公开标注的输出速度，本期最快的是 {top['name']}（{fmt_num(top.get('speed'))} tokens/s，"
+         f"Elo {fmt_num(top.get('elo'))}，输出价 {price_text(top, 'priceOut')}）。"
+         + (f"在 Elo ≥ 1470 的模型里，速度最快的是 {fast_hi['name']}（{fmt_num(fast_hi.get('speed'))} tokens/s）。" if fast_hi else "")),
+        ("tokens/s 是什么意思？",
+         "tokens/s 指流式输出时每秒生成的 token 数，决定用户体感上的「打字速度」。中文场景下 1 个汉字约 1–2 个 token，"
+         "不同厂商的 tokenizer 不同，数值仅供横向参考。"),
+        ("为什么榜上只有几十款模型？",
+         f"输出速度来自厂商公开资料或实测标注，本站共收录 {len(G.MODELS)} 款模型，其中完成速度核验的为 {len(ms)} 款；"
+         "其余模型未收录速度数据，不代表速度慢。"),
+        ("速度越快越好吗？",
+         "不一定。实际生成速度受输入长度、输出长度、并发负载、量化方式与推理集群影响，厂商标注值通常是理想条件。"
+         "实时客服、流式生成类场景对速度敏感，可结合 <a href=\"value.html\">性价比榜</a> 与 <a href=\"../rank.html\">完整排行榜</a> 综合判断。"),
+    ]
+    return {
+        "slug": "fastest",
+        "keywords": "大模型输出速度,生成速度排行,tokens/s,大模型速度对比,大模型API价格",
+        "title": f"大模型输出速度排行（{G.ym_text()}）：{len(ms)} 款模型 tokens/s 对比 | MaaS Rank",
+        "desc": f"按公开标注的输出速度（tokens/s）从高到低排列，收录 {len(ms)} 款已核验速度的模型，附上下文窗口、Elo 与输出价，"
+                f"适合实时对话、流式生成与高并发场景选型。",
+        "h1": "大模型输出速度排行（tokens/s）",
+        "chips": [f'<span class="chip">有速度数据 <b>{len(ms)} 款</b></span>',
+                  f'<span class="chip">最快 <b>{esc(top["name"])} · {fmt_num(top.get("speed"))} tokens/s</b></span>',
+                  f'<span class="chip">数据快照 <b>{esc(G.META.get("updated", ""))}</b></span>'],
+        "intro": f"按公开标注的输出速度（tokens/s）从高到低排序，收录 {len(ms)} 款已核验速度的模型，同时给出上下文窗口、Elo 与输出价，"
+                 f"便于实时对话、流式输出与高并发推理场景选型。",
+        "columns": cols, "rows": rows, "faq": faq,
+        "picks": [f"速度第一：{top['name']}（{fmt_num(top.get('speed'))} tokens/s，Elo {fmt_num(top.get('elo'))}）",
+                  (f"高能力段（Elo ≥ 1470）最快：{fast_hi['name']}（{fmt_num(fast_hi.get('speed'))} tokens/s）" if fast_hi else "")],
+    }
+
+
 def _scene_open_source():
     all_open = sorted([m for m in G.MODELS if m.get("open")], key=lambda m: (-MX.elo_of(m), m["id"]))
     ms = all_open[:40]
@@ -988,6 +1278,10 @@ SCENE_FUNCS = {
     "long-context": _scene_long_context,
     "open-source": _scene_open_source,
     "domestic": _scene_domestic,
+    "value": _scene_value,
+    "cache-price": _scene_cache_price,
+    "dimensions": _scene_dimensions,
+    "fastest": _scene_fastest,
 }
 
 
@@ -995,8 +1289,19 @@ def build_scene_page(scene, all_providers, all_pairs):
     slug = scene["slug"]
     url = f"{SITE}/best/{slug}.html"
     meta = next(s for s in MX.SCENES if s["slug"] == slug)
-    rows = scene["rows"]
-    table = table_html(scene["columns"], rows)
+    rows = scene.get("rows") or []
+    if scene.get("sections"):
+        # 多表版式（如细分能力榜：每个维度一张 Top 表）
+        table = "".join(
+            f'<h3 class="scene-subhead">{esc(sec["h2"])}</h3>'
+            + (sec.get("hint") or "")
+            + table_html(sec["columns"], sec["rows"])
+            for sec in scene["sections"])
+        n = scene.get("rows_count") or len(rows)
+        table_caption = f'{esc(scene["h1"])}（共 {n} 款，{len(scene["sections"])} 个维度）' if n else f'{esc(scene["h1"])}'
+    else:
+        table = table_html(scene["columns"], rows)
+        table_caption = f'{esc(scene["h1"])}（共 {len(rows)} 款）'
     faq = scene["faq"]
 
     other_scenes = [(s["short"], f"{s['slug']}.html") for s in MX.SCENES if s["slug"] != slug]
@@ -1027,7 +1332,7 @@ def build_scene_page(scene, all_providers, all_pairs):
   </section>
 
   <section class="card">
-    <h2>{esc(scene["h1"])}（共 {len(rows)} 款）</h2>
+    <h2>{table_caption}</h2>
     <p class="sub">数据快照 {esc(G.META.get("updated", ""))} · {price_note_short()}</p>
     {table}
     {('<ul class="text-block note-list">' + picks_html + '</ul>') if picks_html else ''}
@@ -1054,7 +1359,7 @@ def build_scene_page(scene, all_providers, all_pairs):
   </section>"""
 
     return page_shell(title=scene["title"], desc=scene["desc"], url=url, body=body, ld_all=ld_all,
-                      keywords=f"{meta['short']},大模型排行榜,大模型API价格,Elo,SuperCLUE,模型选型",
+                      keywords=scene.get("keywords") or f"{meta['short']},大模型排行榜,大模型API价格,Elo,SuperCLUE,模型选型",
                       og_alt=scene["h1"])
 
 
@@ -1071,7 +1376,21 @@ def inject_index_topics(all_providers, all_pairs):
         return 0
     scene_links = [(s["short"], f"best/{s['slug']}.html") for s in MX.SCENES]
     prov_links = [(f"{x['name']}（{len(x['models'])}）", f"providers/{x['slug']}.html") for x in all_providers]
-    pair_links = [(p["label"], f"compare/{p['slug']}.html") for p in all_pairs[:12]]
+    # 热门对比：优先保证 Kimi、豆包（中文搜索热度高）各有 1 个入口，其余按原顺序补足 12 个
+    hot_pairs, hot_slugs = [], set()
+    for key in ("kimi-k3", "doubao-seed-2.1-pro"):
+        for p in all_pairs:
+            if key in p["slug"] and p["slug"] not in hot_slugs:
+                hot_pairs.append(p)
+                hot_slugs.add(p["slug"])
+                break
+    for p in all_pairs:
+        if len(hot_pairs) >= 12:
+            break
+        if p["slug"] not in hot_slugs:
+            hot_pairs.append(p)
+            hot_slugs.add(p["slug"])
+    pair_links = [(p["label"], f"compare/{p['slug']}.html") for p in hot_pairs]
     section = f"""  <!-- MATRIX:START -->
   <section class="card" id="topics">
     <h2>热门专题</h2>

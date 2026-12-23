@@ -1252,6 +1252,12 @@ def build_model_page(m):
     _rel_scenes = []
     if m.get("priceIn") is not None or m.get("priceOut") is not None:
         _rel_scenes.append("cheapest")
+    if m.get("priceCacheHit") is not None:
+        _rel_scenes.append("cache-price")
+    if m.get("dims"):
+        _rel_scenes.append("dimensions")
+    if m.get("speed") is not None:
+        _rel_scenes.append("fastest")
     if m.get("region") == "china":
         _rel_scenes.append("domestic")
     if m.get("open"):
@@ -1263,12 +1269,12 @@ def build_model_page(m):
     if m.get("context") is not None:
         _rel_scenes.append("long-context")
     for _s in MX.SCENES:
-        if len(_rel_scenes) >= 4:
+        if len(_rel_scenes) >= 5:
             break
         if _s["slug"] not in _rel_scenes:
             _rel_scenes.append(_s["slug"])
     _scene_map = {s["slug"]: s for s in MX.SCENES}
-    for _slug in _rel_scenes[:4]:
+    for _slug in _rel_scenes[:5]:
         related_links.append(
             f'<a class="link-item" href="../best/{_slug}.html">{esc(_scene_map[_slug]["name"])}'
             f'<span>场景榜</span></a>')

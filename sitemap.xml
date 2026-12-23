@@ -49,6 +49,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://maasrank.com/articles/price-2026-12.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://maasrank.com/articles/compare-2026-12.html</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
@@ -2815,7 +2821,19 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://maasrank.com/compare/claude-fable-5.1-vs-doubao-seed-2.1-pro.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://maasrank.com/compare/claude-fable-5.1-vs-glm-5.3.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://maasrank.com/compare/claude-fable-5.1-vs-kimi-k3.html</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -2839,6 +2857,18 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://maasrank.com/compare/deepseek-v4.1-flash-vs-doubao-seed-2.1-pro.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://maasrank.com/compare/deepseek-v4.1-flash-vs-kimi-k3.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://maasrank.com/compare/gemini-4-carbon-vs-claude-fable-5.1.html</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
@@ -2851,7 +2881,19 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://maasrank.com/compare/gemini-4-carbon-vs-doubao-seed-2.1-pro.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://maasrank.com/compare/gemini-4-carbon-vs-glm-5.3.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://maasrank.com/compare/gemini-4-carbon-vs-kimi-k3.html</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -2881,6 +2923,18 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://maasrank.com/compare/glm-5.3-vs-doubao-seed-2.1-pro.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://maasrank.com/compare/glm-5.3-vs-kimi-k3.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://maasrank.com/compare/gpt-6.3-astra-vs-claude-fable-5.1.html</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
@@ -2893,6 +2947,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://maasrank.com/compare/gpt-6.3-astra-vs-doubao-seed-2.1-pro.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://maasrank.com/compare/gpt-6.3-astra-vs-gemini-4-carbon.html</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
@@ -2900,6 +2960,12 @@
   </url>
   <url>
     <loc>https://maasrank.com/compare/gpt-6.3-astra-vs-glm-5.3.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://maasrank.com/compare/gpt-6.3-astra-vs-kimi-k3.html</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -2923,13 +2989,31 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://maasrank.com/compare/kimi-k3-vs-doubao-seed-2.1-pro.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://maasrank.com/compare/mimo-v2.6-pro-vs-deepseek-v4.1-flash.html</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://maasrank.com/compare/mimo-v2.6-pro-vs-doubao-seed-2.1-pro.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://maasrank.com/compare/mimo-v2.6-pro-vs-glm-5.3.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://maasrank.com/compare/mimo-v2.6-pro-vs-kimi-k3.html</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -2947,7 +3031,19 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://maasrank.com/compare/muse-wonder-vs-doubao-seed-2.1-pro.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://maasrank.com/compare/muse-wonder-vs-glm-5.3.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://maasrank.com/compare/muse-wonder-vs-kimi-k3.html</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -2971,7 +3067,25 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://maasrank.com/compare/qwen3.8-max-vs-doubao-seed-2.1-pro.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://maasrank.com/compare/qwen3.8-max-vs-glm-5.3.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://maasrank.com/compare/qwen3.8-max-vs-kimi-k3.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://maasrank.com/best/cache-price.html</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -2995,7 +3109,19 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://maasrank.com/best/dimensions.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://maasrank.com/best/domestic.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://maasrank.com/best/fastest.html</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -3008,6 +3134,12 @@
   </url>
   <url>
     <loc>https://maasrank.com/best/open-source.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://maasrank.com/best/value.html</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>

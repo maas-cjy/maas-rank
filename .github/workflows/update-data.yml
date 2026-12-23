@@ -103,6 +103,12 @@ jobs:
         continue-on-error: true
         run: python scripts/gen_compare_article.py
 
+      - name: 刷新价格计费指南
+        id: price
+        if: steps.diff.outputs.changed == 'true'
+        continue-on-error: true
+        run: python scripts/gen_price_article.py
+
       - name: 生成静态页面（核心页预渲染 + 模型详情页）
         # 把榜单/价格/首页内容直接写进 HTML（爬虫不执行 JS 也能读到），
         # 并为每个模型生成独立可收录的 /models/<slug>.html
@@ -126,6 +132,7 @@ jobs:
           [ "${{ steps.guide.outcome }}" = "failure" ] && failed="$failed 选型指南"
           [ "${{ steps.provider.outcome }}" = "failure" ] && failed="$failed 厂商盘点"
           [ "${{ steps.compare.outcome }}" = "failure" ] && failed="$failed 模型对比"
+          [ "${{ steps.price.outcome }}" = "failure" ] && failed="$failed 价格计费指南"
           if [ -n "$failed" ]; then
             echo "::warning::常青文章生成失败:$failed（已保留上一版，数据与周报照常更新）"
           else

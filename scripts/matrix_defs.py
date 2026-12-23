@@ -119,11 +119,11 @@ def provider_of_model(models):
     return out
 
 
-def flagship_pairs(models, pair_count_nodes=8):
+def flagship_pairs(models, pair_count_nodes=10):
     """热门对比清单：取各厂商 Elo 最高的旗舰，按 Elo 排序后两两组合。
 
-    节点池 = Elo 前 7 的旗舰 + DeepSeek 旗舰（价格/生态代表作，必入选）。
-    8 个节点 → C(8,2)=28 组，URL 形如 compare/<slugA>-vs-<slugB>.html（Elo 高者在前）。
+    节点池 = Elo 前 7 的旗舰 + DeepSeek 旗舰 + 国产热门旗舰（月之暗面 Kimi、字节跳动 豆包）。
+    10 个节点 → C(10,2)=45 组，URL 形如 compare/<slugA>-vs-<slugB>.html（Elo 高者在前）。
     """
     import re
 
@@ -141,11 +141,19 @@ def flagship_pairs(models, pair_count_nodes=8):
         flags.append((top, p))
     flags.sort(key=lambda t: (-elo_of(t[0]), t[0].get("id", "")))
     nodes = flags[:7]
-    # 确保 DeepSeek 旗舰入选（价格战代表，搜索量高）
-    if not any(p == "DeepSeek" for _, p in nodes):
-        ds = [t for t in flags if t[1] == "DeepSeek"]
-        if ds:
-            nodes.append(ds[0])
+    # 确保以下热门旗舰入选（搜索量高、国产阵营代表）：
+    # DeepSeek（价格战代表）、Kimi K3（月之暗面）、Doubao Seed 2.1 Pro（豆包，用户常用中文名搜索）
+    # 注意：从全量模型里取，不受厂商页「至少 4 款」的门槛限制（字节跳动仅 3 款模型）；
+    # 字节跳动 Elo 最高的是 Dola Seed 2.0（海外名），这里按搜索热度固定选豆包中文品牌型号。
+    if not any(x == "DeepSeek" for _, x in nodes):
+        cand = sorted([m for m in models if canon_provider(m.get("provider")) == "DeepSeek"],
+                      key=lambda m: (-elo_of(m), m.get("id", "")))
+        if cand:
+            nodes.append((cand[0], "DeepSeek"))
+    for mid, p in (("kimi-k3", "月之暗面"), ("doubao-seed-2.1-pro", "字节跳动")):
+        hit = next((m for m in models if m["id"] == mid), None)
+        if hit and not any(x["id"] == mid for x, _ in nodes):
+            nodes.append((hit, p))
     nodes = nodes[:pair_count_nodes]
 
     # slug 去重表（与 gen_static.gen 的规则保持一致：同名 basename 按 id 排序追加 -2）
@@ -187,4 +195,9 @@ SCENES = [
     {"slug": "long-context", "short": "长上下文榜", "name": "长上下文大模型排行"},
     {"slug": "open-source", "short": "开源模型榜", "name": "开源大模型排行榜"},
     {"slug": "domestic", "short": "国产模型榜", "name": "国产大模型排行榜"},
+    # 以下为按「计费方式 / 能力细分 / 输出速度」补充的细分榜，覆盖更具体的长尾搜索需求
+    {"slug": "value", "short": "性价比榜", "name": "大模型性价比排行榜"},
+    {"slug": "cache-price", "short": "缓存命中价", "name": "大模型缓存命中价格对比"},
+    {"slug": "dimensions", "short": "细分能力榜", "name": "大模型细分能力排行榜"},
+    {"slug": "fastest", "short": "输出速度榜", "name": "大模型输出速度排行榜"},
 ]
