@@ -1,7 +1,7 @@
 [
   {
     "file": "compare-2026-12.html",
-    "title": "2026-12 旗舰模型实测：Kimi K3.1 Pro vs Gemini 4 Argon vs DeepSeek V4.1 Flash 五维对比",
+    "title": "2026-12 旗舰模型对比：Kimi K3.1 Pro vs Gemini 4 Argon vs DeepSeek V4.1 Flash",
     "date": "2026-12-23",
     "issue": null,
     "summary": "2026-12 更新：基于 SuperCLUE 子维度评分与 LMArena Elo，对比 Kimi K3.1 Pro、Gemini 4 Argon、DeepSeek V4.1 Flash 的维度、Elo 趋势与性价比，给出分场景选型结论。",
