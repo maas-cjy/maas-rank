@@ -341,7 +341,7 @@ def build_provider_page(prov, all_providers, all_pairs):
     scene_links = [(s["short"], f"../best/{s['slug']}.html") for s in MX.SCENES]
 
     # ---- 结构化数据 ----
-    crumbs_items = [("首页", "../index.html"), ("大模型排行榜", "../rank.html"), (pname, None)]
+    crumbs_items = [("首页", "../"), ("大模型排行榜", "../rank.html"), (pname, None)]
     ld_org = {"@context": "https://schema.org", "@type": "Organization", "name": pname,
               "description": f"{pname} 旗下共收录 {n} 款大模型"}
     ld_list = {
@@ -664,7 +664,7 @@ def build_compare_page(pair, all_pairs, prov_map):
     hero_basis = "、".join(basis_bits) if basis_bits else "公开参数"
     hero_offer = "参数对照、成本测算与选型建议" if has_price else "参数对照与选型建议"
 
-    crumbs_items = [("首页", "../index.html"), ("模型对比", "../compare.html"), (f"{an} vs {bn}", None)]
+    crumbs_items = [("首页", "../"), ("模型对比", "../compare.html"), (f"{an} vs {bn}", None)]
 
     body = f"""{crumbs_html(crumbs_items)}
 
@@ -1011,7 +1011,7 @@ def build_scene_page(scene, all_providers, all_pairs):
         ld_collection, faq_ld(faq),
     ]
 
-    body = f"""{crumbs_html([("首页", "../index.html"), (meta["name"], None)])}
+    body = f"""{crumbs_html([("首页", "../"), (meta["name"], None)])}
 
   <section class="hero">
     <h1>{esc(scene["h1"])}</h1>
