@@ -51,6 +51,8 @@ jobs:
       changed: ${{ steps.commit.outputs.changed }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2  # 需要 HEAD~1 才能列出本次提交变更的页面（百度推送用）
 
       - uses: actions/setup-python@v5
         with:
@@ -168,6 +170,15 @@ jobs:
             git push
             echo "changed=true" >> "$GITHUB_OUTPUT"
           fi
+
+      - name: 推送更新页面到百度搜索资源平台
+        # 百度普通收录 API（每日额度通常 10 条）：token 放在仓库 Secret BAIDU_PUSH_TOKEN，
+        # 每次自动更新提交后，把本次变更的页面按价值排序推送到百度。
+        if: steps.commit.outputs.changed == 'true' || github.event_name == 'workflow_dispatch'
+        env:
+          BAIDU_PUSH_TOKEN: ${{ secrets.BAIDU_PUSH_TOKEN }}
+        continue-on-error: true
+        run: python3 scripts/baidu_push.py
 
   deploy-pages:
     needs: update-data
