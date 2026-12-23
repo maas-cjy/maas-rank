@@ -131,6 +131,13 @@ def build_sections(models, meta=None):
 
     # 场景一：代码开发
     cd = top_dims(models, "coding", 5)
+    cd_cn = next((m for m in cd if m.get("region") == "china"), None)
+    code_note = ""
+    if cd:
+        code_note = f"<p>点评：本期智能体编程得分最高的是 {esc(cd[0]['name'])}（{dim_val(cd[0], 'coding')} 分）"
+        if cd_cn:
+            code_note += f"，国产模型里 {esc(cd_cn['name'])} 排在最前（{dim_val(cd_cn, 'coding')} 分）"
+        code_note += "。完整榜单（含指令遵循、输出价）见<a href=\"../best/coding.html\">编程能力最强的大模型排行</a>。</p>"
     sec_code = (
         "<h2>二、代码开发：智能体编程得分 Top 5</h2>"
         "<p>代码场景看「智能体编程」维度（模型自主完成编程任务的能力），并参考 Elo 确认整体体验。</p>"
@@ -141,12 +148,17 @@ def build_sections(models, meta=None):
             ("Elo", lambda m: m.get("elo", "—")),
             ("开源", lambda m: "是" if m.get("open") else "否"),
         ])
-        + "<p>点评：Kimi K3 与 Qwen3.8-Max 是当前国产阵营的编程第一梯队；"
-          "需要离线部署时 DeepSeek V4 Flash 性价比更高（详见场景五、六）。</p>"
+        + code_note
     )
 
     # 场景二：数学推理
     mt = top_dims(models, "math", 5)
+    math_note = ""
+    if mt:
+        math_note = f"<p>点评：数学推理得分最高的是 {esc(mt[0]['name'])}（{dim_val(mt[0], 'math')} 分）"
+        if len(mt) > 1:
+            math_note += f"，其次是 {esc(mt[1]['name'])}（{dim_val(mt[1], 'math')} 分）"
+        math_note += "。数学、幻觉控制、指令遵循、长文本四个维度的完整 Top 10 见<a href=\"../best/dimensions.html\">大模型细分能力榜</a>。</p>"
     sec_math = (
         "<h2>三、数学推理：数学得分 Top 5</h2>"
         "<p>数学推理维度衡量解题、证明与逻辑推导能力，对科研、量化、教育类应用最关键。</p>"
@@ -154,15 +166,22 @@ def build_sections(models, meta=None):
             ("模型", model_link),
             ("厂商", lambda m: esc(m.get("provider", ""))),
             ("数学推理", lambda m: dim_val(m, "math")),
-            ("科学推理", lambda m: dim_val(m, "science")),
+            ("SuperCLUE 总分", lambda m: f"{m['superclue']:.1f}" if m.get("superclue") is not None else "—"),
             ("Elo", lambda m: m.get("elo", "—")),
         ])
-        + "<p>点评：DeepSeek 系列在数学上表现稳定，V4 Flash 与 V4 Pro 双双进入前列；"
-          "混元 Hy3 数学与科学均衡，适合需要兼顾两者的场景。</p>"
+        + math_note
     )
 
     # 场景三：中文场景与指令遵循
     ifw = top_dims(models, "ifollow", 5)
+    cn_note = ""
+    if ifw:
+        cn_note = f"<p>点评：精确指令遵循得分最高的是 {esc(ifw[0]['name'])}（{dim_val(ifw[0], 'ifollow')} 分）"
+        sc_top = max([m for m in models if m.get("superclue") is not None],
+                     key=lambda m: m["superclue"], default=None)
+        if sc_top:
+            cn_note += f"；SuperCLUE 中文综合分最高的是 {esc(sc_top['name'])}（{sc_top['superclue']:.1f} 分）"
+        cn_note += "。完整中文榜见<a href=\"../best/chinese.html\">中文能力最强的大模型排行</a>。</p>"
     sec_cn = (
         "<h2>四、中文场景与指令遵循：精确指令遵循 Top 5</h2>"
         "<p>中文业务（客服、写作、内容生成）更看重「精确指令遵循」——按用户要求执行而不跑偏，"
@@ -174,38 +193,49 @@ def build_sections(models, meta=None):
             ("SuperCLUE", lambda m: f"{m['superclue']:.1f}" if m.get("superclue") is not None else "—"),
             ("Elo", lambda m: m.get("elo", "—")),
         ])
-        + "<p>点评：Qwen3.8-Max 指令遵循与中文综合分双高，是中文业务场景的稳妥选择；"
-          "DeepSeek V4 Pro 与 Doubao Seed 2.1 Pro 紧随其后，可结合价格取舍。</p>"
+        + cn_note
     )
 
-    # 场景四：Agent 应用
-    pl = top_dims(models, "plan", 5)
+    # 场景四：长文本能力（SuperCLUE 当前公布的子维度为 math / hallu / ifollow / longctx / coding）
+    lc = top_dims(models, "longctx", 5)
+    lc_note = ""
+    if lc:
+        lc_note = (f"<p>点评：长文本理解得分最高的是 {esc(lc[0]['name'])}（{dim_val(lc[0], 'longctx')} 分）；"
+                   f"如需 1M 级上下文窗口，可对照<a href=\"../best/long-context.html\">长上下文大模型排行</a>与"
+                   f"<a href=\"../best/cache-price.html\">缓存命中价格对比</a>（长文档重复输入更依赖缓存降本）。</p>")
     sec_agent = (
-        "<h2>五、Agent 应用：智能体任务规划 Top 5</h2>"
-        "<p>Agent / 工作流场景关注「智能体任务规划」维度（拆解任务、调用工具、多步执行），"
-        "并搭配长上下文支持复杂会话。</p>"
-        + scene_table(pl, [
+        "<h2>五、长文本能力：长文本理解得分 Top 5</h2>"
+        "<p>长文档分析、RAG 上下文拼接与多轮长对话场景，看「长文本理解」维度得分，并结合上下文窗口与价格。</p>"
+        + scene_table(lc, [
             ("模型", model_link),
             ("厂商", lambda m: esc(m.get("provider", ""))),
-            ("智能体任务规划", lambda m: dim_val(m, "plan")),
+            ("长文本理解", lambda m: dim_val(m, "longctx")),
             ("上下文", lambda m: f"{m.get('context', 0) // 1000}k" if m.get("context") else "—"),
             ("Elo", lambda m: m.get("elo", "—")),
         ])
-        + "<p>点评：Qwen3.8-Max 的任务规划得分接近 91，配合 1M 上下文，"
-          "是目前做 Agent 编排最顺手的国产模型之一；DeepSeek V4 Pro、Kimi K3 也值得纳入候选。</p>"
+        + lc_note
     )
 
-    # 场景五：性价比
+    # 场景五：性价比（口径与 best/value.html 一致：Elo ÷ 折合输出价，门槛 Elo ≥ 1400）
+    VALUE_MIN_ELO = 1400
+
     def value_ratio(m):
-        if m.get("priceIn") is None or m.get("priceIn") <= 0 or not m.get("elo"):
+        cout = price_cny(m, "priceOut")
+        if cout is None or cout <= 0 or not m.get("elo") or m["elo"] < VALUE_MIN_ELO:
             return None
-        return m["elo"] / cny_val(m, m["priceIn"])
+        return m["elo"] / cout
 
     pr = top_value(models, value_ratio, 6)
+    val_note = ""
+    if pr:
+        val_note = (f"<p>点评：按「Elo ÷ 输出价」计算，本期单位成本能力最高的是 {esc(pr[0]['name'])}"
+                    f"（输出 {fmt_cny(pr[0], 'priceOut')}/百万 tokens，Elo {pr[0].get('elo', '—')}，约 {value_ratio(pr[0]):.0f} 分/元）。"
+                    "低价模型适合分类、抽取、改写等大量调用场景，核心推理仍建议用旗舰模型。"
+                    "完整榜单见<a href=\"../best/value.html\">大模型性价比排行榜</a>。</p>")
     sec_value = (
         "<h2>六、性价比之选：单位成本获得的智能最高</h2>"
-        "<p>用 Elo ÷ 输入价格（元/百万 tokens）衡量「每花一块钱买到多少智能」，"
-        "适合成本敏感的生产环境与大规模调用。</p>"
+        "<p>用 Elo ÷ 输出价格（元/百万 tokens）衡量「每花一块钱买到多少智能」，"
+        "仅纳入 Elo ≥ 1400 的模型，避免极低价低能模型霸榜；适合成本敏感的生产环境与大规模调用。</p>"
         + scene_table(pr, [
             ("模型", model_link),
             ("厂商", lambda m: esc(m.get("provider", ""))),
@@ -214,13 +244,16 @@ def build_sections(models, meta=None):
             ("Elo", lambda m: m.get("elo", "—")),
             ("性价比", lambda m: f"{value_ratio(m):.0f}" if value_ratio(m) else "—"),
         ])
-        + "<p>点评：DeepSeek V4 Flash 以 ¥1/百万 tokens（官方人民币报价）的输入价拿到 1432 的 Elo，"
-          "是「便宜又够强」的代表；混元 Hy3 同样是一块钱级别里能力最均衡的选项。"
-          "注：部分低价开源模型（如 Llama 4 Maverick）Elo 偏低，适合非关键路径使用。</p>"
+        + val_note
     )
 
     # 场景六：开源私有化
     op = top_by([m for m in models if m.get("open")], "elo", 6)
+    open_note = ""
+    if op:
+        open_note = (f"<p>点评：开源模型 Elo 前三名是 {esc(op[0]['name'])}、{esc(op[1]['name'])}、{esc(op[2]['name'])}"
+                     if len(op) >= 3 else f"<p>点评：开源模型 Elo 最高的是 {esc(op[0]['name'])}")
+        open_note += "；完整 40 款见<a href=\"../best/open-source.html\">开源大模型排行榜</a>。部署前请核对许可证与硬件要求。</p>"
     sec_open = (
         "<h2>七、开源私有化：可自部署的模型 Top 6</h2>"
         "<p>数据合规或成本控制需要私有化部署时，开源模型是唯一选择。按 Elo 排序如下，"
@@ -232,8 +265,7 @@ def build_sections(models, meta=None):
             ("上下文", lambda m: f"{m.get('context', 0) // 1000}k" if m.get("context") else "—"),
             ("发布时间", lambda m: esc(m.get("release", "—"))),
         ])
-        + "<p>点评：开源阵营国产占优——Qwen3.8-Max、GLM 5.3、Kimi K3 分列前三；"
-          "NVIDIA Nemotron 3 Ultra 与 Gemma 4 31b 则是海外开源的代表，适合英文为主的场景。</p>"
+        + open_note
     )
 
     fi = (meta or {}).get("fieldInfo") or {}
@@ -244,7 +276,7 @@ def build_sections(models, meta=None):
     sec_close = (
         "<h2>八、怎么用这份指南</h2>"
         "<ul>"
-        "<li><b>按场景定位</b>：先确认你的核心场景（代码 / 数学 / 中文 / Agent），看对应榜单；</li>"
+        "<li><b>按场景定位</b>：先确认你的核心场景（代码 / 数学 / 中文 / 长文本），看对应榜单；</li>"
         "<li><b>再看成本</b>：同场景内用性价比榜单二次筛选；</li>"
         "<li><b>数据在更新</b>：排名与测评随榜单每周刷新；价格库更新较慢，具体核验日见价格旁的「xx月」角标；</li>"
         "<li><b>上线前实测</b>：正式项目请用自己的业务数据做小规模 A/B 测试。</li>"
@@ -377,7 +409,7 @@ def main():
     month = date[:7]
     fname = f"guide-{month}.html"
     title = f"{month} 大模型选型指南：六大场景 Top 推荐"
-    summary = (f"覆盖代码开发、数学推理、中文场景、Agent 应用、性价比、开源私有化六大场景，"
+    summary = (f"覆盖代码开发、数学推理、中文与指令遵循、长文本、性价比、开源私有化六大场景，"
                f"基于 {len(models)} 个模型的实时榜单数据给出 Top 推荐清单，随数据每周自动更新。")
     tags = ["选型指南", "模型推荐", "大模型评测"]
 
