@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Muse Wonder 与 Qwen3.8-Max 横向对比：竞技场 Elo 1,505 vs 1,487，输出价 ¥144.00（$20.00）/百万 tokens vs ¥36.00/百万 tokens，附参数对照表、成本测算与选型建议。">
+<meta name="description" content="Muse Wonder 与 Qwen3.8-Max 横向对比：竞技场 Elo 1,507 vs 1,487，输出价 ¥144.00（$20.00）/百万 tokens vs ¥36.00/百万 tokens，附参数对照表、成本测算与选型建议。">
 <meta name="keywords" content="Muse Wonder, Qwen3.8-Max,模型对比,API价格,Elo,Meta,阿里云">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://maasrank.com/compare/muse-wonder-vs-qwen3.8-max.html">
@@ -13,7 +13,7 @@
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="MaaS Rank">
 <meta property="og:title" content="Muse Wonder vs Qwen3.8-Max：价格与 Elo 排名对比（2026年12月） | MaaS Rank">
-<meta property="og:description" content="Muse Wonder 与 Qwen3.8-Max 横向对比：竞技场 Elo 1,505 vs 1,487，输出价 ¥144.00（$20.00）/百万 tokens vs ¥36.00/百万 tokens，附参数对照表、成本测算与选型建议。">
+<meta property="og:description" content="Muse Wonder 与 Qwen3.8-Max 横向对比：竞技场 Elo 1,507 vs 1,487，输出价 ¥144.00（$20.00）/百万 tokens vs ¥36.00/百万 tokens，附参数对照表、成本测算与选型建议。">
 <meta property="og:image" content="https://maasrank.com/assets/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -22,9 +22,9 @@
 <meta property="og:locale" content="zh_CN">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Muse Wonder vs Qwen3.8-Max：价格与 Elo 排名对比（2026年12月） | MaaS Rank">
-<meta name="twitter:description" content="Muse Wonder 与 Qwen3.8-Max 横向对比：竞技场 Elo 1,505 vs 1,487，输出价 ¥144.00（$20.00）/百万 tokens vs ¥36.00/百万 tokens，附参数对照表、成本测算与选型建议。">
+<meta name="twitter:description" content="Muse Wonder 与 Qwen3.8-Max 横向对比：竞技场 Elo 1,507 vs 1,487，输出价 ¥144.00（$20.00）/百万 tokens vs ¥36.00/百万 tokens，附参数对照表、成本测算与选型建议。">
 <meta name="twitter:image" content="https://maasrank.com/assets/og-image.png">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首页", "item": "https://maasrank.com/"}, {"@type": "ListItem", "position": 2, "name": "模型对比", "item": "https://maasrank.com/compare.html"}, {"@type": "ListItem", "position": 3, "name": "Muse Wonder vs Qwen3.8-Max", "item": "https://maasrank.com/compare/muse-wonder-vs-qwen3.8-max.html"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Muse Wonder vs Qwen3.8-Max", "url": "https://maasrank.com/compare/muse-wonder-vs-qwen3.8-max.html", "description": "Muse Wonder 与 Qwen3.8-Max 横向对比：竞技场 Elo 1,505 vs 1,487，输出价 ¥144.00（$20.00）/百万 tokens vs ¥36.00/百万 tokens，附参数对照表、成本测算与选型建议。", "about": [{"@type": "SoftwareApplication", "name": "Muse Wonder", "url": "https://maasrank.com/models/muse-wonder.html"}, {"@type": "SoftwareApplication", "name": "Qwen3.8-Max", "url": "https://maasrank.com/models/qwen3.8-max.html"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Muse Wonder 和 Qwen3.8-Max 哪个更强？", "acceptedAnswer": {"@type": "Answer", "text": "按 LMArena 竞技场 Elo，Muse Wonder 更高（1,505 vs 1,487，相差 18 分）。分差在 25 分以内，属于噪声区间，实际体验接近。"}}, {"@type": "Question", "name": "Muse Wonder 和 Qwen3.8-Max 的 API 价格差多少？", "acceptedAnswer": {"@type": "Answer", "text": "截至 2026年12月24日，Muse Wonder 输入 ¥28.80（$4.00）/百万 tokens、输出 ¥144.00（$20.00）/百万 tokens；Qwen3.8-Max 输入 ¥12.00/百万 tokens、输出 ¥36.00/百万 tokens。输出价口径下，Qwen3.8-Max 更便宜。两款价格均以厂商官网现价为准，未收录的字段不代表免费。"}}, {"@type": "Question", "name": "Muse Wonder 和 Qwen3.8-Max 的上下文窗口分别是多少？", "acceptedAnswer": {"@type": "Answer", "text": "Muse Wonder 最大上下文为 未收录；Qwen3.8-Max 为 1M tokens。上下文越长，一次能处理的文档越多，但输入成本会随 token 数线性上升。"}}, {"@type": "Question", "name": "Muse Wonder 与 Qwen3.8-Max 分别是什么模型，开源吗？", "acceptedAnswer": {"@type": "Answer", "text": "Muse Wonder 由 Meta 提供，属于闭源模型；Qwen3.8-Max 由 阿里云 提供，属于开源模型。两款模型的分项参数与同厂商模型见各自详情页：Muse Wonder、Qwen3.8-Max。"}}, {"@type": "Question", "name": "Muse Wonder 和 Qwen3.8-Max 怎么选？", "acceptedAnswer": {"@type": "Answer", "text": "追求效果优先选 Muse Wonder（Elo 更高）；成本敏感、调用量大选 Qwen3.8-Max（更便宜）。如需私有化部署或二次微调，看向开源侧 Qwen3.8-Max。"}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首页", "item": "https://maasrank.com/"}, {"@type": "ListItem", "position": 2, "name": "模型对比", "item": "https://maasrank.com/compare.html"}, {"@type": "ListItem", "position": 3, "name": "Muse Wonder vs Qwen3.8-Max", "item": "https://maasrank.com/compare/muse-wonder-vs-qwen3.8-max.html"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Muse Wonder vs Qwen3.8-Max", "url": "https://maasrank.com/compare/muse-wonder-vs-qwen3.8-max.html", "description": "Muse Wonder 与 Qwen3.8-Max 横向对比：竞技场 Elo 1,507 vs 1,487，输出价 ¥144.00（$20.00）/百万 tokens vs ¥36.00/百万 tokens，附参数对照表、成本测算与选型建议。", "about": [{"@type": "SoftwareApplication", "name": "Muse Wonder", "url": "https://maasrank.com/models/muse-wonder.html"}, {"@type": "SoftwareApplication", "name": "Qwen3.8-Max", "url": "https://maasrank.com/models/qwen3.8-max.html"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Muse Wonder 和 Qwen3.8-Max 哪个更强？", "acceptedAnswer": {"@type": "Answer", "text": "按 LMArena 竞技场 Elo，Muse Wonder 更高（1,507 vs 1,487，相差 20 分）。分差在 25 分以内，属于噪声区间，实际体验接近。"}}, {"@type": "Question", "name": "Muse Wonder 和 Qwen3.8-Max 的 API 价格差多少？", "acceptedAnswer": {"@type": "Answer", "text": "截至 2026年12月25日，Muse Wonder 输入 ¥28.80（$4.00）/百万 tokens、输出 ¥144.00（$20.00）/百万 tokens；Qwen3.8-Max 输入 ¥12.00/百万 tokens、输出 ¥36.00/百万 tokens。输出价口径下，Qwen3.8-Max 更便宜。两款价格均以厂商官网现价为准，未收录的字段不代表免费。"}}, {"@type": "Question", "name": "Muse Wonder 和 Qwen3.8-Max 的上下文窗口分别是多少？", "acceptedAnswer": {"@type": "Answer", "text": "Muse Wonder 最大上下文为 未收录；Qwen3.8-Max 为 1M tokens。上下文越长，一次能处理的文档越多，但输入成本会随 token 数线性上升。"}}, {"@type": "Question", "name": "Muse Wonder 与 Qwen3.8-Max 分别是什么模型，开源吗？", "acceptedAnswer": {"@type": "Answer", "text": "Muse Wonder 由 Meta 提供，属于闭源模型；Qwen3.8-Max 由 阿里云 提供，属于开源模型。两款模型的分项参数与同厂商模型见各自详情页：Muse Wonder、Qwen3.8-Max。"}}, {"@type": "Question", "name": "Muse Wonder 和 Qwen3.8-Max 怎么选？", "acceptedAnswer": {"@type": "Answer", "text": "追求效果优先选 Muse Wonder（Elo 更高）；成本敏感、调用量大选 Qwen3.8-Max（更便宜）。如需私有化部署或二次微调，看向开源侧 Qwen3.8-Max。"}}]}</script>
 <link rel="stylesheet" href="../css/style.css?v=ee423e3c">
 </head>
 <body>
@@ -54,7 +54,7 @@
 
   <section class="hero">
     <h1>Muse Wonder vs Qwen3.8-Max：价格与 Elo 排名对比</h1>
-    <div class="hero-meta"><span class="chip">Elo <b>1,505 vs 1,487</b></span><span class="chip">输出价 <b>¥144.00（$20.00） vs ¥36.00</b></span><span class="chip">数据快照 <b>2026-12-24</b></span></div>
+    <div class="hero-meta"><span class="chip">Elo <b>1,507 vs 1,487</b></span><span class="chip">输出价 <b>¥144.00（$20.00） vs ¥36.00</b></span><span class="chip">数据快照 <b>2026-12-25</b></span></div>
     <p class="m-desc">Muse Wonder 与 Qwen3.8-Max 的横向对比：基于 LMArena Elo、官方定价，给出参数对照、成本测算与选型建议。</p>
     <div class="hero-actions">
       <a class="act-btn act-btn-lg" href="../models/muse-wonder.html">Muse Wonder 详情</a>
@@ -65,14 +65,14 @@
 
   <section class="card">
     <h2>结论速览</h2>
-    <ul class="text-block note-list"><li><b>能力（Elo）</b>：Muse Wonder 更高，1,505 vs 1,487（高 18 分），差距在 25 分噪声区间内，实际体验接近。Muse Wonder 全榜第 9，Qwen3.8-Max 全榜第 19。</li><li><b>价格</b>：Qwen3.8-Max 更便宜（输出 ¥36.00/百万 tokens vs ¥144.00（$20.00）/百万 tokens，输出价约为对方的 1/4.0）。</li><li><b>上下文</b>：仅 Qwen3.8-Max 收录了窗口数据（1M tokens），另一款本期未收录。</li><li><b>定位</b>：Muse Wonder 为 Meta 的闭源模型（海外）；Qwen3.8-Max 为 阿里云 的开源模型（国内）。</li></ul>
+    <ul class="text-block note-list"><li><b>能力（Elo）</b>：Muse Wonder 更高，1,507 vs 1,487（高 20 分），差距在 25 分噪声区间内，实际体验接近。Muse Wonder 全榜第 7，Qwen3.8-Max 全榜第 19。</li><li><b>价格</b>：Qwen3.8-Max 更便宜（输出 ¥36.00/百万 tokens vs ¥144.00（$20.00）/百万 tokens，输出价约为对方的 1/4.0）。</li><li><b>上下文</b>：仅 Qwen3.8-Max 收录了窗口数据（1M tokens），另一款本期未收录。</li><li><b>定位</b>：Muse Wonder 为 Meta 的闭源模型（海外）；Qwen3.8-Max 为 阿里云 的开源模型（国内）。</li></ul>
     <p class="dim-note"><b>选型建议：</b>追求效果优先选 <b>Muse Wonder</b>（Elo 更高）；成本敏感、调用量大选 <b>Qwen3.8-Max</b>（更便宜）。如需私有化部署或二次微调，看向开源侧 <b>Qwen3.8-Max</b>。</p>
   </section>
 
   <section class="card">
     <h2>参数并排对比</h2>
-    <p class="sub">数据快照 2026-12-24 · 价格核验于 2026年12月24日，统一折算为人民币展示（¥/百万 tokens），括号内为官方原币种报价（海外及部分国内厂商官网以美元计价，按 $1≈¥7.2 折算）；当前仅 142 / 411 款模型有公开定价，未收录不代表免费。 标注 <span class="est-mark">*</span> 为估算值 · 标注「未收录，不参与比较」的字段表示本期未收录，不参与该指标的比较</p>
-    <div class="table-wrap"><table><thead><tr><th scope="col">对比项</th><th scope="col">Muse Wonder</th><th scope="col">Qwen3.8-Max</th></tr></thead><tbody><tr><td>厂商</td><td>Meta</td><td>阿里云</td></tr><tr><td>开源 / 闭源</td><td><span class="badge closed">闭源</span></td><td><span class="badge open">开源</span></td></tr><tr><td>属地</td><td>海外</td><td>国内</td></tr><tr><td>竞技场 Elo（全榜排名）</td><td>1,505（第 9 名）</td><td>1,487（第 19 名）</td></tr><tr><td>SuperCLUE 中文能力</td><td>未收录，不参与比较</td><td>43.2</td></tr><tr><td>综合能力分</td><td>未收录，不参与比较</td><td>41.8</td></tr><tr><td>输入价 / 百万 tokens</td><td>¥28.80（$4.00）/百万 tokens</td><td>¥12.00/百万 tokens</td></tr><tr><td>输出价 / 百万 tokens</td><td>¥144.00（$20.00）/百万 tokens</td><td>¥36.00/百万 tokens</td></tr><tr><td>缓存命中价 / 百万 tokens</td><td>¥1.44（$0.20）/百万 tokens</td><td>未收录</td></tr><tr><td>上下文窗口</td><td>未收录，不参与比较</td><td>1M</td></tr><tr><td>输出速度</td><td>未收录</td><td>90 tok/s</td></tr><tr><td>发布时间</td><td>未收录</td><td>2026-08</td></tr><tr><td>查看详情</td><td><a href="../models/muse-wonder.html">Muse Wonder</a></td><td><a href="../models/qwen3.8-max.html">Qwen3.8-Max</a></td></tr></tbody></table></div>
+    <p class="sub">数据快照 2026-12-25 · 价格核验于 2026年12月25日，统一折算为人民币展示（¥/百万 tokens），括号内为官方原币种报价（海外及部分国内厂商官网以美元计价，按 $1≈¥7.2 折算）；当前仅 142 / 413 款模型有公开定价，未收录不代表免费。 标注 <span class="est-mark">*</span> 为估算值 · 标注「未收录，不参与比较」的字段表示本期未收录，不参与该指标的比较</p>
+    <div class="table-wrap"><table><thead><tr><th scope="col">对比项</th><th scope="col">Muse Wonder</th><th scope="col">Qwen3.8-Max</th></tr></thead><tbody><tr><td>厂商</td><td>Meta</td><td>阿里云</td></tr><tr><td>开源 / 闭源</td><td><span class="badge closed">闭源</span></td><td><span class="badge open">开源</span></td></tr><tr><td>属地</td><td>海外</td><td>国内</td></tr><tr><td>竞技场 Elo（全榜排名）</td><td>1,507（第 7 名）</td><td>1,487（第 19 名）</td></tr><tr><td>SuperCLUE 中文能力</td><td>未收录，不参与比较</td><td>43.2</td></tr><tr><td>综合能力分</td><td>未收录，不参与比较</td><td>41.8</td></tr><tr><td>输入价 / 百万 tokens</td><td>¥28.80（$4.00）/百万 tokens</td><td>¥12.00/百万 tokens</td></tr><tr><td>输出价 / 百万 tokens</td><td>¥144.00（$20.00）/百万 tokens</td><td>¥36.00/百万 tokens</td></tr><tr><td>缓存命中价 / 百万 tokens</td><td>¥1.44（$0.20）/百万 tokens</td><td>未收录</td></tr><tr><td>上下文窗口</td><td>未收录，不参与比较</td><td>1M</td></tr><tr><td>输出速度</td><td>未收录</td><td>90 tok/s</td></tr><tr><td>发布时间</td><td>未收录</td><td>2026-08</td></tr><tr><td>查看详情</td><td><a href="../models/muse-wonder.html">Muse Wonder</a></td><td><a href="../models/qwen3.8-max.html">Qwen3.8-Max</a></td></tr></tbody></table></div>
   </section>
 
   <section class="card">
@@ -84,7 +84,7 @@
 
   <section class="card">
     <h2>常见问题：Muse Wonder vs Qwen3.8-Max</h2>
-    <div class="faq-list"><details class="faq-item" open><summary>Muse Wonder 和 Qwen3.8-Max 哪个更强？</summary><p>按 LMArena 竞技场 Elo，Muse Wonder 更高（1,505 vs 1,487，相差 18 分）。分差在 25 分以内，属于噪声区间，实际体验接近。</p></details><details class="faq-item"><summary>Muse Wonder 和 Qwen3.8-Max 的 API 价格差多少？</summary><p>截至 2026年12月24日，Muse Wonder 输入 ¥28.80（$4.00）/百万 tokens、输出 ¥144.00（$20.00）/百万 tokens；Qwen3.8-Max 输入 ¥12.00/百万 tokens、输出 ¥36.00/百万 tokens。输出价口径下，Qwen3.8-Max 更便宜。两款价格均以厂商官网现价为准，未收录的字段不代表免费。</p></details><details class="faq-item"><summary>Muse Wonder 和 Qwen3.8-Max 的上下文窗口分别是多少？</summary><p>Muse Wonder 最大上下文为 未收录；Qwen3.8-Max 为 1M tokens。上下文越长，一次能处理的文档越多，但输入成本会随 token 数线性上升。</p></details><details class="faq-item"><summary>Muse Wonder 与 Qwen3.8-Max 分别是什么模型，开源吗？</summary><p>Muse Wonder 由 Meta 提供，属于闭源模型；Qwen3.8-Max 由 阿里云 提供，属于开源模型。两款模型的分项参数与同厂商模型见各自详情页：<a href="../models/muse-wonder.html">Muse Wonder</a>、<a href="../models/qwen3.8-max.html">Qwen3.8-Max</a>。</p></details><details class="faq-item"><summary>Muse Wonder 和 Qwen3.8-Max 怎么选？</summary><p>追求效果优先选 Muse Wonder（Elo 更高）；成本敏感、调用量大选 Qwen3.8-Max（更便宜）。如需私有化部署或二次微调，看向开源侧 Qwen3.8-Max。</p></details></div>
+    <div class="faq-list"><details class="faq-item" open><summary>Muse Wonder 和 Qwen3.8-Max 哪个更强？</summary><p>按 LMArena 竞技场 Elo，Muse Wonder 更高（1,507 vs 1,487，相差 20 分）。分差在 25 分以内，属于噪声区间，实际体验接近。</p></details><details class="faq-item"><summary>Muse Wonder 和 Qwen3.8-Max 的 API 价格差多少？</summary><p>截至 2026年12月25日，Muse Wonder 输入 ¥28.80（$4.00）/百万 tokens、输出 ¥144.00（$20.00）/百万 tokens；Qwen3.8-Max 输入 ¥12.00/百万 tokens、输出 ¥36.00/百万 tokens。输出价口径下，Qwen3.8-Max 更便宜。两款价格均以厂商官网现价为准，未收录的字段不代表免费。</p></details><details class="faq-item"><summary>Muse Wonder 和 Qwen3.8-Max 的上下文窗口分别是多少？</summary><p>Muse Wonder 最大上下文为 未收录；Qwen3.8-Max 为 1M tokens。上下文越长，一次能处理的文档越多，但输入成本会随 token 数线性上升。</p></details><details class="faq-item"><summary>Muse Wonder 与 Qwen3.8-Max 分别是什么模型，开源吗？</summary><p>Muse Wonder 由 Meta 提供，属于闭源模型；Qwen3.8-Max 由 阿里云 提供，属于开源模型。两款模型的分项参数与同厂商模型见各自详情页：<a href="../models/muse-wonder.html">Muse Wonder</a>、<a href="../models/qwen3.8-max.html">Qwen3.8-Max</a>。</p></details><details class="faq-item"><summary>Muse Wonder 和 Qwen3.8-Max 怎么选？</summary><p>追求效果优先选 Muse Wonder（Elo 更高）；成本敏感、调用量大选 Qwen3.8-Max（更便宜）。如需私有化部署或二次微调，看向开源侧 Qwen3.8-Max。</p></details></div>
   </section>
 
   <section class="card">
@@ -96,7 +96,7 @@
     <h2>数据说明</h2>
     <ul class="text-block note-list">
       <li><b>竞技场 Elo</b>：来自 LMArena 人类盲测投票公开快照，分数越高代表真实用户偏好越强；分差 25 分以内通常属噪声区间。</li>
-      <li><b>API 价格</b>：价格核验于 2026年12月24日（约 0 个月前），仅覆盖 142 / 411 款模型；未收录不代表免费，调价请以厂商官网为准。</li>
+      <li><b>API 价格</b>：价格核验于 2026年12月25日（约 0 个月前），仅覆盖 142 / 413 款模型；未收录不代表免费，调价请以厂商官网为准。</li>
       <li><b>成本测算</b>：仅作量级参考，实际账单受缓存命中、批处理折扣、阶梯定价影响。</li>
     </ul>
     <p class="disclaimer"><b>免责声明：</b>本页面为第三方聚合展示，非官方发布，与 Meta、阿里云、LMArena、SuperCLUE 无隶属关系。所有数据仅供选型参考，正式决策请以官方发布为准。完整口径见<a href="../about.html">数据说明</a>。</p>
@@ -104,7 +104,7 @@
 </main>
 
 <footer>
-  <div>MaaS Rank · 大模型排行榜 · 数据快照 2026-12-24 · <a href="../about.html">数据说明</a> · 开源数据，标注来源引用</div>
+  <div>MaaS Rank · 大模型排行榜 · 数据快照 2026-12-25 · <a href="../about.html">数据说明</a> · 开源数据，标注来源引用</div>
 </footer>
 
 <script src="../js/site.js"></script>
